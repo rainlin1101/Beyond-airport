@@ -210,6 +210,44 @@
       "text": "春節前後に帰省や旅行が集中する時期を「春運」といいます。2026年の首都空港の見通しに並んだのは成都、海南島の海口、北のハルビン。同じ出発ロビーに、まったく違う冬支度の人が集まります。",
       "detail": "海と暖かさを想像する海南島の海口と、冬の風景が人気の北のハルビン。同じ期間の行き先に並んでいます。「春節に出かける」という一言の内側にも、家族ごとに違う過ごし方があります。",
       "source": "pek-chunyun"
+    },
+    {
+      "id": "deicing",
+      "label": "冬の翼を洗う除氷車",
+      "heading": "出発前、翼に何を吹きかけているの？",
+      "x": 47,
+      "y": 41,
+      "kind": "冬のエプロン",
+      "text": "窓のすぐ外まで、長いアームが伸びてきました。作業灯に照らされた液が翼に当たり、細かな霧が流れていきます。冬の朝、飛行機に付いた雪や霜を取り除く除氷車です。",
+      "detail": "2008年12月10日の早朝、北京首都国際空港に雪が降りました。中国民用航空局の記録では、このとき除氷を受けた飛行機は55機。専用の場所に集まる機体も、駐機場所で作業を受ける機体もありました。",
+      "source": "city-deice,pek-deice-science,pek-deice-film",
+      "discovery": {
+        "type": "field-film",
+        "file": "winter/wing-deicing.mp4",
+        "poster": "winter/wing-deicing.jpg",
+        "original": "https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "chapters": [
+          {
+            "time": 0,
+            "clock": "0:00",
+            "label": "アームの先を見る",
+            "note": "画面の左に作業員の乗るキャビン。そこから翼の上へ伸びるアームを、目でたどってみてください。"
+          },
+          {
+            "time": 10,
+            "clock": "0:10",
+            "label": "翼に当たる液を見る",
+            "note": "ノズルから翼までは細い一本の液の筋。翼にぶつかったところで、細かな飛沫がふわっと広がります。"
+          },
+          {
+            "time": 20,
+            "clock": "0:20",
+            "label": "光の中の飛沫を見る",
+            "note": "作業灯と液の筋が近づくと、飛沫が明るく浮かびます。窓越しに白く見えるのは、翼の上の雪だけではありません。"
+          }
+        ]
+      }
     }
   ],
   "timeline": [
@@ -387,11 +425,24 @@
       "title": "JICA｜北京首都空港整備事業（I〜III）事後評価（2002年、契約額・実績・事業範囲）",
       "date": "2026-11-27確認",
       "url": "https://www.jica.go.jp/chinese/overseas/china/activities/__icsFiles/afieldfile/2025/03/17/finance_90.pdf"
+    },
+    {
+      "id": "pek-deice-science",
+      "title": "FAA｜地上での除氷と防氷の違い",
+      "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC120-60B.pdf",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "pek-deice-film",
+      "title": "Olga Ernst｜フランクフルト空港の除氷実写（CC BY-SA 4.0、抜粋・無音化・縮小・表紙抽出）",
+      "url": "https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm",
+      "date": "2026-11-28"
     }
   ],
   "highlights": [
     "t2",
     "apm",
     "gardens"
-  ]
+  ],
+  "featuredFilm": "deicing"
 }

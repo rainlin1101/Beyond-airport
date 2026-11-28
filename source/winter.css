@@ -1,0 +1,42 @@
+.winter-feature {
+  display: flex; align-items: center; gap: clamp(12px,3vw,30px);
+  margin: 16px 0; padding: 8px; background: #e9f0ef; color: #15384a;
+  border: 1px solid #adbfbd; border-radius: 12px;
+}
+.winter-feature > img { width: clamp(84px,20%,180px); aspect-ratio: 16/9; object-fit: cover; border-radius: 7px }
+.winter-feature > span { min-width: 0 }
+.winter-feature strong,.winter-feature small,.winter-feature span span {display:block}
+.winter-feature strong {font-size:clamp(1.05rem,2.4vw,1.5rem)}
+.winter-feature span span {font-size:.9rem;color:#275d72}
+.winter-story {max-width:1040px}
+.winter-heading {background:none;border:0}
+.winter-heading h1 {font-size:clamp(1.85rem,4.3vw,3.3rem);margin:.25em 0}
+.winter-heading p {max-width:47em}
+.winter-screen {margin:1.4rem 0 .8rem;background:#112d3e;color:white;border-radius:14px;overflow:hidden}
+.winter-screen video {display:block;width:100%;height:auto;aspect-ratio:16/9;background:#102330}
+.winter-screen figcaption {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2px 12px;padding:9px 15px}
+.winter-screen figcaption span {font-size:.85rem;color:#d6e4e8}
+.winter-chapters {display:flex;flex-wrap:wrap;gap:6px}
+.winter-chapters button {display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.winter-chapters small {font-variant-numeric:tabular-nums}
+.winter-caption {border-left:3px solid #73979f;padding-left:.8rem;margin:12px 0 22px;min-height:1.7em}
+.winter-notes {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,36px)}
+.winter-notes h3 {margin:.25rem 0 .5rem}
+.winter-notes details {margin:.8rem 0;border-top:1px solid var(--line);padding-top:.6rem}
+.wing-inspect label {display:flex;align-items:center;gap:12px;font-weight:650}
+.wing-inspect input {flex:1;min-width:0;min-height:44px;accent-color:#175771}
+.wing-window {position:relative;overflow:hidden;margin:.8rem 0 .3rem;aspect-ratio:700/285;border-radius:10px;background:#6d8a95;isolation:isolate}
+.wing-window img,.wing-frost {position:absolute;inset:0;width:100%;height:100%;display:block}
+.wing-frost {clip-path:inset(0 0 0 var(--cleared));-webkit-clip-path:inset(0 0 0 var(--cleared))}
+.wing-split {position:absolute;top:0;bottom:0;left:var(--cleared);border-left:2px solid white;box-shadow:0 0 3px #15394d}
+.wing-window b {position:absolute;bottom:6px;padding:2px 8px;background:#102934db;color:white;border-radius:4px;font-size:.8rem}
+.bare-label {left:7px}.frost-label {right:7px}
+@media (max-width:760px),(orientation:portrait) and (max-width:1032px) {
+  .winter-notes {grid-template-columns:minmax(0,1fr)}
+}
+@media (min-width:701px) and (max-width:1032px) and (orientation:portrait) {
+  .terminal,.wrap,.return-strip,.subnav {width:calc(100% - 40px)}
+  .explore-grid,.kitchen {grid-template-columns:minmax(0,1fr)}
+  .welcome .wayfinding {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pointpick select,.finder input,.finder select {min-height:44px;font-size:16px}
+}

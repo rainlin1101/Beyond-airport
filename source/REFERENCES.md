@@ -29,6 +29,8 @@
 - Palram｜T3の天窓を制作したメーカーの施工記録　2026-11-27　https://www.palram.com/project/beijing-capital-airport-terminal-3-china/
 - JICA｜北京のODAマップ「北京首都空港整備事業（第2ターミナル）」　2026-11-27確認　https://www.jica.go.jp/Resource/china/office/others/pr/ku57pq0000226edm-att/ODAmap_04_beijing.pdf
 - JICA｜北京首都空港整備事業（I〜III）事後評価（2002年、契約額・実績・事業範囲）　2026-11-27確認　https://www.jica.go.jp/chinese/overseas/china/activities/__icsFiles/afieldfile/2025/03/17/finance_90.pdf
+- FAA｜地上での除氷と防氷の違い　2026-11-28　https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC120-60B.pdf
+- Olga Ernst｜フランクフルト空港の除氷実写（CC BY-SA 4.0、抜粋・無音化・縮小・表紙抽出）　2026-11-28　https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm
 
 ### pkx
 
