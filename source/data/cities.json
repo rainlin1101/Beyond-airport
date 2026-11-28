@@ -1,0 +1,111 @@
+[
+  {
+    "overviewFile": "overview",
+    "airlineFile": "airline",
+    "fleetFile": "fleet",
+    "marketFile": "market",
+    "flightFile": "flights",
+    "connectionsFile": "connections",
+    "experienceFile": "experience",
+    "id": "beijing",
+    "name": "北京",
+    "en": "BEIJING",
+    "origin": "HND",
+    "airportCodes": [
+      "PEK",
+      "PKX"
+    ],
+    "airportFiles": [
+      "pek",
+      "pkx"
+    ],
+    "cityFile": "city",
+    "tableFile": "table",
+    "photoFile": "photos",
+    "coord": [
+      116.6,
+      40.08
+    ],
+    "tagline": "二つの空港から、路地と食卓へ。",
+    "region": "中国・華北",
+    "aircraftPhotosFile": "aircraft-photos",
+    "hierarchy": {
+      "airports": {
+        "pek": {
+          "carrier": true
+        },
+        "pkx": {
+          "carriers": "中国南方航空と中国東方航空は、大興を拠点とする航空会社です。草橋の都市ターミナルでは、一部の便で街なかから旅が始まります。"
+        }
+      }
+    },
+    "directory": {
+      "area": "アジア",
+      "country": "中国",
+      "aliases": [
+        "ペキン",
+        "北京首都",
+        "大興",
+        "Peking"
+      ]
+    },
+    "hubsFile": "hubs",
+    "contentRevision": 4
+  },
+  {
+    "id": "hong-kong",
+    "name": "香港",
+    "en": "HONG KONG",
+    "origin": "HND",
+    "airportCodes": [
+      "HKG"
+    ],
+    "airportFiles": [
+      "hk/airport"
+    ],
+    "coord": [
+      113.9146,
+      22.3089
+    ],
+    "flightTrack": "great-circle",
+    "tagline": "海を渡る船、街角の電車、窓辺の一杯。",
+    "region": "香港・珠江デルタ",
+    "directory": {
+      "area": "アジア",
+      "country": "中国・香港",
+      "aliases": [
+        "ホンコン",
+        "ほんこん",
+        "Hongkong",
+        "HKG",
+        "VHHH",
+        "赤鱲角"
+      ]
+    },
+    "hierarchy": {
+      "airports": {
+        "hkg": {
+          "carrier": true
+        }
+      }
+    },
+    "overviewFile": "hk/overview",
+    "airlineFile": "hk/airline",
+    "fleetFile": "hk/fleet",
+    "marketFile": "hk/market",
+    "flightFile": "hk/flights",
+    "connectionsFile": "hk/connections",
+    "experienceFile": "hk/experience",
+    "experienceParts": [
+      "hk/city-art",
+      "hk/airport-art",
+      "hk/food-experience"
+    ],
+    "cityFile": "hk/city",
+    "tableFile": "hk/table",
+    "photoFile": "hk/photos",
+    "aircraftPhotosFile": "hk/aircraft-photos",
+    "hubsFile": "hk/hubs",
+    "introducedIn": 5
+  }
+]

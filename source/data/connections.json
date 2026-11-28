@@ -1,0 +1,81 @@
+{
+  "transit": {
+    "pek": [
+      {
+        "mode": "鉄道",
+        "label": "首都機場線",
+        "from": "第3ターミナル駅",
+        "to": "北新橋駅",
+        "km": "",
+        "time": "約40分",
+        "note": "T3からT2を経て三元橋、東直門、北新橋へ。終点の北新橋では地下鉄5号線に乗り換えられます。所要時間は2026年6月時点の乗車の目安です。",
+        "url": "https://www.ana.co.jp/ja/jp/guide/prepare/airport-guide/international/bjs.html"
+      },
+      {
+        "mode": "タクシー",
+        "label": "街の西まで走る",
+        "from": "首都国際空港",
+        "to": "石景山区・首鋼園の糯米滋公寓",
+        "km": "約53 km",
+        "time": "約60分",
+        "note": "石景山区が公表した同じ宿舎までの移動例で、両空港を比べられます。道路距離と所要時間は経路や混雑で変わります。",
+        "url": "https://www.bjsjs.gov.cn/gongkai/qzfcsjsw/zdly_426/zfbz/202606/P020260602324817321688.pdf"
+      },
+      {
+        "mode": "バス",
+        "label": "北京西駅線",
+        "from": "第3ターミナル",
+        "to": "北京西駅南広場",
+        "km": "",
+        "time": "約100分",
+        "note": "第2ターミナルと市内の停留所を経由します。前門の街並みを通って北京西駅へ向かう全区間の目安です。道路の混雑や停車状況で変わります。",
+        "url": "https://www.ana.co.jp/ja/jp/guide/prepare/airport-guide/international/bjs.html"
+      }
+    ],
+    "pkx": [
+      {
+        "mode": "鉄道",
+        "label": "大興機場線",
+        "from": "大興機場駅",
+        "to": "草橋駅",
+        "km": "約41 km（第1期線全体）",
+        "time": "約20分",
+        "note": "草橋までの乗車時間は約20分。表示の約41kmは第1期に整備された路線全体の長さです。",
+        "url": "https://jtw.beijing.gov.cn/xxgk/xwfbh/202304/t20230427_3082649.html"
+      },
+      {
+        "mode": "タクシー",
+        "label": "街の西まで走る",
+        "from": "大興国際空港",
+        "to": "石景山区・首鋼園の糯米滋公寓",
+        "km": "約64 km",
+        "time": "約70分",
+        "note": "首都空港からの例と同じ首鋼園の宿舎が目的地です。市街のどこへ向かうかで空港との距離感は変わります。渋滞やタクシーの待ち時間にもご注意ください。",
+        "url": "https://www.bjsjs.gov.cn/gongkai/qzfcsjsw/zdly_426/zfbz/202606/P020260602324817321688.pdf"
+      }
+    ]
+  },
+  "runways": [
+    {
+      "code": "HND",
+      "value": 4,
+      "year": 2026,
+      "note": "国土交通省が紹介する羽田のA・B・C・D滑走路。2026年11月に掲載内容を確認。",
+      "url": "https://www.mlit.go.jp/koku/haneda/about/"
+    },
+    {
+      "code": "PEK",
+      "value": 3,
+      "year": 2023,
+      "note": "首都空港運営会社の2023年公表資料に記載された滑走路数。",
+      "url": "https://www.bcia.com.cn/files/upload/dowmload/qitagonggao/qitagonggao_20230904_07.pdf"
+    },
+    {
+      "code": "PKX",
+      "value": 4,
+      "year": 2024,
+      "note": "北京市の2024年の空港紹介にある民間航空用の滑走路数。平行する3本と、向きの異なる1本です。",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjdxgjjc/bjdxgjjcjs/202410/t20241012_3917907.html"
+    }
+  ]
+}

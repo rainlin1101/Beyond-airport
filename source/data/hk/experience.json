@@ -1,0 +1,30 @@
+{
+  "modules": [
+    {
+      "id": "airport",
+      "title": "空港を歩く",
+      "enabled": true
+    },
+    {
+      "id": "city",
+      "title": "街を歩く",
+      "enabled": true
+    },
+    {
+      "id": "table",
+      "title": "旅の台所",
+      "enabled": true
+    }
+  ],
+  "welcome": "山のすそを走る電車、港を横切る小さな船。まずは空港島から、香港の街と食卓へ。",
+  "art": {},
+  "maps": {},
+  "featureImages": {},
+  "seasons": [],
+  "sceneLinks": {},
+  "gather": {},
+  "eggs": [],
+  "collect": [],
+  "steps": {},
+  "ingredients": {}
+}

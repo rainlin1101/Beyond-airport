@@ -1,0 +1,60 @@
+{
+  "beijing": {
+    "pek": {
+      "code": "747uif",
+      "location": "1qhd0np",
+      "t1": "1girt5z",
+      "t2": "113al70",
+      "runway": "el6ejx",
+      "olympic": "twl35p",
+      "roof": "1cp2mwq",
+      "apm": "15vj60g",
+      "gardens": "1dwxa6q",
+      "departs": "1j16p22",
+      "transfer": "1s8jomq",
+      "cityrail": "1lf9ziq",
+      "hub": "1cn6ks2",
+      "network": "1di32pe",
+      "smart": "jpzhg3",
+      "welcome": "170h8ud",
+      "weather": "hokgbj",
+      "spring": "7xdq6h"
+    },
+    "pkx": {
+      "location": "qw4gew",
+      "new": "wpigx6",
+      "team": "c22z7f",
+      "court": "ka2rfn",
+      "piers": "rgv4dr",
+      "walk": "5mdxyo",
+      "light": "12eax7d",
+      "floors": "on067z",
+      "yards": "clna5u",
+      "runways": "1chlybt",
+      "rail": "1q1ncl",
+      "caoqiao": "5m0az8",
+      "tianjin": "hjphea",
+      "flights": "gu8c5w",
+      "roof": "9svspj",
+      "border": "7bw0ks",
+      "bag-tag": "coqh0s",
+      "structure": "1osnood"
+    },
+    "city": {
+      "wall": "10x449m",
+      "terrain": "1m7r9yz",
+      "shougang": "rvm3ys",
+      "axis": "c2vge6",
+      "hutong": "d6p36w",
+      "palace": "1g1ztdo",
+      "rings": "1cfbh5r",
+      "guomao": "1qffxur",
+      "art": "uce209",
+      "usb": "8drkgz",
+      "gate": "on092p",
+      "south": "1wqepyi",
+      "chunyun": "emrzo9",
+      "beijing-sky": "15zmqq2"
+    }
+  }
+}

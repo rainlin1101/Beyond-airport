@@ -1,0 +1,337 @@
+{
+  "title": "香港国際空港",
+  "subtitle": "海に浮かぶ空港島と、九龍に残る記憶",
+  "intro": "橋の上は歩く人、下は飛行機。窓の先には船で届く航空貨物。赤鱲角の空港島を、ふだんと違う高さから眺めてみましょう。地図の小窓には、九龍にあった旧・啓徳空港も載せています。",
+  "points": [
+    {
+      "id": "bridge",
+      "label": "スカイブリッジ",
+      "x": 62,
+      "y": 40,
+      "kind": "窓の外",
+      "heading": "足元を、A380が通る！？",
+      "text": "頭上を飛ぶ飛行機なら見慣れているけれど、ここでは上下が逆転。T1からサテライトへ歩く途中、ガラス越しに誘導路を見下ろせます。",
+      "detail": "2022年11月に開いた全長200メートルの橋です。地上からの高さは28メートル。A380が尾翼まで通り抜けられるように設計されました。図では機体と歩く人の高さに注目してみてください。",
+      "source": "hkg-bridge"
+    },
+    {
+      "id": "move",
+      "label": "引っ越しの夜",
+      "x": 18,
+      "y": 85,
+      "kind": "空港の記憶",
+      "heading": "終電のあと、飛行機まで引っ越した。",
+      "text": "1998年7月5日の夜、九龍の啓徳からランタオ島沖の赤鱲角へ。最後の旅客便のあとに動いたのは人と荷物だけ？　この晩だけで29機が新空港へ移りました。",
+      "detail": "「一晩」は営業を切り替えた夜のこと。設備の移転全体は5段階に分け、車両と台船を使って数か月かけて進めました。翌朝いきなり別の場所から飛べた背景には、この長い準備がありました。",
+      "source": "hkg-relocation,hkg-overnight,hkg-inquiry",
+      "discovery": {
+        "type": "chronicle",
+        "title": "空港が移った夜",
+        "frames": [
+          {
+            "label": "移転前",
+            "title": "海に突き出た1本の滑走路",
+            "text": "九龍の市街地に隣り合う啓徳では、空港を拡張できる範囲に限りがありました。"
+          },
+          {
+            "label": "7月5日夜",
+            "title": "29機が次の仕事場へ",
+            "text": "旅客の移動を切り替える夜。営業の裏で、飛行機や必要な地上機材が新しい島へ移動しました。"
+          },
+          {
+            "label": "7月6日",
+            "title": "案内板に情報が届かない",
+            "text": "新空港で旅客便が動き始めた一方、運航情報の表示や貨物取扱システムに支障が出ました。"
+          },
+          {
+            "label": "開港のあと",
+            "title": "「引っ越せた」の、その先",
+            "text": "開港時の混乱は政府の調査対象に。建物を移ることと、空港をいつものように動かすことは、別々の大仕事でした。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kaitak",
+      "label": "九龍の旧空港",
+      "x": 38,
+      "y": 85,
+      "kind": "街に残る記憶",
+      "heading": "屋上のすぐ先に、機体のおなか。",
+      "text": "旧・啓徳空港は九龍の住宅街に隣り合い、滑走路が湾に突き出していました。山と街をかすめて進む機体を見上げられた時代。丘の赤と白の市松模様は、空から見分けるための目印でした。",
+      "detail": "現在の啓徳にはスポーツパークがあり、旧滑走路の先端には公園があります。公園に残る黄色と黒の模様は、丘の赤と白の目印とは別のもの。空港島の地図の下にある小窓は、この旧空港を示しています。",
+      "source": "hkg-hill,hkg-kaitak,hkg-park",
+      "photo": "hk-kaitak.webp"
+    },
+    {
+      "id": "island",
+      "label": "島の成り立ち",
+      "x": 17,
+      "y": 54,
+      "kind": "地形",
+      "heading": "空港島は、もともと二つの島だった。",
+      "text": "海図に赤鱲角と欖洲が別々に載っていた時代がありました。二つの島の土地を削り、間や周りの海を埋め立てて、長い滑走路を載せられる平らな陸地をつくりました。",
+      "detail": "当初の空港島造成ではおよそ938ヘクタールを埋め立てました。後年の拡張前の数字です。羽田でも海に用地を広げましたが、D滑走路には埋立部と、多摩川の流れに配慮した桟橋部が組み合わされています。",
+      "source": "hkg-island,hkg-haneda"
+    },
+    {
+      "id": "japan",
+      "label": "ターミナルと日本",
+      "x": 72,
+      "y": 53,
+      "kind": "国際共同工事",
+      "heading": "この屋根の下から、前田建設の名前が見つかる。",
+      "text": "1998年開業の旅客ターミナルを手がけた施工チームの名簿には、前田建設工業と熊谷組の香港法人が並びます。同じターミナルに、中国や英国の企業も加わった国際共同企業体です。",
+      "detail": "その隣の地上交通センターは別契約。香港政府の1995年12月の契約一覧には、西松建設が請負者として載っています。設計チーム、ターミナル施工、交通センター施工。ひと続きに見える建物にも、仕事の分担がありました。",
+      "source": "hkg-japan,hkg-contract"
+    },
+    {
+      "id": "roof",
+      "label": "T1の天窓",
+      "x": 65,
+      "y": 45,
+      "kind": "建築",
+      "heading": "案内板から目を上げて、屋根の光を追ってみる。",
+      "text": "T1の天井には波のような屋根が繰り返し現れます。フォスターの設計チームが取り込んだのは自然の光。天窓の下の反射板が直射光を遮り、丸みのある天井へやわらかく返します。",
+      "detail": "大きな建物でも、自分がどちらを向いているのか見失いたくない。外を見通せる空間と、方向に沿って続く屋根の形が、旅客の目に手がかりを残します。",
+      "source": "hkg-foster,hkg-lighting,hkg-japan",
+      "photo": "hk-roof.webp"
+    },
+    {
+      "id": "cargo",
+      "label": "貨物地区",
+      "x": 57,
+      "y": 68,
+      "kind": "海と空の物流",
+      "heading": "飛ぶ前に、船旅をした荷物。",
+      "text": "東莞側で保安検査やパレットへの積み付けを済ませ、船で香港空港の制限区域へ運んでから空へ。大湾区には、最初の区間が船になる航空貨物の輸送モデルがあります。",
+      "detail": "2025暦年の香港国際空港の貨物取扱量は507万トン。国際空港評議会の同年の順位では世界最多でした。高価な品や越境ネット通販の商品が集まる空港を、キャセイ・カーゴなどの貨物便が支えています。",
+      "source": "hkg-cargo,hkg-dongguan"
+    },
+    {
+      "id": "skypier",
+      "label": "海天中轉大樓",
+      "x": 85,
+      "y": 30,
+      "kind": "乗り継ぎ",
+      "heading": "飛行機の次の「便」が、船だったら？",
+      "text": "香港で入境して市内へ向かう人の列とは別に、大湾区の港へフェリーで乗り継ぐ人がいます。海天中轉大樓には、港珠澳大橋を通ってマカオなどへ向かう乗継専用バスとの接続もあります。",
+      "detail": "どちらも条件を満たす乗継旅客のための仕組み。香港に入境した人がここで市内行きの船に乗る施設ではありません。利用できる港、運航状況、航空券や手荷物の条件は空港・運航会社の当日の案内で確認します。",
+      "source": "hkg-ferry,hkg-coach"
+    },
+    {
+      "id": "checkin",
+      "label": "空港駅と市内駅",
+      "x": 78,
+      "y": 48,
+      "kind": "鉄道",
+      "heading": "街でスーツケースを預けたら、次は機内へ。",
+      "text": "香港駅や九龍駅の機場快綫には、市内チェックインがあります。対象便なら駅でバッグを預け、手荷物だけで空港へ。街の駅が、少しだけターミナルの役割を引き受けています。",
+      "detail": "両駅で対象となる例はキャセイパシフィック航空。駅によって対応会社・受付時間が異なります。対象の運航会社、列車利用、渡航書類などに条件があり、航空券に載る販売会社名だけでは決まりません。",
+      "source": "hkg-stations,hkg-rail"
+    },
+    {
+      "id": "runways",
+      "label": "北・中央・南滑走路",
+      "x": 41,
+      "y": 28,
+      "kind": "島の拡張",
+      "heading": "3本目をつくっても、すぐには3本使えなかった。",
+      "text": "新しい北滑走路が開いた2022年、中央滑走路は改修のためいったん閉鎖。中央が戻った2024年11月28日、北・中央・南の3本を使う体制が始まりました。",
+      "detail": "新しい用地の造成だけでなく、既存の滑走路と誘導路の高さを合わせ、つなぎ直す工事も必要でした。3本の線が図にそろう日と、3本で運用できる日は違います。",
+      "source": "hkg-north,hkg-three,hkg-map"
+    },
+    {
+      "id": "t2",
+      "label": "新しいT2",
+      "x": 86,
+      "y": 47,
+      "kind": "ターミナルの変化",
+      "heading": "T2で出国して、T1で搭乗？",
+      "text": "新T2の出発手続き施設が開いたのは2026年5月27日。開業日の旅客は、ここでチェックイン・保安検査・出境手続きを済ませ、構内列車でT1の搭乗口へ向かいました。",
+      "detail": "出発ホールと搭乗棟は別の施設で、段階を分けて整備されます。ここでたどっているのは開業日の動線。自分の便の手続き場所や搭乗口は当日の案内で確認します。",
+      "source": "hkg-t2"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1995",
+      "text": "地上交通センターの建設契約が結ばれる。",
+      "source": "hkg-contract"
+    },
+    {
+      "year": "1998",
+      "text": "7月6日、啓徳から赤鱲角へ空港の営業を移す。",
+      "source": "hkg-overnight"
+    },
+    {
+      "year": "2022",
+      "text": "11月、スカイブリッジが開通。新しい北滑走路も運用を始める。",
+      "source": "hkg-bridge,hkg-north"
+    },
+    {
+      "year": "2024",
+      "text": "11月28日、北・中央・南の三滑走路システムが始動。",
+      "source": "hkg-three"
+    },
+    {
+      "year": "2026",
+      "text": "5月27日、新T2の出発手続き施設が開業。",
+      "source": "hkg-t2"
+    }
+  ],
+  "compare": [
+    {
+      "topic": "海の上に滑走路をつくる",
+      "destination": "赤鱲角と欖洲を削り、周辺の海を埋め立てて最初の空港島を造成。その後も北側へ用地を広げました。",
+      "tokyo": "羽田D滑走路には、海を埋め立てた部分と、川の流れに配慮した桟橋の部分があります。",
+      "source": "hkg-island,hkg-haneda"
+    }
+  ],
+  "highlights": [
+    "bridge",
+    "move",
+    "japan",
+    "skypier"
+  ],
+  "sources": [
+    {
+      "id": "hkg-relocation",
+      "title": "香港政府年鑑1998｜段階的な移転と航空機の移動",
+      "url": "https://www.yearbook.gov.hk/1998/ewww/14/1413/middle-middle.htm",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-overnight",
+      "title": "香港政府｜夜間移転と新空港の開港",
+      "url": "https://www.info.gov.hk/gia/general/199809/21/0921052.htm",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-inquiry",
+      "title": "香港政府・調査委員会｜開港直後の混乱",
+      "url": "https://www.info.gov.hk/gia/general/199901/22/0122088.htm",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-kaitak",
+      "title": "九龍城歴史文化散歩｜啓徳空港と新しいスポーツパーク",
+      "url": "https://kowlooncitywalk.hk/en/story/kai-tak-sports-park/",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-hill",
+      "title": "Checkerboard Hill｜旧空港の視認標識",
+      "url": "https://www.checkerboardhill.com/what-the-hill/",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-park",
+      "title": "香港政府｜旧滑走路先端に開いた公園",
+      "url": "https://www.info.gov.hk/gia/general/201408/10/P201408080520.htm",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-island",
+      "title": "香港空港管理局｜赤鱲角・欖洲と空港島の造成",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/1999/ex_189",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-haneda",
+      "title": "国土交通省｜羽田D滑走路の埋立・桟橋構造",
+      "url": "https://www.mlit.go.jp/Road25/sogoryoku/index.html",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-japan",
+      "title": "香港工程師学会｜旅客ターミナルの設計・施工チーム",
+      "url": "https://hkie.org.hk/ea/en/project/9",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-contract",
+      "title": "香港政府・新空港工程統籌署｜地上交通センターの建設契約 C420",
+      "url": "https://www.info.gov.hk/archive/napco/current.html",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-foster",
+      "title": "Foster + Partners｜Hong Kong International Airport",
+      "url": "https://www.fosterandpartners.com/projects/hong-kong-international-airport/",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-lighting",
+      "title": "照明設計者 Fisher Marantz Stone｜天窓の反射板",
+      "url": "https://www.fmsp.com/projects/hong-kong-international-airport/",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-bridge",
+      "title": "香港空港管理局｜Sky Bridgeの開通と構造",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2022/pr_1616",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-cargo",
+      "title": "香港空港管理局｜2025暦年の世界貨物ランキング",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1859",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-dongguan",
+      "title": "香港空港管理局｜東莞から香港への海空一貫輸送",
+      "url": "https://www.hongkongairport.com/en/media-centre/news-stories-updates/Intermodal_Transshipment_Model",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-ferry",
+      "title": "香港国際空港｜SkyPierの乗継フェリー・対象港",
+      "url": "https://www.hongkongairport.com/en/transport/mainland-connection/ferry-transfer.page",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-coach",
+      "title": "香港空港管理局｜港珠澳大橋経由の乗継専用バス",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2023/pr_1676",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-stations",
+      "title": "港鉄MTR｜市内チェックインの対象便・駅別条件",
+      "url": "https://www.mtr.com.hk/en/customer/services/complom_checkin.html",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-rail",
+      "title": "港鉄MTR｜機場快綫の乗車時間",
+      "url": "https://www.mtr.com.hk/en/customer/services/timetable_index.html",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-north",
+      "title": "香港空港管理局｜中央滑走路の改修と3本運用の準備",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2024/pr_1757",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-three",
+      "title": "香港空港管理局｜2024年11月28日、三滑走路システム運用開始",
+      "url": "https://threerunwaysystem.hongkongairport.com/en/three-runway-system/project-updates/hong-kong-international-airport-commissions-three-runway-system/",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-t2",
+      "title": "香港空港管理局｜T2出発施設開業時の旅客動線",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1868",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hkg-map",
+      "title": "香港地政総署｜香港国際空港エリア図",
+      "url": "https://www.landsd.gov.hk/doc/en/mapping/ehkg/MapPages/GeoPDF/IS05_HKInternationalAirport.pdf",
+      "date": "2026-11-28"
+    }
+  ]
+}

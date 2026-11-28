@@ -1,0 +1,194 @@
+{
+  "steps": {
+    "milk-tea": [
+      [
+        "茶葉を選ぶ",
+        "粒の大きさを見て、最初のひとさじを選ぼう。",
+        [
+          "粗めの茶葉",
+          "細かい茶葉"
+        ]
+      ],
+      [
+        "粒を合わせる",
+        "相棒になる茶葉を選び、布袋に入れよう。",
+        [
+          "粗めをひとさじ",
+          "細かめをひとさじ"
+        ]
+      ],
+      [
+        "茶葉に湯を通す",
+        "ポットに布袋をかけ、茶葉へ湯を回しかけよう。",
+        [
+          "湯を注ぐ"
+        ]
+      ],
+      [
+        "ポットからポットへ",
+        "ポットを持ち、画面を長押しして茶湯を布袋に通そう。",
+        [
+          "ポットを持つ"
+        ]
+      ],
+      [
+        "淡奶と出会う",
+        "無糖のエバミルクを入れたカップへ、紅茶を注ごう。",
+        [
+          "淡奶のカップへ注ぐ"
+        ]
+      ]
+    ],
+    "pineapple-bun": [
+      [
+        "温かいパンを取る",
+        "パンを一つ、作業台に載せよう。",
+        [
+          "菠蘿包を取る"
+        ]
+      ],
+      [
+        "甘い皮をのぞく",
+        "表面のひびから、名前の由来を探してみよう。",
+        [
+          "焼き模様をのぞく"
+        ]
+      ],
+      [
+        "パンを横に開く",
+        "画面を横になぞり、バターが入る切れ目を作ろう。",
+        []
+      ],
+      [
+        "冷たいバターを挟む",
+        "バターを一切れ挟んで、温かいうちに食卓へ。",
+        [
+          "冷たいバターを挟む"
+        ]
+      ]
+    ],
+    "har-gow": [
+      [
+        "エビのあんを整える",
+        "むきエビを刻んで、皮に包める大きさにまとめよう。",
+        [
+          "むきエビを刻む"
+        ]
+      ],
+      [
+        "皮を広げる",
+        "あんが収まるように、薄い皮を広げよう。",
+        [
+          "薄い皮を広げる"
+        ]
+      ],
+      [
+        "縁を寄せて包む",
+        "横になぞって、あんを包みながら皮にひだを寄せよう。",
+        []
+      ],
+      [
+        "竹のせいろに並べる",
+        "蒸し上がった点心を一つずつ取れるように並べよう。",
+        [
+          "せいろに並べる"
+        ]
+      ],
+      [
+        "蒸し上がりをのぞく",
+        "ふたをして長押し。湯気の向こうに透ける色を見てみよう。",
+        [
+          "せいろにふたをする"
+        ]
+      ]
+    ]
+  },
+  "ingredients": {
+    "coarse-tea": "hk-food/ingredient-coarse-tea.svg",
+    "fine-tea": "hk-food/ingredient-fine-tea.svg",
+    "milk": "hk-food/ingredient-milk.svg",
+    "bun": "hk-food/ingredient-bun.svg",
+    "butter": "hk-food/ingredient-butter.svg",
+    "shrimp": "hk-food/ingredient-shrimp.svg",
+    "wrapper": "hk-food/ingredient-wrapper.svg"
+  },
+  "collect": [
+    {
+      "id": "milk-tea",
+      "title": "香港式ミルクティー",
+      "image": "hk-food/milk-tea.svg",
+      "note": "茶葉を合わせ、布袋に茶湯を通して一杯を仕上げよう。茶師の道具と手の動きが、香港の奶茶の味を作る。"
+    },
+    {
+      "id": "pineapple-bun",
+      "title": "菠蘿油",
+      "image": "hk-food/pineapple-bun.svg",
+      "note": "温かいパンに冷たいバターを一切れ。二つの温度が出会うところまで、茶餐廳のおやつを仕上げよう。"
+    },
+    {
+      "id": "har-gow",
+      "title": "蝦餃",
+      "image": "hk-food/har-gow.svg",
+      "note": "薄い皮にひだを寄せたら、竹のせいろへ。ふたを上げて、エビの色が透ける瞬間を見てみよう。"
+    }
+  ],
+  "eggs": [
+    {
+      "id": "tea-filter",
+      "place": "kitchen",
+      "title": "茶師の布袋",
+      "note": "茶湯で染まった布袋は、香港式ミルクティーの愛称「絲襪奶茶」の由来。",
+      "image": "hk-food/filter.svg"
+    }
+  ],
+  "gather": {
+    "checkin": "coarse-tea",
+    "cargo": "milk",
+    "skypier": "shrimp"
+  },
+  "gestures": {
+    "milk-tea": {
+      "3": "hold"
+    },
+    "pineapple-bun": {
+      "2": "roll"
+    },
+    "har-gow": {
+      "2": "roll",
+      "4": "hold"
+    }
+  },
+  "unlock": {
+    "粗めの茶葉": "coarse-tea",
+    "細かい茶葉": "fine-tea",
+    "粗めをひとさじ": "coarse-tea",
+    "細かめをひとさじ": "fine-tea",
+    "淡奶のカップへ注ぐ": "milk",
+    "菠蘿包を取る": "bun",
+    "冷たいバターを挟む": "butter",
+    "むきエビを刻む": "shrimp",
+    "薄い皮を広げる": "wrapper"
+  },
+  "stageImages": {
+    "milk-tea": [
+      "hk-food/milk-tea-step-0.svg",
+      "hk-food/milk-tea-step-1.svg",
+      "hk-food/milk-tea-step-2.svg",
+      "hk-food/milk-tea-step-3.svg",
+      "hk-food/milk-tea-step-4.svg"
+    ],
+    "pineapple-bun": [
+      "hk-food/pineapple-bun-step-0.svg",
+      "hk-food/pineapple-bun-step-1.svg",
+      "hk-food/pineapple-bun-step-2.svg",
+      "hk-food/pineapple-bun-step-3.svg"
+    ],
+    "har-gow": [
+      "hk-food/har-gow-step-0.svg",
+      "hk-food/har-gow-step-1.svg",
+      "hk-food/har-gow-step-2.svg",
+      "hk-food/har-gow-step-3.svg",
+      "hk-food/har-gow-step-4.svg"
+    ]
+  }
+}

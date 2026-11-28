@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bangkok",
+    "name": "バンコク",
+    "en": "BANGKOK",
+    "code": "BKK",
+    "area": "アジア",
+    "country": "タイ",
+    "aliases": []
+  },
+  {
+    "id": "ho-chi-minh",
+    "name": "ホーチミン",
+    "en": "HO CHI MINH CITY",
+    "code": "SGN",
+    "area": "アジア",
+    "country": "ベトナム",
+    "aliases": [
+      "サイゴン",
+      "Saigon"
+    ]
+  }
+]

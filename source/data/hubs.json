@@ -1,0 +1,45 @@
+{
+  "pek": [
+    {
+      "name": "中国国際航空",
+      "en": "Air China",
+      "iata": "CA",
+      "icao": "CCA",
+      "summary": "北京首都を主要ハブにする中国国際航空。窓の向こうで赤い鳳凰を見つけたら、尾翼をよく見てみよう。",
+      "carrierDetail": true,
+      "photoId": "c919",
+      "tailFile": "aircraft/air-china-tail.svg",
+      "source": "https://webresource.airchina.com.cn/zh-CN/content/travel_info/preparing/conditions/destination/china/bjs/",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/air-china-/16/",
+      "checked": "2026-11-27"
+    }
+  ],
+  "pkx": [
+    {
+      "name": "中国東方航空",
+      "en": "China Eastern Airlines",
+      "iata": "MU",
+      "icao": "CES",
+      "summary": "大興を主な拠点とする航空会社の一つ。案内板では「MU」の便名が目印です。",
+      "carrierDetail": false,
+      "photoId": "",
+      "tailFile": "",
+      "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/ZCJD/201901/t20190103_193820.html",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/china-eastern/58/",
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "中国南方航空",
+      "en": "China Southern Airlines",
+      "iata": "CZ",
+      "icao": "CSN",
+      "summary": "中国南方航空も大興の主要な拠点航空会社。便名は「CZ」で始まります。",
+      "carrierDetail": false,
+      "photoId": "",
+      "tailFile": "",
+      "source": "https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/ZCJD/201901/t20190103_193820.html",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/china-southern-airlines/54/",
+      "checked": "2026-11-27"
+    }
+  ]
+}

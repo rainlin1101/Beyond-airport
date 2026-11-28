@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "hkg",
+    "file": "hk-kaitak.webp",
+    "title": "土瓜湾の街路から見上げた、旧・啓徳空港へ向かうキャセイの747-300（閉港前）",
+    "author": "Ywchow",
+    "license": "パブリックドメイン（撮影者による提供）",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:A_CX_Final_Approach_to_KaiTak.jpg#Licensing",
+    "url": "https://commons.wikimedia.org/wiki/File:A_CX_Final_Approach_to_KaiTak.jpg",
+    "changes": "WebPに変換。撮影年月は原資料に記載なし。"
+  },
+  {
+    "tag": "hkg",
+    "file": "hk-bridge.webp",
+    "title": "T1とサテライトを結ぶスカイブリッジ。供用開始前の2022年8月撮影。",
+    "author": "Zheng Zhou",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:SkyBridge_of_Hong_Kong_International_Airport.jpg",
+    "changes": "縮小しWebPに変換。加工した写真にも同じライセンスを適用。"
+  },
+  {
+    "tag": "hkg",
+    "file": "hk-roof.webp",
+    "title": "波のように続く第1ターミナルの屋根を内側から（2018年）",
+    "author": "Dquai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Roof_structure_of_the_Hong_Kong_International_Airport_from_the_inside.jpg",
+    "changes": "縮小しWebPに変換。加工した写真にも同じライセンスを適用。"
+  }
+]

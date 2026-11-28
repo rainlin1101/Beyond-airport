@@ -1,0 +1,228 @@
+{
+  "period": "2025暦年",
+  "checked": "2026-11-27",
+  "haneda": {
+    "code": "HND",
+    "name": "羽田",
+    "passengers": 91585061,
+    "year": 2025
+  },
+  "sources": [
+    {
+      "id": "a",
+      "title": "中国民用航空局｜2025年全国民用運輸空港統計・空港別順位表（2024年併記）",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/TJSJ/202602/t20260226_230119.html"
+    },
+    {
+      "id": "b",
+      "title": "中国民用航空局｜2023年空港別順位表",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/TJSJ/202403/P020240320504230898437.pdf"
+    },
+    {
+      "id": "c",
+      "title": "日本空港ビルデング｜羽田空港旅客ターミナル利用実績（2025暦年）",
+      "url": "https://www.tokyo-airport-bldg.co.jp/files/result/000016956.pdf"
+    },
+    {
+      "id": "d",
+      "title": "北京首都国際空港｜2025年決算・旅客内訳",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602636.pdf"
+    },
+    {
+      "id": "e",
+      "title": "北京首都国際空港｜2025年末のネットワーク",
+      "url": "https://www.bcia.com.cn/gsjj.html"
+    },
+    {
+      "id": "f",
+      "title": "首都機場集団｜大興空港の2025年（2026年1月6日発表）",
+      "url": "https://www.cah.com.cn/content/2026/01-06/7414107129503551488.html"
+    },
+    {
+      "id": "g",
+      "title": "北京市重点站区管理委員会｜首都空港の位置・旅客施設",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjsdgjjc/bjsdgjjcjs/202410/t20241012_3917766.html"
+    },
+    {
+      "id": "h",
+      "title": "北京市重点站区管理委員会｜大興空港の敷地・建築と設計目標",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjdxgjjc/bjdxgjjcjs/202410/t20241012_3917907.html"
+    },
+    {
+      "id": "i",
+      "title": "北京市重点站区管理委員会｜首都空港の歩み",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjsdgjjc/bjsdgjjcjs/202410/t20241012_3917762.html"
+    },
+    {
+      "id": "j",
+      "title": "大興空港建設事業｜環境保護検収報告書・位置図",
+      "url": "https://www.cah.com.cn/u/cms/sss/202009/04082819zxvr.pdf"
+    },
+    {
+      "id": "k",
+      "title": "中国民用航空局｜空港事例の施設諸元（2017年7月時点）",
+      "url": "https://www.caac.gov.cn/PHONE/HDJL/YJZJ/202402/P020240228614123329112.pdf"
+    },
+    {
+      "id": "l",
+      "title": "中国国際航空｜北京のハブ空港",
+      "url": "https://webresource.airchina.com.cn/zh-CN/content/travel_info/preparing/conditions/destination/china/bjs/"
+    },
+    {
+      "id": "m",
+      "title": "北京市重点站区管理委員会｜大興空港のシティターミナルと航空会社",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjdxgjjc/bjdxgjjcjb/202410/t20241012_3917978.html"
+    }
+  ],
+  "airports": [
+    {
+      "code": "PEK",
+      "icao": "ZBAA",
+      "name": "北京首都国際空港",
+      "english": "Beijing Capital International Airport",
+      "story": "同じ「北京行き」でも、街に近づく方角は違う。首都空港から窓の外を眺めると、中心街は南西の方角にある。",
+      "area": "北京市の北東部、朝陽区と順義区にまたがる。中心部まで約25 km。",
+      "opened": 1958,
+      "terminals": "T1・T2・T3が順に誕生。北京市の旅客案内にはT2・T3が載る。",
+      "floor": "T2本館 33.6万 m²。T3は2008年の供用開始時で98.6万 m²。",
+      "site": "同じ範囲の敷地面積を確認できず、ここでは掲載を見送った。",
+      "runways": [
+        3800,
+        3200,
+        3800
+      ],
+      "runwayDate": "2017年7月の施設記録",
+      "network": "2025年末の定期商業便は54社（貨物専業6社を含む）。旅客便の就航先は217都市、226地点。同じ都市でも空港が違えば別の地点になる。",
+      "carrier": "中国国際航空の基地。T3の出発ロビーから国内線にも長距離国際線にもつながる。",
+      "history": [
+        {
+          "year": 2023,
+          "people": 52879156
+        },
+        {
+          "year": 2024,
+          "people": 67367428
+        },
+        {
+          "year": 2025,
+          "people": 70742712
+        }
+      ],
+      "flights": 442046,
+      "cargo": 1550926,
+      "internationalRegional": 17271689,
+      "shareBasis": "国際線14,658,375人に香港・マカオ・台湾線2,613,314人を加算。",
+      "sources": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "g",
+        "i",
+        "k",
+        "l"
+      ],
+      "coords": [
+        116.6,
+        40.08
+      ],
+      "routeExamples": [
+        {
+          "code": "HND",
+          "city": "東京・羽田",
+          "coords": [
+            139.78,
+            35.55
+          ],
+          "period": "2026年冬ダイヤ",
+          "url": "https://www.ana.co.jp/ja/cn/plan-book/promotions/multiple-routes-flight-resumption/"
+        },
+        {
+          "code": "KIX",
+          "city": "大阪・関西",
+          "coords": [
+            135.24,
+            34.43
+          ],
+          "period": "2026年冬ダイヤ",
+          "url": "https://www.ana.co.jp/ja/cn/plan-book/promotions/multiple-routes-flight-resumption/"
+        }
+      ]
+    },
+    {
+      "code": "PKX",
+      "icao": "ZBAD",
+      "name": "北京大興国際空港",
+      "english": "Beijing Daxing International Airport",
+      "story": "広い空港なのに、旅客が集まる場所は一つ。北京と河北にまたがる敷地の中央から、五本の搭乗棟が手の指のように伸びる。",
+      "area": "北京市大興区と河北省廊坊市の境。天安門広場から南へ直線で約46 km。",
+      "opened": 2019,
+      "terminals": "中央の旅客ターミナル1棟に五つの搭乗棟を接続。",
+      "floor": "旅客ターミナル本体 70万 m²。鉄道や駐車場を含む複合施設全体とは集計範囲が違う。",
+      "site": "当期整備用地 27 km²（北京市内15.6、河北省内11.4）。設計上の年間旅客数は7,200万人。",
+      "runways": [
+        3400,
+        3800,
+        3800,
+        3800
+      ],
+      "runwayDate": "2021年2月時点の民間用滑走路",
+      "network": "2026年1月公表の運営資料では、乗り入れ71社。旅客路線は約180路線で、うち約40路線が国際・地区線。カサブランカやマスカットへもネットワークが広がった。",
+      "carrier": "中国南方航空・中国東方航空などが就航。草橋では、この2社の一部国際便の手続きが街なかで始まる。",
+      "history": [
+        {
+          "year": 2023,
+          "people": 39410776
+        },
+        {
+          "year": 2024,
+          "people": 49441029
+        },
+        {
+          "year": 2025,
+          "people": 53618949
+        }
+      ],
+      "flights": 345791,
+      "cargo": 369160,
+      "internationalRegional": 5890500,
+      "shareBasis": "国際・地区線589.05万人（空港運営者の公表値）から概算。",
+      "sources": [
+        "a",
+        "b",
+        "c",
+        "f",
+        "h",
+        "j",
+        "m"
+      ],
+      "coords": [
+        116.41,
+        39.51
+      ],
+      "routeExamples": [
+        {
+          "code": "CMN",
+          "city": "カサブランカ",
+          "coords": [
+            -7.59,
+            33.37
+          ],
+          "period": "2025年1月の再開",
+          "url": "https://english.beijing.gov.cn/latest/news/202501/t20250122_3995799.html"
+        },
+        {
+          "code": "MCT",
+          "city": "マスカット",
+          "coords": [
+            58.28,
+            23.59
+          ],
+          "period": "2025年11月の開設発表",
+          "url": "https://english.beijing.gov.cn/latest/news/202511/t20251117_4282967.html"
+        }
+      ]
+    }
+  ]
+}

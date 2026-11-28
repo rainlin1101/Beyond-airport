@@ -1,0 +1,82 @@
+[
+  {
+    "id": "777-300er",
+    "file": "aircraft/hk-777-300er.webp",
+    "title": "北京から香港へ到着する777-300ER（B-KPP、2019年）",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_B777-300ER_(B-KPP)_@_HKG,_March_2019.jpg",
+    "changes": "全景を縮小してWebPに変換。ハブ紹介の丸い尾翼写真は同じ原作から切り抜き。加工した画像にも上記のライセンスを適用。"
+  },
+  {
+    "id": "b-hnl",
+    "file": "aircraft/hk-b-hnl.webp",
+    "title": "香港を飛ぶ777初号機 B-HNL（2011年7月、引退前）",
+    "author": "Toby Lam",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Boeing_777-200_B-HNL_HKG.jpg",
+    "changes": "全景を縮小してWebPに変換。加工した画像にも上記のライセンスを適用。"
+  },
+  {
+    "id": "747-8f",
+    "file": "aircraft/hk-747-8f.webp",
+    "title": "貨物地区へ地上走行するキャセイの747-8F（2018年）",
+    "author": "Vismay Bhadra",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:CATHAY_CARGO.jpg",
+    "changes": "全景を縮小してWebPに変換。加工した画像にも上記のライセンスを適用。"
+  },
+  {
+    "id": "a350-1000",
+    "file": "aircraft/hk-a350-1000.webp",
+    "title": "アムステルダムでのA350-1000（B-LXF、2026年10月）",
+    "author": "VynedJ",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:B-LXF_at_AMS_20261006.jpg",
+    "changes": "全景を縮小してWebPに変換。加工した画像にも上記のライセンスを適用。"
+  },
+  {
+    "id": "a350-900",
+    "file": "aircraft/hk-a350-900.webp",
+    "title": "パリで見かけたA350-900（B-LRP、2025年）",
+    "author": "Zima Savolainen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_B-LRP_A350-900.jpg",
+    "changes": "全景を縮小してWebPに変換。加工した画像にも上記のライセンスを適用。"
+  },
+  {
+    "id": "a321neo",
+    "file": "aircraft/hk-a321neo.webp",
+    "title": "香港の上空を飛ぶA321neo（B-HPB、2024年12月）",
+    "author": "LN9267",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_B-HPB_run_CX472(Hong_Kong_International_Airport_to_Taiwan_Taipei_Taoyuan_International_Airport)_14-12-2024.jpg",
+    "changes": "全景を縮小してWebPに変換。加工した画像にも上記のライセンスを適用。"
+  },
+  {
+    "id": "a330-300",
+    "file": "aircraft/hk-a330-300.webp",
+    "title": "シンガポールの駐機場に立つA330-300（B-HLF、2007年撮影）",
+    "author": "Terence Ong",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Airbus_A330-300,_SIN.jpg",
+    "changes": "全景を縮小してWebPに変換。加工した画像にも上記のライセンスを適用。"
+  },
+  {
+    "id": "747-400erf",
+    "file": "aircraft/hk-747-400erf.webp",
+    "title": "キャセイの747-400ERF（B-LIA、2021年撮影）",
+    "author": "Md Shaifuzzaman Ayon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:B-LIA_-_Boeing_747-467F(ER)_-_Cathay_Pacific_Cargo_Airlines.jpg",
+    "changes": "全景を縮小してWebPに変換。加工した画像にも上記のライセンスを適用。"
+  }
+]

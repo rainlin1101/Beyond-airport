@@ -1,0 +1,60 @@
+{
+  "transit": {
+    "hkg": [
+      {
+        "mode": "鉄道",
+        "label": "市内の香港駅へ",
+        "from": "機場駅",
+        "to": "香港駅",
+        "km": "",
+        "time": "約24分",
+        "note": "香港に入境したあと、機場快綫で香港島へ。九龍駅までは約22分です。",
+        "url": "https://www.mtr.com.hk/en/customer/services/timetable_index.html"
+      },
+      {
+        "mode": "船",
+        "label": "大湾区の港へ",
+        "from": "海天中轉大樓",
+        "to": "深圳・蛇口などの対象港",
+        "time": "乗継専用フェリー",
+        "note": "香港に入境せずに船へ乗り継ぐ対象旅客向け。運航する港や接続条件は便によって変わります。",
+        "url": "https://www.hongkongairport.com/en/transport/mainland-connection/ferry-transfer.page"
+      },
+      {
+        "mode": "バス",
+        "label": "大橋を渡る",
+        "from": "海天中轉大樓",
+        "to": "マカオ側の口岸",
+        "time": "乗継専用バスの例",
+        "note": "対象の乗継旅客は、空港の制限区域側から港珠澳大橋経由でマカオへ。市内行きバスとは乗り場も利用条件も異なります。",
+        "url": "https://www.hongkongairport.com/en/media-centre/press-release/2023/pr_1676"
+      }
+    ]
+  },
+  "runways": [
+    {
+      "code": "HND",
+      "value": 4,
+      "year": 2026,
+      "note": "A・B・C・Dの4本。羽田の滑走路を数えた値です。",
+      "url": "https://www.mlit.go.jp/koku/haneda/about/"
+    },
+    {
+      "code": "HKG",
+      "value": 3,
+      "year": 2024,
+      "note": "11月28日に北・中央・南の3本を組み合わせる体制が始まりました。",
+      "url": "https://threerunwaysystem.hongkongairport.com/en/three-runway-system/project-updates/hong-kong-international-airport-commissions-three-runway-system/"
+    }
+  ],
+  "runwayHistory": [
+    [
+      "北滑走路の供用・中央改修中（2022）",
+      2
+    ],
+    [
+      "三滑走路体制（2024）",
+      3
+    ]
+  ]
+}

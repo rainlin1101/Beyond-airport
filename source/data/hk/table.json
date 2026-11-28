@@ -1,0 +1,195 @@
+{
+  "title": "香港の台所と食文化",
+  "recipes": [
+    {
+      "id": "milk-tea",
+      "name": "香港式ミルクティー",
+      "reading": "港式奶茶 ／ ゴンシッ・ナーイチャー",
+      "lead": "茶葉を合わせ、布袋に茶湯を通して一杯を仕上げよう。茶師の道具と手の動きが、香港の奶茶の味を作る。",
+      "image": "hk-food/milk-tea.svg",
+      "notes": [
+        {
+          "title": "茶葉は一種類ずつ、粒の大きさを見る",
+          "text": "茶師は粗い葉と細かい葉を見比べ、仕上げたい一杯に合わせて配合する。材料は同じ紅茶でも、一杯の個性はもうここから始まる。",
+          "source": "hk-food-craft"
+        },
+        {
+          "title": "配合は茶師の手の内",
+          "text": "粒の大きさを組み合わせると、湯が袋を通る速さも変わる。茶葉の香りや口当たりを思い浮かべ、自分の組み合わせを決めよう。",
+          "source": "hk-food-craft"
+        },
+        {
+          "title": "英国から伝わった紅茶が、香港の味になるまで",
+          "text": "英国式のミルクティーが伝わると、香港の厨房では布袋と二つのポットで濃くいれる方法や、無糖練乳を合わせる習慣が育った。",
+          "source": "hk-food-post"
+        },
+        {
+          "title": "布袋に残る色が、飲み物の愛称に",
+          "text": "茶湯を別のポットへ、布袋を通してもう一度。白い布は何度も使ううちに茶色に染まり、その姿から「絲襪奶茶」と呼ばれるようになった。",
+          "source": "hk-food-post"
+        },
+        {
+          "title": "切手に残ったのは、できあがりより手の動き",
+          "text": "カップの淡奶に濃い茶湯を注ぐと、こはく色が一気に明るくなる。この一連の製作技術は2017年に香港の無形文化遺産代表リストに入り、2023年には切手にもなった。",
+          "source": "hk-food-post"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "coarse-tea",
+          "name": "粗めの紅茶葉",
+          "origin": "茶餐廳の茶葉缶",
+          "context": "葉の粒をそろえて並べると、同じ紅茶にも大きさの違いが見える。"
+        },
+        {
+          "id": "fine-tea",
+          "name": "細かい紅茶葉",
+          "origin": "茶師の配合台",
+          "context": "茶葉の細かさと配合で、布袋を湯が通る速さも変わる。"
+        },
+        {
+          "id": "milk",
+          "name": "淡奶（エバミルク）",
+          "origin": "茶餐廳のカップ",
+          "context": "水分を一部のぞいた無糖の濃縮乳。濃い紅茶を受け止める。"
+        }
+      ]
+    },
+    {
+      "id": "pineapple-bun",
+      "name": "菠蘿油",
+      "reading": "ボーローヤウ ／ バター入りパイナップルパン",
+      "lead": "温かいパンに冷たいバターを一切れ。二つの温度が出会うところまで、茶餐廳のおやつを仕上げよう。",
+      "image": "hk-food/pineapple-bun.svg",
+      "notes": [
+        {
+          "title": "果物の名前をもつパン",
+          "text": "菠蘿はパイナップル。昔ながらの菠蘿包の由来は、こんがり焼けた表面の模様にある。日本のメロンパンと並べたら、まずどこを見比べたい？",
+          "source": "hk-food-toast"
+        },
+        {
+          "title": "皮とパンは別々の生地",
+          "text": "甘い皮をふんわりしたパン生地の上に重ねて焼く。香ばしさを受け持つのは上、バターの柔らかさを受け止めるのは中。",
+          "source": "hk-food-inventory"
+        },
+        {
+          "title": "横に開くと、白い中身が見える",
+          "text": "温かい菠蘿包の切り口を少し開く。次に挟む一切れが溶け切るまでの短い時間も、このおやつのおいしさだ。",
+          "source": "hk-food-bakery"
+        },
+        {
+          "title": "もうひと文字加えると、注文が変わる",
+          "text": "菠蘿包にバターを挟んだものが菠蘿油。旺角の金華冰廳では、厚く切ったバターを挟んで出す。隣には香港式ミルクティーがよく似合う。",
+          "source": "hk-food-bakery"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "bun",
+          "name": "菠蘿包",
+          "origin": "街のパン屋",
+          "context": "ふんわりしたパンの上に、ぱりっとした甘い皮を重ねて焼く。"
+        },
+        {
+          "id": "butter",
+          "name": "冷たいバター",
+          "origin": "茶餐廳の冷蔵ケース",
+          "context": "角の立った一切れを温かいパンに。溶け始める瞬間も食感のうち。"
+        }
+      ]
+    },
+    {
+      "id": "har-gow",
+      "name": "蝦餃",
+      "reading": "ハーガウ ／ エビ蒸し餃子",
+      "lead": "薄い皮にひだを寄せたら、竹のせいろへ。ふたを上げて、エビの色が透ける瞬間を見てみよう。",
+      "image": "hk-food/har-gow.svg",
+      "notes": [
+        {
+          "title": "色の手がかりはエビ",
+          "text": "ふたを開けると、中のエビがほんのり透ける。蝦餃は見た目からあんを想像できる点心だ。",
+          "source": "hk-food-dim"
+        },
+        {
+          "title": "蒸気に当たると変わる皮",
+          "text": "手のひらに載る一枚を薄く広げる。蒸し上がりの皮は半透明。ほかの点心と並んでも、エビの橙色が目印になる。",
+          "source": "hk-food-dim"
+        },
+        {
+          "title": "つまんで寄せて、ひだを作る",
+          "text": "薄い皮を破らず、あんを包む。縁のひだを眺めると、一個ずつ指を動かした点心師の仕事が見えてくる。",
+          "source": "hk-food-dim"
+        },
+        {
+          "title": "一人一皿にしなくても",
+          "text": "せいろの中央に置けば、卓を囲んだ人がそれぞれ一つずつ取れる。広東の飲茶の楽しみは、お茶の合間に少しずつ何種類もの点心を分けること。",
+          "source": "hk-food-dim"
+        },
+        {
+          "title": "ワゴンに載っているのは何だろう",
+          "text": "蓮香樓では、せいろを積んだワゴンが客席を回る。湯気の先を見て一つ選ぶ。厨房から注文した分が届く店とはまた違う、お茶の時間だ。",
+          "source": "hk-food-trolley"
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "shrimp",
+          "name": "むきエビ",
+          "origin": "点心の厨房",
+          "context": "粗く刻めば、薄い皮越しに形と色が見えやすい。"
+        },
+        {
+          "id": "wrapper",
+          "name": "蝦餃の皮",
+          "origin": "点心師の作業台",
+          "context": "白っぽい皮が蒸気の中で透き通り、あんの色が見え始める。"
+        }
+      ]
+    }
+  ],
+  "life": [],
+  "sources": [
+    {
+      "id": "hk-food-craft",
+      "title": "香港記憶｜茶師の道具といれ方",
+      "url": "https://slscdn.hkmemory.hk/en/collections-ichhk_ii-hong_kong_style_milk_tea_making_technique-ingredients_utensils_and_brewing_process.html",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hk-food-post",
+      "title": "香港郵政｜切手になった港式奶茶の技",
+      "url": "https://gia.info.gov.hk/general/202305/18/P2023051600277_419494_1_1684310439100.pdf",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hk-food-toast",
+      "title": "ミシュランガイド｜茶餐廳の厨房で生まれた料理",
+      "url": "https://guide.michelin.com/my/en/article/features/evolution-of-cha-chaan-teng-hong-kong-s-iconic-dishes-and-local-dining-culture",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hk-food-inventory",
+      "title": "香港非物質文化遺産事務所｜無形文化遺産目録",
+      "url": "https://www.icho.hk/documents/Intangible-Cultural-Heritage-Inventory/2024/ich_inventory_2024_en.pdf",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hk-food-bakery",
+      "title": "香港旅遊発展局｜旺角の金華冰廳",
+      "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-kam-wah-cafe.html",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hk-food-dim",
+      "title": "香港旅遊発展局｜蝦餃・燒賣・蛋撻のつくり",
+      "url": "https://www.discoverhongkong.com/eng/food-and-drink/a-beginner-s-guide-to-dim-sum-must-order-dishes.html",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "hk-food-trolley",
+      "title": "香港旅遊発展局｜蓮香樓の点心ワゴン",
+      "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-lin-heung-tea-house.html",
+      "date": "2026-11-28"
+    }
+  ]
+}

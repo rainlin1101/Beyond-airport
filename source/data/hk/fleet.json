@@ -1,0 +1,117 @@
+{
+  "date": "現役機種は2026年6月末の機材表と公式案内で確認。B-HNLは2018年退役。",
+  "fleetSource": "https://www.irasia.com/listco/hk/swire/press/p260805.htm",
+  "checked": "2026-11-28",
+  "models": [
+    {
+      "id": "777-300er",
+      "name": "Boeing 777-300ER｜旅客機",
+      "length": 73.9,
+      "span": 64.8,
+      "engines": 2,
+      "title": "遠くからもわかる長い胴体",
+      "story": "翼の端は、外へ向かって後ろに流れる形。同じ777でも、試験機だったB-HNLよりずっと胴体が長い。",
+      "detail": "改修機の一部にはアリア・スイートを搭載。同じ型式でも客室構成は機体ごとに確認できる。",
+      "techSource": "https://www.boeing.com/productstory/Commercial_Airplanes_Reference_Guide.pdf",
+      "cabinSource": "https://news.cathaypacific.com/cathay-pacific-unveils-aria-suite-a-new-way-to-experience-air-travel-j2i23c"
+    },
+    {
+      "id": "b-hnl",
+      "name": "Boeing 777-200 B-HNL｜保存機",
+      "length": 63.7,
+      "span": 60.9,
+      "engines": 2,
+      "title": "旅客機として働いた、世界初の777",
+      "story": "1994年6月12日に初飛行した機体が、2000年にキャセイへ引き渡された。試験機が役目を終えてから、定期便の旅客機としてもう一つの人生を歩んだ。",
+      "detail": "2018年、香港から米国ツーソンへ最後の旅をした。写真は引退前の香港での姿。",
+      "techSource": "https://www.boeing.com/productstory/Commercial_Airplanes_Reference_Guide.pdf",
+      "cabinSource": "https://news.cathaypacific.com/cathay-pacific-boeing-to-donate-world-s-1st-777-to-aviation-museum-191281"
+    },
+    {
+      "id": "747-8f",
+      "name": "Boeing 747-8F｜貨物専用機",
+      "length": 76.3,
+      "span": 68.4,
+      "engines": 4,
+      "title": "鼻先から荷物を入れるジャンボ",
+      "story": "機首の上にあるのは操縦室。その下のノーズドアを開けると、長い荷物を正面から積み込める。",
+      "detail": "FはFreighter。荷物を運ぶために造られた機体で、横から見ると長い胴体に客室窓がほとんどない。",
+      "techSource": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "cabinSource": "https://www.cathaycargo.com/en-us/helpsupport/aircrafttypes/b7478f.aspx"
+    },
+    {
+      "id": "a350-1000",
+      "name": "Airbus A350-1000｜旅客機",
+      "length": 73.79,
+      "span": 64.75,
+      "engines": 2,
+      "title": "足元で見分ける長いA350",
+      "story": "主脚の車輪に注目。片側に三列、六輪が並ぶ。横から見るとA350-900と区別しやすい手がかりになる。",
+      "detail": "窓を囲む黒い縁取り、翼端の柔らかな曲線も、この機体の目印。",
+      "techSource": "https://www.airbus.com/sites/g/files/jlcbta136/files/2022-02/Airbus-family-figures-booklet.pdf",
+      "cabinSource": "https://www.cathaypacific.com/cx/en_LK/flying-with-us/aircraft-and-fleet.html"
+    },
+    {
+      "id": "a350-900",
+      "name": "Airbus A350-900｜旅客機",
+      "length": 66.8,
+      "span": 64.75,
+      "engines": 2,
+      "title": "兄弟機とほぼ同じ翼幅",
+      "story": "真横から見ると、主脚は片側に二列、四輪。-1000より胴体は短いが、翼幅はほぼ同じだ。",
+      "detail": "背景の旅客ターミナルと重ねると、上へ伸びる翼端が見つけやすい。",
+      "techSource": "https://www.airbus.com/sites/g/files/jlcbta136/files/2022-02/Airbus-family-figures-booklet.pdf",
+      "cabinSource": "https://www.cathaypacific.com/cx/en_LK/flying-with-us/aircraft-and-fleet.html"
+    },
+    {
+      "id": "a321neo",
+      "name": "Airbus A321neo｜旅客機",
+      "length": 44.51,
+      "span": 35.8,
+      "engines": 2,
+      "title": "一本の通路で香港と近隣都市を結ぶ",
+      "story": "香港から台北へ向かったB-HPBを下から見た一枚。キャセイのA321neoは、客室中央に通路が一本通る。",
+      "detail": "大型の頭上収納や各席のモニターなど、同社はこの大きさの機体でも客室の過ごし方に工夫を凝らした。",
+      "techSource": "https://www.aircraft.airbus.com/en/aircraft/a320-family/a321neo",
+      "cabinSource": "https://www.cathaypacific.com/cx/en_LK/flying-with-us/aircraft-and-fleet.html"
+    },
+    {
+      "id": "a330-300",
+      "name": "Airbus A330-300｜旅客機",
+      "length": 63.66,
+      "span": 60.3,
+      "engines": 2,
+      "title": "シンガポールで見つけた昔の緑",
+      "story": "写真の胴体の帯と尾翼を、香港に着陸する777-300ERの写真と見比べてみよう。撮影時期が違うと、同じ会社でも見え方が少し変わる。",
+      "detail": "A330-300はエンジンが二つ、客室に二本の通路を持つワイドボディ機。",
+      "techSource": "https://www.airbus.com/sites/g/files/jlcbta136/files/2022-04/Airbus-A330-Facts-and-Figures-April-2022.pdf",
+      "cabinSource": "https://www.cathaypacific.com/cx/en_LK/flying-with-us/aircraft-and-fleet.html"
+    },
+    {
+      "id": "747-400erf",
+      "name": "Boeing 747-400ERF｜貨物専用機",
+      "length": 70.7,
+      "span": 64.4,
+      "engines": 4,
+      "title": "翼端に立つ、小さな板",
+      "story": "747-8Fと見比べると、-400ERFの翼端には上へ折れたウイングレットがある。短い上層部と四つのエンジンも探してみよう。",
+      "detail": "胴体横の貨物扉も使って、旅客の席の代わりに大きな貨物パレットを運ぶ。",
+      "techSource": "https://www.boeing.com/productstory/Commercial_Airplanes_Reference_Guide.pdf",
+      "cabinSource": "https://www.cathaycargo.com/en-us/about-us/our-stories.html"
+    }
+  ],
+  "sources": [
+    [
+      "キャセイの機材構成（2026年中間発表）",
+      "https://www.irasia.com/listco/hk/swire/press/p260805.htm"
+    ],
+    [
+      "公式機種案内",
+      "https://www.cathaypacific.com/cx/en_LK/flying-with-us/aircraft-and-fleet.html"
+    ],
+    [
+      "貨物専用機の運航",
+      "https://www.cathaycargo.com/en-us/about-us/our-stories.html"
+    ]
+  ]
+}

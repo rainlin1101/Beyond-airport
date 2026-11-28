@@ -1,0 +1,21 @@
+{
+  "maps": {
+    "hkg": "hk-airport/map.svg"
+  },
+  "art": {
+    "hkg": "hk-airport/arrival.svg"
+  },
+  "featureImages": {
+    "hkg/bridge": "hk-airport/bridge.svg",
+    "hkg/island": "hk-airport/island.svg",
+    "hkg/japan": "hk-airport/japan.svg",
+    "hkg/cargo": "hk-airport/cargo.svg",
+    "hkg/skypier": "hk-airport/skypier.svg",
+    "hkg/checkin": "hk-airport/checkin.svg",
+    "hkg/runways": "hk-airport/runways.svg",
+    "hkg/t2": "hk-airport/t2.svg",
+    "hkg/kaitak": "photos/hk-kaitak.webp",
+    "hkg/roof": "photos/hk-roof.webp",
+    "hkg/move": "hk-airport/map.svg"
+  }
+}

@@ -1,0 +1,65 @@
+main[data-destination="hong-kong"] {
+  --harbour:#126961;
+  --harbour-ink:#173f40;
+  --tile:#fffaf0;
+}
+main[data-destination="hong-kong"] .welcome {background:var(--tile);border-color:#c2d6c8}
+main[data-destination="hong-kong"] .welcome>img {object-fit:contain;background:#d6e7e2}
+main[data-destination="hong-kong"] .wayfinding a {border-color:#90b7ab}
+main[data-destination="hong-kong"] .wayfinding a:hover {background:#dcf1e9}
+main[data-destination="hong-kong"] .market-tray img {display:block;width:100%;height:auto;max-height:100px;object-fit:contain}
+main[data-destination="hong-kong"] .market-hero img {display:block;max-height:240px;width:100%;object-fit:contain}
+main[data-destination="hong-kong"] .kitchen .served {width:100%;object-fit:contain;background:#f2ecdc}
+main[data-destination="hong-kong"] .inline-art img {object-fit:contain;width:100%;max-height:380px;background:#ebf2e9}
+main[data-destination="hong-kong"] .airport-door.hub-door .hub-entry:not(:first-of-type) {margin-top:1rem;border-top:1px solid #c2d3c9;padding-top:1rem}
+main[data-destination="hong-kong"] .regional-vessel {width:100%;height:auto;display:block}
+main[data-destination="hong-kong"] .market-view .market-paper {border-top:4px solid var(--harbour)}
+main[data-destination="hong-kong"] .custom-map {width:100%;height:100%;object-fit:fill}
+main[data-destination="hong-kong"] .market-interior {display:block;width:100%;max-height:315px;object-fit:cover;border-radius:14px}
+main[data-destination="hong-kong"] .welcome>img {max-width:none;width:52%;border-radius:20px;float:right;margin:0 0 20px 22px}
+@media(max-width:760px){main[data-destination="hong-kong"] .welcome>img {float:none;width:100%;margin:0 auto 1rem}}
+.site-header .bar {
+  height: auto;
+  min-height: 48px;
+  flex-wrap: wrap;
+}
+.site-header .menu-toggle { display: none }
+.site-header .brand, .site-header nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+@media (max-width: 820px) {
+  .site-header .bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 8px;
+    width: calc(100% - 28px);
+  }
+  .site-header .brand { font-size: clamp(16px, 4.2vw, 20px); gap: 5px }
+  .site-header .logo { flex: 0 0 18px; height: 22px }
+  .site-header .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 3px 8px;
+    background: transparent;
+    border: 0;
+    font-size: 13px;
+  }
+  .site-header .menu-toggle::after {
+    content: ""; width: 7px; height: 7px;
+    border: solid currentColor; border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+  .site-header .menu-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg) }
+  .site-header nav { display: none; grid-column: 1 / -1 }
+  .site-header .menu-toggle[aria-expanded="true"] + nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 16px;
+    border-top: 1px solid var(--line);
+  }
+  .site-header nav a { padding: 0 6px; font-size: 14px }
+}

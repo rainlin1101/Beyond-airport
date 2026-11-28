@@ -1,0 +1,168 @@
+{
+  "period": "2025暦年（1〜12月）",
+  "checked": "2026-11-28",
+  "publisher": "香港機場管理局・12月交通統計（速報値）",
+  "comparisonNote": "香港は発着客に加え、乗り継ぎ客・通過客を2回ずつ計上。羽田は国内線と国際線のターミナル利用旅客数の合計で、国際線通過客は到着・出発で各1人。集計範囲に違いがある。",
+  "historyNote": "各年12月公表の速報。「過去12か月」の欄を使用。旅客数と貨物量は千人・千トン、発着は5回単位に丸めた値。",
+  "methodology": "香港の貨物には輸出入と積み替えを含み、積み替えは2回数える。発着回数は旅客便・貨物便・非営利便を含む民間国際便の離着陸。軍用便・ローカル便を除く。香港の年度は4月から翌年3月で、ここで示す数値はすべて暦年。",
+  "haneda": {
+    "code": "HND",
+    "name": "羽田",
+    "passengers": 91585061,
+    "year": 2025
+  },
+  "sources": [
+    {
+      "id": "hkstat23",
+      "title": "香港機場管理局｜2023年12月交通統計・暦年値",
+      "url": "https://www.hongkongairport.com/iwov-resources/file/the-airport/hkia-at-a-glance/facts-figures/Dec2023e.pdf"
+    },
+    {
+      "id": "hkstat24",
+      "title": "香港機場管理局｜2024年12月交通統計・暦年値",
+      "url": "https://www.hongkongairport.com/iwov-resources/file/the-airport/hkia-at-a-glance/facts-figures/Dec2024_statistics_e.pdf"
+    },
+    {
+      "id": "hkstat25",
+      "title": "香港機場管理局｜2025年12月交通統計・暦年値",
+      "url": "https://www.hongkongairport.com/iwov-resources/file/the-airport/hkia-at-a-glance/facts-figures/Dec2025_statistics_e.pdf"
+    },
+    {
+      "id": "hkfacts",
+      "title": "香港機場管理局｜空港ファクトシート（2026年9月版）",
+      "url": "https://www.hongkongairport.com/iwov-resources/file/the-airport/hkia-at-a-glance/facts-figures/HKIA_FactSheet_2606_EN.pdf"
+    },
+    {
+      "id": "hkannual",
+      "title": "香港機場管理局｜2025暦年の実績と新規就航先",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1849"
+    },
+    {
+      "id": "hkcargo",
+      "title": "香港機場管理局｜ACIの2025年航空貨物ランキング",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1859"
+    },
+    {
+      "id": "hkdate",
+      "title": "香港機場管理局｜現在の空港の開港日",
+      "url": "https://www.hongkongairport.com/en/the-airport/hkia-at-a-glance/fact-figures.page"
+    },
+    {
+      "id": "hkt2",
+      "title": "香港機場管理局｜T2出発施設の供用開始",
+      "url": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1868"
+    },
+    {
+      "id": "hk3rs",
+      "title": "香港機場管理局｜三滑走路システムの開業と長期目標",
+      "url": "https://threerunwaysystem.hongkongairport.com/en/three-runway-system/project-updates/hong-kong-international-airport-commissions-three-runway-system/"
+    },
+    {
+      "id": "hkana",
+      "title": "ANA｜羽田・香港 2026年度冬期の運航計画",
+      "url": "https://www.ana.co.jp/ja/hk/plan-book/promotions/latest-flight-hk/"
+    },
+    {
+      "id": "hkhnd",
+      "title": "日本空港ビルデング｜2025暦年 羽田空港旅客ターミナル利用実績",
+      "url": "https://www.tokyo-airport-bldg.co.jp/files/result/000016956.pdf"
+    },
+    {
+      "id": "hkhndcargo",
+      "title": "東京税関羽田税関支署｜2025暦年の国際航空貨物取扱量",
+      "url": "https://www.customs.go.jp/tokyo/narita_haneda-cargo/haneda_kamotsuryo2025.pdf"
+    }
+  ],
+  "airports": [
+    {
+      "code": "HKG",
+      "icao": "VHHH",
+      "name": "香港国際空港",
+      "english": "Hong Kong International Airport",
+      "story": "旅客のグラフの横で、貨物のグラフも見てみよう。2025年、香港はACIの集計で世界一の貨物取扱量を記録した。",
+      "area": "香港島から北西へ約30 km。ランタオ島の北側、赤鱲角の空港島。",
+      "opened": 1998,
+      "openedLabel": "1998年7月6日（赤鱲角）",
+      "terminals": "T1とT2。T2は2025年9月にバス乗り場、2026年5月27日に旅客の出発施設が供用を開始した。",
+      "floor": "T1側は約77.2万 m²。T1本館・ミッドフィールドとサテライトのコンコース・スカイブリッジ・スカイピアを含む。T2は約38万 m²（2026年9月資料）。",
+      "site": "1,905 ha（19.05 km²）。2024年の三滑走路化の際、機場管理局は約10年先の年間旅客1億2,000万人、貨物1,000万トンという目標を掲げた。",
+      "runways": [
+        3800,
+        3800,
+        3800
+      ],
+      "runwayDate": "2026年9月の施設資料。北・中央・南の3本",
+      "network": "2026年9月の空港資料では、約140社が世界220超の目的地を結ぶ。2025年に加わった行き先には、ブリュッセルやダラスもある。",
+      "carrier": "香港を拠点とするキャセイパシフィック航空のほか、香港エクスプレス、香港航空、グレーターベイ航空などが就航する。",
+      "history": [
+        {
+          "year": 2023,
+          "people": 39503000
+        },
+        {
+          "year": 2024,
+          "people": 53054000
+        },
+        {
+          "year": 2025,
+          "people": 60992000
+        }
+      ],
+      "cargoHistory": [
+        {
+          "year": 2023,
+          "tonnes": 4332000
+        },
+        {
+          "year": 2024,
+          "tonnes": 4938000
+        },
+        {
+          "year": 2025,
+          "tonnes": 5070000
+        }
+      ],
+      "cargoNote": "輸出入と積み替えを含む暦年値。羽田では2025年の国際航空貨物が74万3,622トン（東京税関羽田税関支署）。羽田側は国際貨物に限るため、同じ条件での順位比較はできない。",
+      "flights": 394730,
+      "cargo": 5070000,
+      "sources": [
+        "hkstat23",
+        "hkstat24",
+        "hkstat25",
+        "hkfacts",
+        "hkannual",
+        "hkcargo",
+        "hkdate",
+        "hkt2",
+        "hk3rs",
+        "hkana",
+        "hkhnd",
+        "hkhndcargo"
+      ],
+      "coords": [
+        113.915,
+        22.309
+      ],
+      "routeExamples": [
+        {
+          "code": "HND",
+          "city": "東京・羽田",
+          "period": "2026年度冬期",
+          "url": "https://www.ana.co.jp/ja/hk/plan-book/promotions/latest-flight-hk/"
+        },
+        {
+          "code": "BRU",
+          "city": "ブリュッセル",
+          "period": "2025年に追加",
+          "url": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1849"
+        },
+        {
+          "code": "DFW",
+          "city": "ダラス",
+          "period": "2025年に追加",
+          "url": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1849"
+        }
+      ]
+    }
+  ]
+}

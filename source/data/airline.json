@@ -1,0 +1,92 @@
+{
+  "name": "中国国際航空",
+  "localName": "中国国际航空股份有限公司",
+  "english": "Air China Limited",
+  "iata": "CA",
+  "icao": "CCA",
+  "intro": "羽田から北京へ。首都空港の窓から、白い機体に濃紺の帯、赤い尾翼の模様が見える。そこに描かれた一羽の鳥から、中国の空をのぞいてみよう。",
+  "stories": [
+    [
+      "尾翼",
+      "尾翼の鳥に、三つの文字？",
+      "鳳凰を描いた赤い線。少し目を細めると、英語の「VIP」にも見えてくる。旅人を大切なお客さまとして迎えたいという思いを、同じ線に重ねたデザインだ。",
+      "logo"
+    ],
+    [
+      "北京",
+      "夏と冬、二度の大会をつないだ翼",
+      "前身の中国国際航空公司が誕生したのは1988年。中国のフラッグキャリアとして要人の特別便も担う。2008年夏と2022年冬、どちらの北京大会でも航空輸送を支えた。",
+      "history"
+    ],
+    [
+      "ハブ",
+      "北京で降りる人、北京で乗り継ぐ人",
+      "北京首都は国内各地から旅人が集まり、海外へ飛び立つ結節点。西南部の成都にも拠点がある。北京大興の開港時には中国南方航空や中国東方航空を中心に国際線を移す計画が進み、同じ北京でも駐機場の顔ぶれが変わった。",
+      "hubs"
+    ],
+    [
+      "提携",
+      "同じ飛行機に、二つの便名",
+      "中国国際航空もANAもスター アライアンスの一員。両社のコードシェアでは、一機にそれぞれの販売便名が付く。運航会社に目を向けると、予約時の便名と目の前の尾翼の関係がわかる。",
+      "ana"
+    ],
+    [
+      "客室",
+      "北京の建物が、機内の名前に",
+      "中国国際航空の英語の機内案内には「Forbidden Pavilion」という言葉が登場する。ファーストクラスの名称にも都の記憶を忍ばせる。機種によって客室の分け方まで違うので、機体図鑑の座席構成も開いてみよう。",
+      "service"
+    ]
+  ],
+  "stats": [
+    [
+      "国内旅客路線",
+      "394"
+    ],
+    [
+      "国際・地区旅客路線",
+      "131"
+    ],
+    [
+      "接続する国・地域",
+      "46"
+    ]
+  ],
+  "period": "2025年・中国国際航空の旅客路線",
+  "sources": [
+    [
+      "logo",
+      "鳳凰のマークに込めた意味",
+      "https://webresource.airchina.com.cn/en-US/content/about_us/civilization/logo/"
+    ],
+    [
+      "history",
+      "国航・会社紹介",
+      "https://webresource.airchina.com.cn/airchinacms/3/upload/resources/file/910.pdf"
+    ],
+    [
+      "hubs",
+      "北京市交通委員会・大興の開港計画",
+      "https://jtw.beijing.gov.cn/xxgk/dtxx/201907/t20190726_348858.html"
+    ],
+    [
+      "chengdu",
+      "中国国際航空・成都の拠点",
+      "https://www.airchina.com.cn/en-US/content/travel_info/preparing/conditions/destination/china/ctu/"
+    ],
+    [
+      "ana",
+      "ANA・中国国際航空との共同運航",
+      "https://www.ana.co.jp/en/jp/guide/plan/codeshare/ca/"
+    ],
+    [
+      "service",
+      "国航・ファーストクラスとビジネスクラス",
+      "https://www.airchina.us/US/GB/info/exclusive-vip-service/first-and-business-class.html"
+    ],
+    [
+      "report",
+      "中国国際航空・2025年ESG報告書",
+      "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042402955.pdf"
+    ]
+  ]
+}

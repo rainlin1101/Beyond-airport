@@ -1,0 +1,397 @@
+{
+  "title": "北京首都国際空港",
+  "subtitle": "龍の屋根の下を歩く",
+  "intro": "荷札に残った昔の地名、龍のうろこに似た天窓、入国したあとに乗る小さな電車。北京の北東にある空港を、目に留まった場所から歩いてみましょう。",
+  "points": [
+    {
+      "id": "code",
+      "label": "PEKの由来",
+      "x": 11,
+      "y": 12,
+      "kind": "ことば",
+      "heading": "荷札のPEKと、北京ダックの意外な共通点",
+      "text": "行き先はBeijingなのに、荷札にはPEK。手掛かりは、北京の昔の欧文表記「Peking」です。英語のメニューで見かける「Peking duck」にも、同じ街の名が残っています。",
+      "detail": "今度は「Peking duck」という英語の料理名を眺めてみてください。見慣れた北京ダックと、空港で見慣れたPEKが、同じひとつの地名でつながります。",
+      "source": "pek-name"
+    },
+    {
+      "id": "location",
+      "label": "街と空港",
+      "x": 17,
+      "y": 84,
+      "kind": "地理",
+      "heading": "北京に着く。街は窓のどちら側？",
+      "text": "地図の真ん中に北京市街を置くと、PEKは右上、大興のPKXは下。北京で待ち合わせるなら「どっちの空港に着く？」の一言で、迎えに行く方角まで変わります。",
+      "detail": "都心から空港を二つの方角にたどると、空港名も覚えやすくなります。手元のチケットにあるPEKは北東、PKXは南。名前を手がかりに、街の広がりを思い浮かべてみましょう。",
+      "source": "pek-geography"
+    },
+    {
+      "id": "t1",
+      "label": "旧T1",
+      "x": 23,
+      "y": 34,
+      "kind": "建築",
+      "heading": "昔のT1へ、いまはT2から歩いていく",
+      "text": "1980年生まれのT1は、2020年にいったん役目を終えました。その保安検査後のエリアがT2の西区サテライトに。2026年6月には、二つの建物を結ぶ通路も開きました。",
+      "detail": "このサテライトを使う便は、T2で搭乗手続きと保安検査を済ませてから歩いて向かいます。古い案内図の「1」と新しい案内の「T2西区」が、実は同じ建物の記憶を指しています。",
+      "source": "pek-t1",
+      "furtherSources": [
+        "pek-history"
+      ]
+    },
+    {
+      "id": "t2",
+      "label": "T2と日本の円借款",
+      "x": 29,
+      "y": 49,
+      "kind": "日中の空港史",
+      "heading": "予定より3年早く、乗客が来てしまった。",
+      "text": "1995年にこれくらい、と見込んだ旅客数に、北京は1992年のうちに届いてしまいました。新しい玄関をどれほど大きくするか。いまのT2には、その難問に取り組んだ中国と日本の接点があります。",
+      "detail": "円借款は、日本の政府開発援助（ODA）のうち、相手国が円で借りて返す仕組みです。3期を合わせた貸付の上限は300億円、実際の貸付額は228億7,700万円。これは貨物施設なども含む「北京首都空港整備事業」への貸付額です。中国側も国内資金を投じました。",
+      "source": "pek-jica-map,pek-jica-evaluation,pek-history",
+      "furtherSources": [
+        "pek-t1"
+      ],
+      "discovery": {
+        "type": "chronicle",
+        "frames": [
+          {
+            "label": "1992",
+            "title": "予測に追いついた人の波",
+            "text": "既存のターミナルはすでに二度拡張していました。それでも人の増え方は予測を超え、もう一つの旅客ターミナルが必要になりました。"
+          },
+          {
+            "label": "1993",
+            "title": "最初の円借款",
+            "text": "中国が進める首都空港の拡張に、日本のODAが加わります。最初の円借款契約は1993年。中国側の実施機関は民用航空を担う中国民用航空局でした。"
+          },
+          {
+            "label": "1995–96",
+            "title": "図面の床面積が倍に",
+            "text": "需要予測を見直し、新しい旅客ビルの計画は12万平方メートルから24万平方メートルへ。1995年、1996年には追加の円借款契約も結ばれました。"
+          },
+          {
+            "label": "1999",
+            "title": "搭乗口の窓から見えるもの",
+            "text": "9月に事業が完了し、この年にT2が開業。窓の外にある飛行機の駐機場も、荷物を運ぶ貨物ターミナルも、旅客ビルと一緒に整えた拡張事業の一部です。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "olympic",
+      "label": "T3の誕生",
+      "x": 70,
+      "y": 78,
+      "kind": "歴史",
+      "heading": "北京五輪の開会式より、ひと足早く",
+      "text": "2008年2月、首都空港にT3が開きました。夏のオリンピックを迎える北京にとって、競技場より先に世界の人が目にする大きな建物です。設計にはノーマン・フォスターのチームが加わりました。",
+      "detail": "旧来の空港に大きな玄関が加わったことで、空から来る人にも新しい北京の第一印象が生まれました。到着して最初に見上げる屋根までが、この時代の街を語る風景の一部です。",
+      "source": "pek-designer",
+      "furtherSources": [
+        "pek-history"
+      ]
+    },
+    {
+      "id": "roof",
+      "label": "屋根の色",
+      "x": 62,
+      "y": 56,
+      "kind": "建築",
+      "heading": "龍の「うろこ」は、何の窓？",
+      "text": "上から見ると、長くうねるT3の屋根には、うろこのような突起が並んでいます。実は南東を向いた天窓。館内に入って見上げると、今度は天井の格子が赤から金色へゆっくり移り変わります。",
+      "detail": "うろこの形をした窓は朝の光が差す方向を向き、天井の色は歩くにつれて変わります。龍の姿を屋根の外から眺めるときと、下から見上げるときで、同じ建物の楽しみ方が変わります。",
+      "source": "pek-ceiling,pek-skylights"
+    },
+    {
+      "id": "apm",
+      "label": "構内の列車",
+      "x": 61,
+      "y": 40,
+      "kind": "移動",
+      "heading": "入国したのに、スーツケースは次の駅",
+      "text": "羽田からT3Eに着く国際到着の例では、入国審査の先に列車が待っています。自動運転のシャトルで向かうのは同じT3のCエリア。預けた荷物との再会は、ひと乗りしたあとです。",
+      "detail": "街へ向かう電車を探すのは、このあとです。「APM」はT3の中の移動、「首都機場線」は市内への移動。二枚の窓から見える風景も、運んでいる旅の区間も違います。",
+      "source": "pek-ana",
+      "furtherSources": [
+        "pek-rail"
+      ]
+    },
+    {
+      "id": "gardens",
+      "label": "T3Eの庭",
+      "x": 76,
+      "y": 22,
+      "kind": "文化",
+      "heading": "北京で乗る前に、蘇州をひと歩き",
+      "text": "T3Eの国際線出発エリアには庭が二つ。「御園諧趣」は皇室の庭を思わせる造りで、「呉門煙雨」は蘇州が題材です。搭乗待ちのあいだに、北の都と南の水郷を見比べられます。",
+      "detail": "「呉門」は蘇州の別称。飛行機に乗るまでの短い散歩で、北京から南の水郷へ想像を巡らせることができます。どちらも出発エリアにあるので、出迎えの人が待つ風景とは別の一場面です。",
+      "source": "pek-garden"
+    },
+    {
+      "id": "transfer",
+      "label": "乗り継ぎ",
+      "x": 87,
+      "y": 38,
+      "kind": "航空",
+      "heading": "隣の席の二人は、北京で別々の道へ",
+      "text": "たとえばT3で国際線を降りる二人。一人は海外への乗り継ぎでT3Eの乗継エリアへ。もう一人は中国国内へ向かうので入国し、T3Cへ。同じ「北京経由」でも、見える景色は違います。",
+      "detail": "「北京経由」という同じ旅程でも、国境をどこで越えるかによって、見える案内や荷物を受け取る場面が変わります。ここでたどったのは公開例の動線で、実際には便と旅程ごとの案内を確かめます。",
+      "source": "pek-ana"
+    },
+    {
+      "id": "cityrail",
+      "label": "街への鉄道",
+      "x": 43,
+      "y": 85,
+      "kind": "移動",
+      "heading": "地図に「空港」と書かれていない三つの駅",
+      "text": "首都機場線の空港側にはT2とT3。市街地側には三元橋、東直門、北新橋が並びます。搭乗券の英字三文字を見ていた旅が、地下鉄の駅名を読む旅に変わるところです。",
+      "detail": "このほかに、T2とT3の間を結ぶ無料の連絡バスがあります。T3構内のAPM、ターミナル間のバス、市街地へ出る鉄道。窓の外に街が現れるのは、三つ目の旅です。",
+      "source": "pek-rail,pek-bus",
+      "furtherSources": [
+        "pek-bus"
+      ]
+    },
+    {
+      "id": "hub",
+      "label": "航空会社",
+      "x": 38,
+      "y": 65,
+      "kind": "路線",
+      "heading": "北京に降りる人が、北京に用があるとは限らない",
+      "text": "首都空港は中国国際航空の主要ハブの一つ。中国の地方都市から来た人が、ここで海外行きに乗り換えます。ある人には旅の目的地、隣の席の人には次の飛行機を待つ街です。",
+      "detail": "空港の「ハブ」という言葉を、人に置き換えてみましょう。北京が故郷の人、北京で人と会う人、乗り継ぐだけの人。隣り合う席の人が、同じ街をまったく違う距離感で見ています。",
+      "source": "pek-hub"
+    },
+    {
+      "id": "smart",
+      "label": "手荷物の旅",
+      "x": 52,
+      "y": 72,
+      "kind": "技術",
+      "heading": "アプリを開いたら、そこにも案内所がある",
+      "text": "首都空港の案内には専用アプリのほか、ふだん使うWeChatから開けるミニプログラムもあります。便を探す、館内をVRで見渡す、手荷物を自分で預ける方法を調べる。旅の支度はスマホの中から始まります。",
+      "detail": "北京では、空港の窓口や案内板に加えて、ふだん使うアプリの中にも旅の入り口があるのです。対象の便や利用条件があるので、どの旅客にも同じ手続きが当てはまるわけではありません。",
+      "source": "pek-smart"
+    },
+    {
+      "id": "welcome",
+      "label": "到着ロビー",
+      "x": 81,
+      "y": 88,
+      "kind": "暮らし",
+      "heading": "「着いたよ」を送る前に、したいこと",
+      "text": "到着して最初に探すものがSIMカードの人もいれば、支払い方や街への電車を知りたい人もいます。T3の「北京服务」では、通信・決済・交通・観光の相談先が一つの窓口に集まっています。",
+      "detail": "スマートフォンがつながると、宿の住所を読める人も、家族に「着いた」と知らせたい人もいます。窓口に並ぶ四つの分野には、北京での普段の暮らしを始めるための道具がそろっています。",
+      "source": "pek-service"
+    },
+    {
+      "id": "weather",
+      "label": "空と季節",
+      "x": 35,
+      "y": 15,
+      "kind": "気候",
+      "heading": "北京の空がかすむ春、風はどこから？",
+      "text": "砂じんが北京に届く日は、空港のまわりだけを見ても理由がわかりません。乾いた土地で風に巻き上げられた細かな砂やちりが、風に乗って遠くまで運ばれるからです。",
+      "detail": "空港から見ると、これは見通しの問題。同じ滑走路でも、春は砂じん、夏は雷雨、冬は雪や氷と、季節ごとに気にかける空の表情が変わります。",
+      "source": "pek-weather,pek-sand",
+      "furtherSources": [
+        "pek-sand"
+      ]
+    },
+    {
+      "id": "spring",
+      "label": "春節の空",
+      "x": 9,
+      "y": 61,
+      "kind": "暮らし",
+      "heading": "同じ春節、雪の街へ飛ぶ人と南の海へ飛ぶ人",
+      "text": "春節前後に帰省や旅行が集中する時期を「春運」といいます。2026年の首都空港の見通しに並んだのは成都、海南島の海口、北のハルビン。同じ出発ロビーに、まったく違う冬支度の人が集まります。",
+      "detail": "海と暖かさを想像する海南島の海口と、冬の風景が人気の北のハルビン。同じ期間の行き先に並んでいます。「春節に出かける」という一言の内側にも、家族ごとに違う過ごし方があります。",
+      "source": "pek-chunyun"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1958",
+      "text": "長さ2,500メートルの滑走路一本と、約1万平方メートルの旅客ターミナルで開港。",
+      "source": "pek-history"
+    },
+    {
+      "year": "1965",
+      "text": "最初の拡張で滑走路を延長。国際航空路線が開かれる。",
+      "source": "pek-history"
+    },
+    {
+      "year": "1980",
+      "text": "T1と2本目の滑走路が供用開始。「北京首都国際空港」が正式名称に。",
+      "source": "pek-history"
+    },
+    {
+      "year": "1999",
+      "text": "T2が開業。旅客ビル・貨物施設・駐機場などを整備した拡張事業には、日本のODAによる円借款も使われた。",
+      "source": "pek-history,pek-jica-evaluation"
+    },
+    {
+      "year": "2008",
+      "text": "北京夏季オリンピックの年にT3が開業。第3滑走路を含む拡張で、旅客の流れが大きく変わる。",
+      "source": "pek-history"
+    },
+    {
+      "year": "2020",
+      "text": "T1の使用を一時休止。",
+      "source": "pek-history"
+    },
+    {
+      "year": "2026",
+      "text": "旧T1の制限区域を活用した西区サテライトとT2を結ぶ連絡通路が開通。",
+      "source": "pek-t1"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pek-name",
+      "title": "北京観光公式サイト｜北京首都国際空港とPEKの由来",
+      "url": "https://english.visitbeijing.com.cn/article/47ONUjfb6dQ",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-history",
+      "title": "北京市重点站区管理委員会｜首都空港の沿革",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjsdgjjc/bjsdgjjcjs/202410/t20241012_3917762.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-geography",
+      "title": "中国科学院 航天信息創新研究院｜北京の二つの国際空港",
+      "url": "https://english.aircas.cas.cn/about/visit/byc/202002/t20200221_230087.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-t1",
+      "title": "北京市人民政府｜旧T1を活用した西区サテライトの連絡通路（2026年6月）",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260626_4724211.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-t2",
+      "title": "中国南方航空｜北京首都国際空港 T2のフロア構成",
+      "url": "https://www.csair.com/au/zh/tourguide/airport_service/airports_info/domestic/18h95c9lucllo.shtml",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-designer",
+      "title": "Foster + Partners｜北京オリンピックと第3ターミナル",
+      "url": "https://www.fosterandpartners.com/news/norman-foster-honoured-by-the-peoples-republic-of-china",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-ceiling",
+      "title": "Hunter Douglas Architectural｜第3ターミナルの屋根・色彩計画",
+      "url": "https://www.hunterdouglasarchitectural.ca/referenceprojects/article.jsp?pId=8a438349189c79dc0118e26d64d701d8",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-runways",
+      "title": "北京航空航天大学学報｜首都空港の平行滑走路と区域（2024年）",
+      "url": "https://bhxb.buaa.edu.cn/bhzk/article/pdf/preview/19992192-9c32-48f3-87bd-0efdf336ee5c",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-ana",
+      "title": "ANA｜北京首都国際空港の到着・出発・乗り継ぎエリア",
+      "url": "https://www.ana.co.jp/ja/jp/guide/prepare/airport-guide/international/bjs.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-garden",
+      "title": "北京首都国際空港｜御園諧趣と呉門煙雨",
+      "url": "https://www.bcia.com.cn/ssjfwxqy/10525/10525_5dfce422882344b2adf2d5deaae3959f.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-rail",
+      "title": "北京首都国際空港｜首都機場線の駅",
+      "url": "https://www.bcia.com.cn/dtjcx.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-bus",
+      "title": "北京首都国際空港｜ターミナル間無料連絡バス",
+      "url": "https://www.bcia.com.cn/mfbdc.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-hub",
+      "title": "中国国際航空｜2024年度年次報告書・首都空港のハブ形成",
+      "url": "https://webresource.airchina.com.cn/airchinacms/2/upload/resources/file/10109.pdf",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-network",
+      "title": "北京首都国際空港股份有限公司｜2025年度年次報告書 p.5",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201297.pdf",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-routes",
+      "title": "北京市人民政府｜2025年夏ダイヤの路線例・ターミナル変更",
+      "url": "https://english.beijing.gov.cn/latest/news/202504/t20250402_4053794.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-smart",
+      "title": "北京首都国際空港｜チェックイン・手荷物・空港ナビのデジタルサービス",
+      "url": "https://www.bcia.com.cn/tpxwxqy/11486/11486_c4812ed4c9704d77bcdf8b9231cf706f.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-weather",
+      "title": "北京首都国際空港｜雷雨・積雪への備えと気象データの活用",
+      "url": "https://www.bcia.com.cn/kgxwxqy/10274/10274_29e8970fcc694840aecfea608ab0a8b3.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-chunyun",
+      "title": "北京市人民政府｜2026年春運の人の動き（2月4日公表）",
+      "url": "https://www.beijing.gov.cn/ywdt/gzdt/202602/t20260204_4489966.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-sand",
+      "title": "国家林業草原局｜北京まで砂じんが届く仕組み",
+      "url": "https://www.forestry.gov.cn/lyj/1/zhzs/20260407/666249.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-service",
+      "title": "北京市人民政府｜国際到着時の「北京服務」窓口",
+      "url": "https://english.beijing.gov.cn/livinginbeijing/transportation/airport/202501/t20250108_3984022.html",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "pek-skylights",
+      "title": "Palram｜T3の天窓を制作したメーカーの施工記録",
+      "url": "https://www.palram.com/project/beijing-capital-airport-terminal-3-china/",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "pek-jica-map",
+      "title": "JICA｜北京のODAマップ「北京首都空港整備事業（第2ターミナル）」",
+      "date": "2026-11-27確認",
+      "url": "https://www.jica.go.jp/Resource/china/office/others/pr/ku57pq0000226edm-att/ODAmap_04_beijing.pdf"
+    },
+    {
+      "id": "pek-jica-evaluation",
+      "title": "JICA｜北京首都空港整備事業（I〜III）事後評価（2002年、契約額・実績・事業範囲）",
+      "date": "2026-11-27確認",
+      "url": "https://www.jica.go.jp/chinese/overseas/china/activities/__icsFiles/afieldfile/2025/03/17/finance_90.pdf"
+    }
+  ],
+  "highlights": [
+    "t2",
+    "apm",
+    "gardens"
+  ]
+}

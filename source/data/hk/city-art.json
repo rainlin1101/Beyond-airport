@@ -1,0 +1,23 @@
+{
+  "maps": {
+    "city": "hk-city/map.svg"
+  },
+  "seasons": [
+    "hk-city/spring.svg",
+    "hk-city/summer.svg",
+    "hk-city/autumn.svg",
+    "hk-city/winter.svg"
+  ],
+  "featureImages": {
+    "ridge": "hk-city/ridge.svg",
+    "ferry": "hk-city/ferry.svg",
+    "tram": "hk-city/tram.svg",
+    "runway-park": "hk-city/runway-park.svg",
+    "tai-o": "hk-city/tai-o.svg",
+    "traffic": "hk-city/traffic.svg",
+    "languages": "hk-city/languages.svg",
+    "octopus": "hk-city/octopus.svg",
+    "record": "hk-city/record.svg",
+    "bamboo": "hk-city/bamboo.svg"
+  }
+}

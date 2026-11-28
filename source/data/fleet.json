@@ -1,0 +1,210 @@
+{
+  "date": "2026年6月末",
+  "fleetSource": "https://webresource.airchina.com.cn/airchinacms/3/upload/resources/file/15489.pdf",
+  "checked": "2026-11-27",
+  "models": [
+    {
+      "id": "747-8",
+      "name": "Boeing 747-8",
+      "length": 76.3,
+      "span": 68.4,
+      "height": 19.4,
+      "engines": 4,
+      "family": "B747",
+      "count": 9,
+      "title": "二階席の窓を数えたくなる",
+      "story": "機首の上にもう一列、窓が並ぶ。-8の上層客室は約21.1 m。ひとつ前の-400より約3.6 m長い。2014年に国航初号機が引き渡された。",
+      "detail": "翼端は外へ長く伸び、先がすっと細くなる。-400の折れ上がった翼端と見比べてみよう。",
+      "seats": [
+        12,
+        54,
+        66,
+        233
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/boeing747.html",
+      "techSource": "https://www.boeing.com/content/dam/boeing/boeingdotcom/company/about_bca/startup/pdf/historical/747-8I_-_passenger.pdf"
+    },
+    {
+      "id": "747-400",
+      "name": "Boeing 747-400",
+      "length": 70.7,
+      "span": 64.4,
+      "height": 19.4,
+      "engines": 4,
+      "family": "B747",
+      "count": 9,
+      "title": "同じジャンボでも、翼の先は別の形",
+      "story": "二階の客室へは機内の階段で上がる。上層客室は約17.5 m。下の階より小さい空間が、機首の独特のふくらみをつくる。",
+      "detail": "翼の端に小さな板が立つ。左右に二基ずつあるエンジンと組み合わせると、遠くからでも見分けやすい。",
+      "seats": [
+        10,
+        42,
+        0,
+        292
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/boeing747.html",
+      "techSource": "https://www.boeing.com/content/dam/boeing/boeingdotcom/company/about_bca/startup/pdf/historical/747-8I_-_passenger.pdf"
+    },
+    {
+      "id": "c919",
+      "name": "COMAC C919",
+      "length": 38.9,
+      "span": 35.8,
+      "height": 11.95,
+      "engines": 2,
+      "family": "C919",
+      "count": 11,
+      "title": "北京から飛び立った最初の一便",
+      "story": "2024年9月10日、国航のC919が北京首都を出発し、上海虹橋に着いた。初号機は航続距離を延ばしたタイプ。中国のメーカーが手がける幹線用旅客機が、北京と上海の日常を結び始めた。",
+      "detail": "通路は一本。初号機は前方にビジネス8席、後方にエコノミー150席。製造元には同じC919でも複数の座席案がある。",
+      "seats": [
+        0,
+        8,
+        0,
+        150
+      ],
+      "cabinSource": "https://m.comac.cc/xw/202408/28/t20240828_7391353.html",
+      "techSource": "https://www.comac.cc/fujian/C919zhinan.pdf"
+    },
+    {
+      "id": "777-300er",
+      "name": "Boeing 777-300ER",
+      "length": 73.9,
+      "span": 64.8,
+      "height": 18.5,
+      "engines": 2,
+      "family": "B777",
+      "count": 28,
+      "title": "ジャンボほど長い、双発機",
+      "story": "747-400より機体が長いのに、翼の下にあるエンジンは半分。国航の一つの仕様では、先頭にファーストクラスを8席設けている。",
+      "detail": "翼の下に一基ずつ、大径のエンジンが付く。横から見たときの長い胴体と合わせて覚えたい。",
+      "seats": [
+        8,
+        42,
+        0,
+        261
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/boeing777.html",
+      "techSource": "https://www.boeing.com/commercial/777"
+    },
+    {
+      "id": "787-9",
+      "name": "Boeing 787-9",
+      "length": 62.8,
+      "span": 60.1,
+      "height": 17,
+      "engines": 2,
+      "family": "B787",
+      "count": 14,
+      "title": "窓側の楽しみは、翼の下にも",
+      "story": "787のエンジンカバーの後ろをのぞくと、縁がギザギザ。遠くから白い機体に見えても、形の細部に名前を当てる手がかりがある。",
+      "detail": "長くしなる主翼と、ギザギザのエンジンカバーが目印。国航の293席仕様にはプレミアムエコノミーが34席ある。",
+      "seats": [
+        0,
+        30,
+        34,
+        229
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/boeing787.html",
+      "techSource": "https://www.boeing.com/content/theboeingcompany/us/en/commercial/787.html"
+    },
+    {
+      "id": "a350-900",
+      "name": "Airbus A350-900",
+      "length": 66.8,
+      "span": 64.75,
+      "height": 17.05,
+      "engines": 2,
+      "family": "A350",
+      "count": 30,
+      "title": "コックピットに黒いマスク？",
+      "story": "前方の窓を囲む黒い輪郭と、滑らかに反り上がる翼の先。真横から見ても、斜め前から見ても、二つの手がかりがある。",
+      "detail": "翼端は境目を作らず反り上がる。図の翼を拡大したら、同じ双発の777とも比べてみよう。",
+      "seats": [
+        0,
+        32,
+        24,
+        256
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/airbus350.html",
+      "techSource": "https://www.aircraft.airbus.com/en/aircraft/a350/a350-900"
+    },
+    {
+      "id": "a330-300",
+      "name": "Airbus A330-300",
+      "length": 63.7,
+      "span": 60.3,
+      "height": 16.8,
+      "engines": 2,
+      "family": "A330",
+      "count": 49,
+      "title": "「A330」だけでは座席数が決まらない",
+      "story": "国航のA330用シートマップには複数の仕様が並ぶ。通路が二本ある広い機体に、前方の座席を何列取るか。そこにも旅のつくり方が現れる。",
+      "detail": "従来型のA330-300は翼端に小さな張り出しを持つ。表示する長さは-300、座席内訳は国航が公開するA330系列の一例。",
+      "seats": [
+        0,
+        36,
+        20,
+        255
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/airbus330.html",
+      "techSource": "https://www.aircraft.airbus.com/sites/default/files/2025-12/AC_A330_20251201.pdf"
+    },
+    {
+      "id": "a320",
+      "name": "Airbus A320",
+      "length": 37.57,
+      "span": 35.8,
+      "height": 11.76,
+      "engines": 2,
+      "family": "A320",
+      "count": 373,
+      "title": "ジャンボのおよそ半分の長さ",
+      "story": "細身の機体に通路が一本。国航の掲載例は158席。C919初号機と同じ総席数でも、機体の長さや生まれたメーカーは違う。",
+      "detail": "A320には翼端の形が違う仕様がある。ここでは翼端が高くなるシャークレット装備機の翼幅を掲載。",
+      "seats": [
+        0,
+        8,
+        0,
+        150
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/airbus320.html",
+      "techSource": "https://www.aircraft.airbus.com/sites/g/files/jlcbta126/files/2024-06/AC_A320_0624.pdf"
+    },
+    {
+      "id": "737-800",
+      "name": "Boeing 737-800",
+      "length": 39.47,
+      "span": 35.8,
+      "height": 12.5,
+      "engines": 2,
+      "family": "B737",
+      "count": 420,
+      "title": "小さな機体にも、たくさんの座席図",
+      "story": "737という名前の下には、長さや世代の違う機体が並ぶ。座席図の種類の多さは、空港で同じ社名の機体を見比べる楽しみの一つ。",
+      "detail": "下側がやや平らなエンジンカバーが737NGの手がかり。寸法はウィングレット付き-800、座席内訳は国航の737系列の一例。",
+      "seats": [
+        0,
+        8,
+        0,
+        159
+      ],
+      "cabinSource": "https://www.airchina.jp/JP/JP/info/aircraft-introduction/boeing737.html",
+      "techSource": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/737NG_REV-B.pdf"
+    }
+  ],
+  "sources": [
+    [
+      "国航747-8の初号機引き渡し",
+      "https://boeing.mediaroom.com/2014-09-29-Boeing-Air-China-Celebrate-Airlines-First-747-8-Intercontinental"
+    ],
+    [
+      "国航C919の初就航",
+      "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240913/c9a71400beb14c458d1c93daf844df75.html"
+    ],
+    [
+      "C919の航続距離",
+      "https://www.comac.cc/cpyzr/c919/"
+    ]
+  ]
+}

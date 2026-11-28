@@ -1,0 +1,8 @@
+function airportDoors(c,k){
+ const stats=c.overview?.airports?.find(a=>a.code.toLowerCase()===k),carriers=c.hubs?.[k]||[],last=stats?.history?.at(-1);
+ const facts=stats?`<article class="airport-door data-door"><small>AIRPORT DATA</small><h2>数字で見る${h(stats.code)}</h2>${last?`<p class="door-number">${(last.people/10000).toLocaleString('ja-JP',{maximumFractionDigits:1})}<span>万人</span></p><p>${h(last.year)}年の延べ旅客数　／　滑走路 ${stats.runways.length}本</p>`:''}<a class="door-action" href="${link(c,'overview',k)}">空港データを見る</a></article>`:'';
+ const hubs=carriers.map(v=>{const p=c.aircraftPhotos?.find(x=>x.id===v.photoId);return `<div class="hub-entry">${p?`<div class="hub-picture">${img(p.file,p.title)}${v.tailFile?img(v.tailFile,'尾翼のマークを拡大','tail-detail'):''}</div>`:''}<small>${h(v.iata)} ／ ${h(v.icao)}</small><h3>${h(v.name)} <span>${h(v.en)}</span></h3><p>${h(v.summary)}</p>${v.carrierDetail&&c.airline?`<a class="door-action" href="${carrierPageLink(c,k)}">${h(v.name)}を知る</a>`:''}<details class="ref"><summary>資料${p?'・写真':''}</summary>${external(v.source,'拠点について')}　${external(v.codeSource,'航空会社コード')}${p?`<p>${h(p.author)} · ${external(p.licenseUrl,p.license)} · ${external(p.url,'元の写真')}。全景は縮小、尾翼は一部を拡大。加工した写真にも同じライセンスを適用。</p>`:''}</details></div>`}).join('');
+ return `<div class="airport-doors">${facts}${hubs?`<article class="airport-door hub-door"><small>HUB AIRLINE</small><h2>主要ハブ航空会社</h2>${hubs}</article>`:''}</div>`;
+}
+
+function storyChoices(c,a,k){const ids=a.highlights||[];const pts=ids.map(id=>a.points.find(p=>p.id===id)).filter(Boolean);return pts.length?`<div class="story-choices"><b>いま、気になるのは？</b>${pts.map(p=>`<a href="${link(c,'airport',k,p.id)}">${h(p.heading)}</a>`).join('')}</div>`:''}

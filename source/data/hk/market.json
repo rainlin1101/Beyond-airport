@@ -1,0 +1,285 @@
+{
+  "title": "茶餐廳から、香港の食卓へ。",
+  "intro": "トーストとスープマカロニ、紅茶とコーヒー。同じメニューに並ぶと、組み合わせる楽しみが生まれる。今日はどの店先からのぞいてみる？",
+  "cityReturn": {
+    "id": "",
+    "label": "器を置いて、香港の街へ"
+  },
+  "sources": {
+    "craft": {
+      "title": "香港記憶｜茶師の道具といれ方",
+      "url": "https://slscdn.hkmemory.hk/en/collections-ichhk_ii-hong_kong_style_milk_tea_making_technique-ingredients_utensils_and_brewing_process.html",
+      "checked": "2026-11-28"
+    },
+    "post": {
+      "title": "香港郵政｜切手になった港式奶茶の技",
+      "url": "https://gia.info.gov.hk/general/202305/18/P2023051600277_419494_1_1684310439100.pdf",
+      "checked": "2026-11-28"
+    },
+    "inventory": {
+      "title": "香港非物質文化遺産事務所｜無形文化遺産目録",
+      "url": "https://www.icho.hk/documents/Intangible-Cultural-Heritage-Inventory/2024/ich_inventory_2024_en.pdf",
+      "checked": "2026-11-28"
+    },
+    "cafe": {
+      "title": "香港旅遊発展局｜茶餐廳の来歴といまの食卓",
+      "url": "https://www.discoverhongkong.com/eng/food-and-drink/must-visit-cha-chaan-tengs.html",
+      "checked": "2026-11-28"
+    },
+    "bakery": {
+      "title": "香港旅遊発展局｜旺角の金華冰廳",
+      "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-kam-wah-cafe.html",
+      "checked": "2026-11-28"
+    },
+    "toast": {
+      "title": "ミシュランガイド｜茶餐廳の厨房で生まれた料理",
+      "url": "https://guide.michelin.com/my/en/article/features/evolution-of-cha-chaan-teng-hong-kong-s-iconic-dishes-and-local-dining-culture",
+      "checked": "2026-11-28"
+    },
+    "dim": {
+      "title": "香港旅遊発展局｜蝦餃・燒賣・蛋撻のつくり",
+      "url": "https://www.discoverhongkong.com/eng/food-and-drink/a-beginner-s-guide-to-dim-sum-must-order-dishes.html",
+      "checked": "2026-11-28"
+    },
+    "trolley": {
+      "title": "香港旅遊発展局｜蓮香樓の点心ワゴン",
+      "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-lin-heung-tea-house.html",
+      "checked": "2026-11-28"
+    },
+    "street": {
+      "title": "香港旅遊発展局｜街角の串と雞蛋仔",
+      "url": "https://www.discoverhongkong.com/eng/food-and-drink/must-try-street-food-in-hong-kong.html",
+      "checked": "2026-11-28"
+    },
+    "meats": {
+      "title": "香港賽馬會｜愛選・明爐燒味の品書き",
+      "url": "https://member.hkjc.com/member/image/common/oi-suen-la-carte-menu.pdf",
+      "checked": "2026-11-28"
+    },
+    "window": {
+      "title": "香港旅遊発展局｜飲食地図・燒味の店先",
+      "url": "https://www.discoverhongkong.com/content/dam/dhk/intl/plan/traveller-info/e-guidebooks/foodmap-tc.pdf",
+      "checked": "2026-11-28"
+    },
+    "dumpling": {
+      "title": "香港旅遊発展局｜新蒲崗の英記雲吞麵",
+      "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ying-kee-wonton-noodles.html",
+      "checked": "2026-11-28"
+    },
+    "rice": {
+      "title": "ミシュランガイド｜香港の料理人が語る煲仔飯とおこげ",
+      "url": "https://guide.michelin.com/mo/en/article/features/claypot-rice-recommendations-michelin-restaurants-chefs-hong-kong-autumn-winter",
+      "checked": "2026-11-28"
+    },
+    "dish": {
+      "title": "香港公共図書館｜茶餐廳のパン・タルト・奶茶",
+      "url": "https://www.hkpl.gov.hk/en/extension-activities/event-detail/296444/chinese-culture-and-our-intangible-culinary-heritage-hong-kong-style-milk-tea-pineapple-bun-and-egg-tart",
+      "checked": "2026-11-28"
+    },
+    "morning": {
+      "title": "香港旅遊発展局｜祥香茶餐廳の朝食",
+      "url": "https://tastehk.discoverhongkong.com/en/restaurants/cheung-hong-yuen",
+      "checked": "2026-11-28"
+    }
+  },
+  "items": [
+    {
+      "id": "milk-tea",
+      "name": "港式奶茶｜香港式ミルクティー",
+      "stall": "茶餐廳のテーブル",
+      "heading": "その布袋、最初は白かった。",
+      "text": "ポットの上に垂れた茶色の袋。もとは白い布が、繰り返し使ううちに紅茶で染まったものだ。その姿がストッキングに似ていたことから、愛称は「絲襪奶茶」。",
+      "action": "切手をのぞく",
+      "detail": "香港郵政が2023年に出した切手には、茶葉を合わせ、煮出し、蒸らし、ミルクに注ぐ手元が一枚ずつ描かれている。主役は完成したカップより、茶師の手だった。",
+      "source": [
+        "post",
+        "craft"
+      ],
+      "image": "hk-food/milk-tea.svg"
+    },
+    {
+      "id": "yuen-yeung",
+      "name": "鴛鴦｜紅茶とコーヒー",
+      "stall": "茶餐廳のテーブル",
+      "heading": "「コーヒー、それとも紅茶？」に、もう一つの返事。",
+      "text": "茶餐廳の鴛鴦（ユンヨン）なら、一杯で両方。別々にいれたコーヒーと紅茶を合わせ、無糖練乳を加える。最初のひと口には、どちらの香りを感じるだろう。",
+      "action": "厨房のポットを見る",
+      "detail": "香港の無形文化遺産目録では、港式奶茶と鴛鴦は別々の製作技術。布袋でいれる紅茶の手間が、鴛鴦の一杯にも生きている。",
+      "source": [
+        "inventory"
+      ],
+      "image": "hk-food/yuen-yeung.svg"
+    },
+    {
+      "id": "french-toast",
+      "name": "西多士｜香港式フレンチトースト",
+      "stall": "茶餐廳のテーブル",
+      "heading": "フォークを入れると、縁がカリッ。",
+      "text": "卵をまとったパンを油でこんがり揚げ、バターや練乳を添える。茶餐廳では、西洋風のトーストもこんな午後のおやつになった。",
+      "action": "隣のテーブルをのぞく",
+      "detail": "隣の人はランチョンミートを添えた麺、その隣は目玉焼き。飲み物や軽食を出す冰室から食事もそろう茶餐廳へ。朝も昼も立ち寄れる店の歴史が一枚のメニューに見える。",
+      "source": [
+        "toast",
+        "cafe",
+        "morning"
+      ],
+      "image": "hk-food/french-toast.svg"
+    },
+    {
+      "id": "bolo-bao",
+      "name": "菠蘿包｜パイナップルパン",
+      "stall": "パン屋の棚",
+      "heading": "割っても果物が出てこない。名前の手がかりは外側に。",
+      "text": "焼けた甘い皮に入るひびが、パイナップルの模様そっくり。昔ながらの菠蘿包（ボーローバーウ）は、この見た目で果物の名が付いた。",
+      "action": "二つの生地を見比べる",
+      "detail": "ふんわり膨らむパン生地に、さくさくした別の生地を重ねて焼く。日本のメロンパンを思い浮かべた人は、次に食べたとき、表面のひびの入り方を見比べてみよう。",
+      "source": [
+        "toast",
+        "inventory"
+      ],
+      "image": "hk-food/bolo-bao.svg"
+    },
+    {
+      "id": "pineapple-bun",
+      "name": "菠蘿油｜バター入りパイナップルパン",
+      "stall": "パン屋の棚",
+      "heading": "最後のひと手間は、オーブンの外で。",
+      "text": "温かい菠蘿包に切れ目を入れ、冷たい板状のバターを挟む。外の皮はぱりっと、中はふわふわ。しばらく待てば、バターの角がゆっくり丸くなる。",
+      "action": "「油」の一文字を読む",
+      "detail": "メニューに菠蘿包と菠蘿油が並んでいたら、見分ける手がかりはバター。旺角の金華冰廳では、厚いバターを挟んだ一つと奶茶がおなじみの組み合わせだ。",
+      "source": [
+        "bakery",
+        "toast"
+      ],
+      "image": "hk-food/pineapple-bun.svg"
+    },
+    {
+      "id": "egg-tart",
+      "name": "蛋撻｜エッグタルト",
+      "stall": "パン屋の棚",
+      "heading": "卵色の表面、その下の生地は二通り。",
+      "text": "香港式の蛋撻には、ほろっとしたクッキー生地も、層がぱりっと割れるパイ生地もある。同じ名前で売られていても、ひと口めの音が違う。",
+      "action": "マカオのタルトと見比べる",
+      "detail": "香港式はなめらかな卵色が目印。マカオで親しまれるポルトガル風のタルトは、表面の香ばしい焼き色が目を引く。香港でも両方を置く店がある。",
+      "source": [
+        "dish",
+        "dim"
+      ],
+      "image": "hk-food/egg-tart.svg"
+    },
+    {
+      "id": "har-gow",
+      "name": "蝦餃｜エビ蒸し餃子",
+      "stall": "飲茶のせいろ",
+      "heading": "ふたを開ける前から、中身が透けている？",
+      "text": "ひだの向こうに淡いエビの色。蝦餃（ハーガウ）の薄い皮は、蒸すと半透明になる。皮を破かず中身を包めるところに、点心師の腕が表れる。",
+      "action": "せいろをもう一段",
+      "detail": "広東語で飲茶（ヤムチャ）は「お茶を飲む」。香港で「飲茶に行こう」と誘われたら、お茶を傍らに小さな点心をいくつも分け合う食卓が待っている。",
+      "source": [
+        "dim",
+        "trolley"
+      ],
+      "image": "hk-food/har-gow.svg"
+    },
+    {
+      "id": "siu-mai",
+      "name": "燒賣｜シュウマイ",
+      "stall": "飲茶のせいろ",
+      "heading": "せいろの燒賣、串に刺さった燒賣。",
+      "text": "飲茶の卓に届くのは、黄色い皮からエビや豚肉のあんがのぞく燒賣。道端の店では、魚のすり身などを使ったものを串で受け取ることもある。",
+      "action": "ワゴンのふたをのぞく",
+      "detail": "蓮香樓では、せいろを積んだワゴンが客席を回る。注文を受けて厨房から届ける店も多い。届き方まで眺めると、同じ燒賣の記憶が変わる。",
+      "source": [
+        "dim",
+        "street",
+        "trolley"
+      ],
+      "image": "hk-food/siu-mai.svg"
+    },
+    {
+      "id": "char-siu",
+      "name": "叉燒｜広東風チャーシュー",
+      "stall": "街のごはん",
+      "heading": "注文の前に、店先で今日の肉が見える。",
+      "text": "燒味（シウメイ）の店の窓には焼いた肉が並ぶ。そのひとつ、叉燒は豚肉にたれをまとわせて焼く。つやつやした切り口を見て、白いご飯にどれをのせるか考える。",
+      "action": "蜜汁の文字を探す",
+      "detail": "品書きの「蜜汁叉燒」は、甘いつやのあるたれで仕上げた焼き豚。隣に燒鵝や燒肉とあれば、一つの窓で別々の焼き方を見比べられる。",
+      "source": [
+        "window",
+        "meats"
+      ],
+      "image": "hk-food/char-siu.svg"
+    },
+    {
+      "id": "roast-goose",
+      "name": "燒鵝｜ガチョウのロースト",
+      "stall": "街のごはん",
+      "heading": "赤茶色に焼けた一羽。品書きには「鵝」の字。",
+      "text": "香港の燒味店では、ガチョウを香ばしく焼いた燒鵝も店先の顔。広東語のメニューで「鵝」を見つけたら、皮と身を一緒にひと口。",
+      "action": "小皿のソースをのぞく",
+      "detail": "甘酸っぱい梅のソースを合わせる店もある。一切れをそのまま、次を少しだけ浸してみると、皮と脂の印象が変わる。",
+      "source": [
+        "window",
+        "meats"
+      ],
+      "image": "hk-food/roast-goose.svg"
+    },
+    {
+      "id": "wonton",
+      "name": "雲吞麵｜ワンタン麺",
+      "stall": "街のごはん",
+      "heading": "澄んだ一杯に、海の香りが二重に。",
+      "text": "細い麺とエビ入りの雲吞。香港の無形文化遺産目録には、干したカレイの粉をエビや豚肉のあんに混ぜる作り方も記録されている。",
+      "action": "町の麺店の鍋をのぞく",
+      "detail": "新蒲崗の英記では、干したカレイを雲吞にもスープにも使う。見た目があっさりしていても、どこから香りが出ているかは一目ではわからない。",
+      "source": [
+        "inventory",
+        "dumpling"
+      ],
+      "image": "hk-food/wonton.svg"
+    },
+    {
+      "id": "claypot",
+      "name": "煲仔飯｜香港式土鍋ご飯",
+      "stall": "街のごはん",
+      "heading": "鍋底にくっついたところを、あえて待つ。",
+      "text": "涼しくなると恋しくなる土鍋ご飯。米の上に腸詰などをのせて火にかける。ふたを外して具を味わったあと、鍋底からは香ばしいおこげが現れる。",
+      "action": "底と真ん中を食べ比べる",
+      "detail": "香港の坤記は、米を三種類ブレンドする。やわらかい真ん中と、火の近くでぱりっとした底。同じ鍋でも、すくう場所で食感が違う。",
+      "source": [
+        "rice"
+      ],
+      "image": "hk-food/claypot.svg"
+    },
+    {
+      "id": "egg-waffle",
+      "name": "雞蛋仔｜エッグワッフル",
+      "stall": "道端のおやつ",
+      "heading": "どこからちぎる？　卵の形がずらり。",
+      "text": "屋台で返す焼き型には、小さな丸いくぼみがびっしり。開くと、ふくらんだ粒が一枚につながっている。広東語の名前は雞蛋仔（ガイダンジャイ）。",
+      "action": "最初はそのまま",
+      "detail": "香港で昔から親しまれてきた食べ方はプレーン。ひと粒ずつ割っていけば、丸くふくらんだところと、薄くカリッと焼けたつなぎ目が交互にくる。",
+      "source": [
+        "street"
+      ],
+      "image": "hk-food/egg-waffle.svg"
+    },
+    {
+      "id": "fishball",
+      "name": "咖喱魚蛋｜カレー味の魚団子",
+      "stall": "道端のおやつ",
+      "heading": "「魚」と「卵」の字。でも形をよく見ると……。",
+      "text": "香港で魚蛋（ユーダーン）は、魚の身を練って丸めた団子。カレーのソースをまとえば、道端でつまめるおやつになる。小さな一串の中に海と香辛料が出会う。",
+      "action": "麺店でも見つけてみる",
+      "detail": "魚団子は麺の具にもなる。麺店なら箸で、屋台なら串で。同じ丸い一口でも、歩きながら食べるときには道具まで変わる。",
+      "source": [
+        "street"
+      ],
+      "image": "hk-food/fishball.svg"
+    }
+  ],
+  "scene": {
+    "image": "hk-food/cafe.svg",
+    "alt": "窓の向こうに二階建て電車。茶餐廳のテーブルにミルクティーと菠蘿油が並ぶ。"
+  }
+}

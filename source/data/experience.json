@@ -1,0 +1,251 @@
+{
+  "modules": [
+    {
+      "id": "airport",
+      "title": "空港を歩く",
+      "enabled": true
+    },
+    {
+      "id": "city",
+      "title": "街を歩く",
+      "enabled": true
+    },
+    {
+      "id": "table",
+      "title": "旅の台所",
+      "enabled": true
+    }
+  ],
+  "seasons": [
+    "season-0.webp",
+    "season-1.webp",
+    "season-2.webp",
+    "season-3.webp"
+  ],
+  "art": {
+    "pek": "scene-pek.webp",
+    "pkx": "scene-pkx.webp",
+    "court": "scene-court.webp",
+    "market": "scene-market.webp"
+  },
+  "collect": [
+    {
+      "id": "pot",
+      "title": "銅鍋を囲む夜",
+      "image": "sticker-pot.webp"
+    },
+    {
+      "id": "duck",
+      "title": "ひと包みの北京ダック",
+      "image": "sticker-duck.webp"
+    },
+    {
+      "id": "noodle",
+      "title": "彩り菜碼の炸醤麺",
+      "image": "sticker-noodle.webp"
+    }
+  ],
+  "eggs": [
+    {
+      "id": "garden",
+      "place": "gardens",
+      "title": "手のひらの空港庭園",
+      "image": "scene-pek.webp",
+      "note": "国際線の出発エリアに庭園の意匠。空港で街の風景と出会いました。"
+    },
+    {
+      "id": "courtyard",
+      "place": "hutong",
+      "title": "小さな四合院",
+      "image": "sticker-court.webp",
+      "note": "屋根の連なりを上から見ると、真ん中に空が開いています。庭を囲んで一つの家になります。"
+    },
+    {
+      "id": "sauce",
+      "place": "kitchen",
+      "title": "銅鍋の台所便り",
+      "image": "sticker-pot.webp",
+      "note": "同じ鍋を囲んでも、たれの濃さは一人ずつ。食卓の余白を見つけました。"
+    }
+  ],
+  "gather": {
+    "terrain": "lamb",
+    "hutong": "sesame",
+    "chunyun": "wheat",
+    "guomao": "cucumber",
+    "south": "scallion",
+    "axis": "pancake",
+    "gate": "duck",
+    "cityrail": "paste",
+    "welcome": "garlic"
+  },
+  "featureImages": {
+    "hutong": "scene-court.webp",
+    "palace": "photos/city-forbidden.webp",
+    "axis": "photos/city-forbidden.webp",
+    "wall": "photos/city-wall.webp",
+    "welcome": "photos/pek-concourse.webp",
+    "gardens": "photos/pek-pavilion.webp",
+    "roof": "scene-pek.webp",
+    "court": "photos/pkx-atrium.webp",
+    "yards": "scene-pkx.webp",
+    "piers": "photos/pkx-wings.webp",
+    "pkx/roof": "photos/pkx-hall.webp"
+  },
+  "steps": {
+    "pot": [
+      [
+        "器を置く",
+        "卓の真ん中に、好みの銅鍋を置きましょう。",
+        [
+          "磨いた銅鍋",
+          "使い込んだ銅鍋"
+        ]
+      ],
+      [
+        "清湯を注ぐ",
+        "湯差しを選び、鍋に清湯を注ぎます。",
+        [
+          "清湯を注ぐ"
+        ]
+      ],
+      [
+        "肉を選ぶ",
+        "羊肉の薄切りを一皿。今日はどの部位にしますか。",
+        [
+          "もも肉",
+          "肩肉"
+        ]
+      ],
+      [
+        "たれを調える",
+        "ごまだれの濃さを変え、好みで薬味を加えます。",
+        [
+          "ごまだれ",
+          "韭菜花",
+          "腐乳"
+        ]
+      ],
+      [
+        "肉をくぐらせる",
+        "鍋を長押し。指を離して肉を引き上げます。",
+        [
+          "箸で肉を取る"
+        ]
+      ],
+      [
+        "食卓を整える",
+        "箸休めを添え、同じ鍋を囲みましょう。",
+        [
+          "糖蒜を添える",
+          "白菜を添える"
+        ]
+      ]
+    ],
+    "duck": [
+      [
+        "炉をのぞく",
+        "掛炉と燜炉。焼き方を切り替えて、火と鴨の位置を見比べます。",
+        [
+          "掛炉",
+          "燜炉"
+        ]
+      ],
+      [
+        "餅を広げる",
+        "薄い荷葉餅を選び、手のひらに広げましょう。",
+        [
+          "薄い荷葉餅を広げる"
+        ]
+      ],
+      [
+        "鴨をのせる",
+        "薄切りの鴨を餅の中央にのせます。",
+        [
+          "皮と肉をのせる"
+        ]
+      ],
+      [
+        "好きな具をのせる",
+        "ねぎ・きゅうり・甜麺醤を、好きな組み合わせで。",
+        [
+          "ねぎ",
+          "きゅうり",
+          "甜麺醤"
+        ]
+      ],
+      [
+        "手前から巻く",
+        "餅の上を右へなぞり、具を包みます。",
+        []
+      ]
+    ],
+    "noodle": [
+      [
+        "麺を選ぶ",
+        "今日はどんな麺にしましょう。",
+        [
+          "太めの小麦麺",
+          "細めの小麦麺"
+        ]
+      ],
+      [
+        "炸醤をかける",
+        "炒めたみそを、好きな量だけ麺に。",
+        [
+          "少なめ",
+          "たっぷり"
+        ]
+      ],
+      [
+        "菜碼をのせる",
+        "野菜を手に取って、丼にのせましょう。",
+        [
+          "きゅうり",
+          "もやし",
+          "大根",
+          "大豆"
+        ]
+      ],
+      [
+        "箸で和える",
+        "丼の上で、箸を回すように円を描きます。",
+        []
+      ]
+    ]
+  },
+  "sceneLinks": {
+    "hutong": [
+      7
+    ],
+    "chunyun": [
+      0
+    ],
+    "guomao": [
+      3,
+      4
+    ],
+    "rings": [
+      5
+    ],
+    "south": [
+      6
+    ],
+    "pot": [
+      2
+    ],
+    "duck": [
+      1
+    ]
+  },
+  "ingredients": {
+    "lamb": "lamb.webp",
+    "sesame": "sesame.webp",
+    "cabbage": "cabbage.webp"
+  },
+  "maps": {
+    "pek": "",
+    "pkx": "",
+    "city": ""
+  }
+}

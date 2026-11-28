@@ -1,0 +1,61 @@
+{
+  "hkg": [
+    {
+      "name": "キャセイパシフィック航空",
+      "en": "Cathay Pacific",
+      "iata": "CX",
+      "icao": "CPA",
+      "summary": "緑の尾翼が何機も並ぶのは、香港が本拠地だから。香港で旅を終える人も、ここで次の翼に乗り継ぐ人も、この空港でいったん地上に降りる。",
+      "carrierDetail": true,
+      "photoId": "777-300er",
+      "tailFile": "aircraft/hk-tail.webp",
+      "source": "https://www.oneworld.com/members/cathay-pacific",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/cathay-pacific/64/",
+      "checked": "2026-11-28"
+    },
+    {
+      "name": "香港エクスプレス",
+      "en": "HK Express",
+      "iata": "UO",
+      "icao": "HKE",
+      "summary": "キャセイグループのLCC。香港を拠点にアジアの都市を結ぶ。",
+      "carrierDetail": false,
+      "source": "https://www.yearbook.gov.hk/2025/en/pdf/E17.pdf",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/?All=true&page=20",
+      "checked": "2026-11-28"
+    },
+    {
+      "name": "香港航空",
+      "en": "Hong Kong Airlines",
+      "iata": "HX",
+      "icao": "CRK",
+      "summary": "香港を拠点とする旅客航空会社。似た名前の香港エクスプレスと、便名の最初の二文字を見比べてみよう。",
+      "carrierDetail": false,
+      "source": "https://www.yearbook.gov.hk/2025/en/pdf/E17.pdf",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/hong-kong-airlines/403/",
+      "checked": "2026-11-28"
+    },
+    {
+      "name": "グレーターベイ航空",
+      "en": "Greater Bay Airlines",
+      "iata": "HB",
+      "icao": "HGB",
+      "summary": "香港を拠点とする旅客航空会社。「大湾区」を意味する名は、香港と周辺都市が行き交う地域を思わせる。",
+      "carrierDetail": false,
+      "source": "https://www.yearbook.gov.hk/2025/en/pdf/E17.pdf",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/?page=18&reset=true",
+      "checked": "2026-11-28"
+    },
+    {
+      "name": "エア・ホンコン",
+      "en": "Air Hong Kong",
+      "iata": "LD",
+      "icao": "AHK",
+      "summary": "香港を拠点にする貨物専用の航空会社。旅客便の出発案内に出てこない地元の翼も働いている。",
+      "carrierDetail": false,
+      "source": "https://www.yearbook.gov.hk/2025/en/pdf/E17.pdf",
+      "codeSource": "https://www.iata.org/en/about/members/airline-list/?All=true&page=4",
+      "checked": "2026-11-28"
+    }
+  ]
+}

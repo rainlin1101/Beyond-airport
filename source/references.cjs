@@ -1,0 +1,8 @@
+const fs=require('node:fs'),path=require('node:path');const root=__dirname;
+const read=n=>JSON.parse(fs.readFileSync(path.join(root,'data',n+'.json'),'utf8'));
+let out='# 参考資料と画像クレジット\n\n公開資料の確認日を併記しています。写真の撮影日と確認日は別です。\n';
+for(const c of read('cities')){out+='\n## '+c.name+'\n';for(const key of [...c.airportFiles,c.cityFile,c.tableFile]){out+='\n### '+key+'\n\n';for(const s of read(key).sources)out+='- '+s.title+'　'+s.date+'　'+s.url+'\n'}out+='\n### 実景写真\n\n';for(const p of read(c.photoFile))out+='- '+p.title+' — '+p.author+' · '+p.license+' ('+p.licenseUrl+') · '+p.url+' · '+p.changes+'\n'}
+out+='\n海岸線：Natural Earth（パブリックドメイン） https://www.naturalearthdata.com/ 。料理と食卓の挿絵は企画用の生成画像。空港の図・調理道具は説明用の独自作図です。\n';
+for(const c of read('cities')){const files=[c.overviewFile,c.airlineFile,c.fleetFile,c.marketFile,c.flightFile,c.connectionsFile,c.hubsFile].filter(Boolean);for(const key of files.filter(Boolean)){out+='\n## '+key+'\n\n';const visited=new Set();function walk(v,name){if(!v||typeof v!=='object')return;const lbl=v.title||v.name||v.label||v.number||name;for(const [k,value] of Object.entries(v)){if(typeof value==='string'&&/^https?:/.test(value)&&!visited.has(value)){visited.add(value);out+='- '+(Array.isArray(v)?v[v.length-2]:lbl)+'　'+value+'\n'}else if(typeof value==='object')walk(value,lbl)}}walk(read(key),key)}}out+='\n羽田出発ロビーの原型　https://tokyo-haneda.com/ja/floor/terminal3/3rd_floor.html\n';
+for(const c of read('cities')){if(!c.aircraftPhotosFile)continue;out+='\n## 航空機の実景写真\n\n';for(const p of read(c.aircraftPhotosFile))out+='- '+p.title+'　'+p.author+'　'+p.license+' '+p.licenseUrl+'　'+p.url+'　'+p.changes+'\n'}
+fs.writeFileSync(path.join(root,'REFERENCES.md'),out);
