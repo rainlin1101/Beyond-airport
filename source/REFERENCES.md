@@ -64,6 +64,9 @@
 - 中国司法部・智慧普法｜網証を申請するときの本人確認　2026-11-29　https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202507/t20250717_522753.html
 - 北京市公安局｜居民身分証の北京での試行　2026-11-29　https://gaj.beijing.gov.cn/xxfb/jwbd/202410/t20241002_3911265.html
 - デジタル庁｜マイナンバーカードとは　2026-11-29　https://www.digital.go.jp/policies/mynumber/pros-and-safety
+- 中華人民共和国居民身分証法｜登録項目と公民身分番号　2026-11-29　https://www.hechengqu.gov.cn/hechengqu/c115818/202011/2f8f571dd28f48dd9ec0ea71cd073ed1.shtml
+- デジタル庁｜電子証明書とカードに記録される情報　2026-11-29　https://digital-agency-news.digital.go.jp/articles/2025-08-07-2
+- 中国鉄路12306｜実名制の乗車券・本人確認　2026-11-29　https://kyfw.12306.cn/otn/gonggao/realNameTicket.html
 
 ### city
 
@@ -242,17 +245,13 @@
 
 ## market
 
-- 北京市｜緑豆を使い切る二つの料理　https://www.beijing.gov.cn/renwen/sy/whkb/202008/t20200821_1988011.html
-- 北京市｜護国寺の門前と小吃　https://www.beijing.gov.cn/renwen/sy/whkb/201804/t20180404_1863382.html
-- 北京市｜春節の餃子作り　https://english.beijing.gov.cn/latest/news/202402/t20240209_3561355.html
 - 北京市｜冬の菓子と北京料理　https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html
-- 北京市｜西城区の老舗　https://japanese.beijing.gov.cn/specials/musteatmeals/timehonoredbrands/202410/t20241024_3927439.html
-- 北京市｜炒肝　https://japanese.beijing.gov.cn/travellinginbeijing/dining/202007/t20200727_1962188.html
-- 北京市｜爆肚　https://japanese.beijing.gov.cn/livinginbeijing/dining/202011/t20201120_2141474.html
-- 北京市市場監督管理局｜涮羊肉　https://scjgj.beijing.gov.cn/zwxx/scjgdt/202512/t20251215_4342165.html
-- 北京市｜銅鍋と糖蒜　https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261126_4958387.html
-- 北京市｜隆福寺マーケット　https://japanese.beijing.gov.cn/latest/news/202603/t20260313_4556933.html
-- 上海音楽学院｜児化の音節　https://www.shcmusic.edu.cn/_t112/2017/0411/c1569a21880/page.htm
+- 北京旅游網｜杏仁豆腐と驴打滚　https://www.visitbeijing.com.cn/article/47QmRciqA6I
+- 冰糖葫芦　https://commons.wikimedia.org/wiki/File:%E5%86%B0%E7%B3%96%E8%91%AB%E8%8A%A6.jpg
+- 冰糖葫芦　https://creativecommons.org/licenses/by-sa/4.0/
+- 杏仁豆腐　https://commons.wikimedia.org/wiki/File:Almond_tofu_June_2020.jpg
+- 驴打滚　https://commons.wikimedia.org/wiki/File:Donkey_roll.jpg
+- 驴打滚　https://creativecommons.org/publicdomain/zero/1.0/
 
 ## flights
 

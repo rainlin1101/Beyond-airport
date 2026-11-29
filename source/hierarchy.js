@@ -13,11 +13,12 @@ function parentNav(c,r){
  if(page==='flight')return [newHref(c,'boarding',s||c.flights[0]?.number)+(d?'/'+encodeURIComponent(d):''),'搭乗券へ'];
  if(page==='overview'||page==='explore'&&s==='overview'){const base=currentAirport(c,code);return [lastLocations.get(base)||base,airport(code)[1]]}
  if(page==='explore'&&s==='carrier'){if(p)return [carrierPageLink(c,d),c.airline.name+'へ'];const base=currentAirport(c,code);return [lastLocations.get(base)||base,airport(code)[1]]}
+ if(page==='blog'&&c.id==='beijing')return dest;
  if(page==='market'){if(s)return [newHref(c,page),page==='market'?'食の市場へ':'暮らしの場面へ'];return dest}
  if(page==='explore'){
  if(s==='airport'&&p)return airport(d);
  if(s==='airport'&&d||s==='compare')return [airportIndex(c),'空港を選ぶ'];
- if((s==='city'||s==='table')&&d)return [link(c,s),s==='city'?'街の地図へ':'料理を選ぶ'];
+ if((s==='city'||s==='table')&&d)return [link(c,s),s==='city'?(c.id==='beijing'?'北京の街歩きへ':'街の地図へ'):'料理を選ぶ'];
  return dest}
  return null;
 }
@@ -26,7 +27,7 @@ function saveScreen(){
  screenMemory.set(activeHash,{scroll:scrollY,open:[...main.querySelectorAll('details')].map(x=>x.open),focus:main.querySelector('[data-mini-focus][aria-pressed=true]')?.dataset.miniFocus,frame:main.querySelector('[data-history-target][aria-pressed=true]')?.dataset.historyTarget,arm:main.querySelector('[data-arm-select][aria-pressed=true]')?.dataset.armSelect,train:main.querySelector('[data-discovery="train"]')?.dataset.end==='true'});
 }
 function decorateScreen(c,r){
- main.dataset.destination=['explore','market','arrival','overview'].includes(r[0])?c.id:'';const next=location.hash||'#/',up=parentNav(c,r);if(up){const nav=document.createElement('nav');nav.className='return-strip';nav.setAttribute('aria-label','上の階層');const a=document.createElement('a');a.href=up[0];a.dataset.parent='';a.textContent='‹　'+up[1];nav.append(a);main.prepend(nav)}
+ main.dataset.destination=['explore','market','arrival','overview','blog'].includes(r[0])?c.id:'';const next=location.hash||'#/',up=parentNav(c,r);if(up){const nav=document.createElement('nav');nav.className='return-strip';nav.setAttribute('aria-label','上の階層');const a=document.createElement('a');a.href=up[0];a.dataset.parent='';a.textContent='‹　'+up[1];nav.append(a);main.prepend(nav)}
  activeHash=next;if(r[0]==='explore'&&r[2]==='airport'&&r[3])lastLocations.set(currentAirport(c,r[3]),next);
 }
 function restoreScreen(){

@@ -22,3 +22,46 @@
 .notebook-sources{font-size:.85rem}
 .notebook-sources a{text-decoration:underline;text-underline-offset:.15em}
 @media(max-width:730px){.notebook-opening{grid-template-columns:1fr}.notebook-opening figure img{height:min(92vw,420px);object-fit:cover;object-position:center 38%}.notebook-copy{padding:22px}.notebook-chapter summary{grid-template-columns:1fr auto;gap:0 8px}.notebook-chapter summary span{grid-column:1}.notebook-chapter strong{grid-column:1}.notebook-chapter summary:after{grid-row:1 / span 2;grid-column:2;align-self:center}.notebook-spread{display:block}.notebook-spread figure{max-width:265px;margin:0 auto 18px}.notebook-copy p,.notebook-spread p{font-size:.95rem}}
+
+.beijing-blog-link {display:inline-flex;gap:.45em;align-items:center;min-height:42px;width:fit-content;font-size:.88rem;color:#714337;text-decoration:underline;text-underline-offset:4px}
+.welcome>.beijing-blog-link {margin-top:12px}
+.beijing-blog h1,.beijing-walks h1,.beijing-walk h2 {font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif}
+.blog-chapters {display:flex;gap:24px;border-bottom:1px solid #d8cabe}
+.blog-chapters a {padding:10px 0;text-decoration:none;color:#64574c}
+.blog-chapters a[aria-current] {border-bottom:2px solid #8b3c29;color:#672918}
+.beijing-blog .beijing-notebook {margin-top:18px}
+.beijing-walks {color:#282822}
+.beijing-walks header {display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 28px;margin:0 0 20px}
+.beijing-walks header h1,.beijing-walks header p {margin:0}
+.beijing-walks header p {font-size:.98rem;color:#655c50}
+.beijing-walk-pair {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(18px,3.4vw,52px);align-items:start}
+.beijing-walk {min-width:0}
+.beijing-walk a {position:relative;display:block;color:inherit;text-decoration:none}
+.beijing-walk img {width:100%;height:clamp(225px,30vw,440px);object-fit:cover;border-radius:2px;display:block}
+.beijing-walk.walk-wall img {object-position:center 55%}
+.beijing-walk a>div {padding:14px 0 16px;border-bottom:1px solid #cbbfb2}
+.beijing-walk small {color:#834631;font-size:.8rem}
+.beijing-walk h2 {display:flex;align-items:baseline;justify-content:space-between;margin:4px 0;font-size:clamp(1.48rem,2.4vw,2.25rem);line-height:1.45}
+.beijing-walk h2 span {font-family:system-ui,sans-serif;font-size:.85em;color:#844832}
+.beijing-walk p {font-size:.95rem;line-height:1.75;margin:0;color:#4d4943}
+.beijing-walk a:hover h2 {text-decoration:underline;text-underline-offset:5px}
+.walk-tools {display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 26px;margin-top:18px}
+.walk-tools a,.walk-tools summary {font-size:.85rem}
+.walk-tools details {margin-left:auto}
+.walk-tools details p,.walk-photo figcaption {font-size:.72rem;line-height:1.8}
+.walk-photo {margin:16px 0}
+.walk-photo button {display:block;width:100%;padding:0;background:transparent;border:0;cursor:zoom-in}
+.walk-photo button img {display:block;width:100%;height:clamp(190px,26vw,380px);object-fit:cover}
+@media(max-width:660px){
+ .beijing-walk-pair{grid-template-columns:1fr;gap:22px}.beijing-walks header{display:block}.beijing-walks header p{margin-top:.35em}
+ .beijing-walk img{height:auto;max-height:360px;aspect-ratio:3/2}.walk-tools details{margin-left:0}
+}
+.beijing-walk-detail header small {color:#8b4930}
+.beijing-walk-detail h1,.walk-story h2 {font-family:"Yu Mincho","Hiragino Mincho ProN",serif}
+.beijing-walk-detail h1 {margin:.2em 0 .45em}
+.walk-story {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:center;margin-bottom:18px}
+.walk-story h2 {font-size:clamp(1.2rem,2.1vw,1.8rem);line-height:1.6}
+.walk-story .walk-photo {margin:0}
+.walk-story .walk-photo img {height:auto;max-height:65vh;object-fit:contain;background:#ede8dd}
+.walk-story p {font-size:1rem;line-height:1.9}
+@media(max-width:700px){.walk-story{display:block}.walk-story .walk-photo img{max-height:55vh}}

@@ -37,7 +37,7 @@ const beijingNotebooks = {
       { title: '魚の煮汁を吸うのは、どんな「餅」？', place: '魚頭泡餅',
         text: ['これは私の好物。原著で紹介した店は「旺順閣」です。大きな魚の頭を煮た皿に、小麦粉で作った平たい「餅」を合わせ、うまみの濃い煮汁を吸わせます。','日本語の「お餅」を思い浮かべていると、ちょっと意外な姿。煮汁に触れた端からやわらかくなり、魚と一緒に主食も食べられる一皿です。'] },
       { title: '鉄板の上で折りたたむ朝ごはん', place: '煎餅と北京の小吃',
-        text: ['煎餅の店先では、丸い鉄板いっぱいに生地を広げ、卵をのばします。たれを塗って折りたたむと、片手で持てる朝ごはんのできあがり。','屋台の小吃は、一品の大きさも食感もさまざま。市場の品書きには、酸味のある豆汁や、きな粉をまぶした巻き菓子「驢打滾」も載せています。'] }
+        text: ['煎餅の店先では、丸い鉄板いっぱいに生地を広げ、卵をのばします。たれを塗って折りたたむと、片手で持てる朝ごはんのできあがり。','屋台の小吃は、一品の大きさも食感もさまざま。北京で甘いものを選ぶなら、赤い実を飴で包んだ「冰糖葫芦」もあります。'] }
     ],
     sources: [
       ['北京市文化・観光局「北京の食卓」','https://english.beijing.gov.cn/latest/news/202602/t20260219_4526516.html'],
@@ -76,4 +76,86 @@ function beijingGuide(section) {
       </details>
     </div>
   </article>`;
+}
+
+function beijingBlogLink() {
+  return '<a class="beijing-blog-link" href="#/blog/beijing">作者の北京ブログ <span aria-hidden="true">↗</span></a>';
+}
+
+function beijingBlog(section) {
+  const food = section === 'food';
+  return `<section class="wrap beijing-blog"><h1>品味我的北京</h1>
+    <nav class="blog-chapters" aria-label="ブログの章">
+      <a href="#/blog/beijing" ${food?'':'aria-current="page"'}>街の記憶</a>
+      <a href="#/blog/beijing/food" ${food?'aria-current="page"':''}>食卓の記憶</a>
+    </nav>${beijingGuide(food?'food':'city')}</section>`;
+}
+
+const beijingWalkPhotos = {
+  palace: {
+    title: '太和殿の前庭へ', alt: '石の欄干の上に立つ、赤い壁と黄色い屋根の太和殿',
+    subtitle: '前庭を横切り、石段の上に重なる屋根を見上げる。',
+    author: 'xiquinhosilva', original: 'Hall of Supreme Harmony (54449453903).jpg',
+    license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/'
+  },
+  wall: {
+    title: '尾根の向こうへ', alt: '八達嶺長城の石造りの開口部から、その先の尾根を望む',
+    subtitle: '石の窓をのぞくと、山の稜線に沿って城壁が続く。',
+    author: 'Marek Śliwecki', original: 'Badaling - Great Wall of China.jpg',
+    license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  }
+};
+
+function beijingWalkImage(id) {
+  return img('guide/walk-'+id+'.webp',beijingWalkPhotos[id].alt);
+}
+
+function beijingWalkCredit(photo) {
+  const original = 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(photo.original.replace(/ /g,'_'));
+  return `${external(original,photo.author)} · ${external(photo.licenseUrl,photo.license)} · 縮小・WebP変換・表示時トリミング`;
+}
+
+function beijingWalkFigure(c,p) {
+  const photo = beijingWalkPhotos[p.id];
+  return `<figure class="walk-photo"><button type="button" data-walk-photo="${p.id}" aria-label="写真を拡大">
+    ${beijingWalkImage(p.id)}</button>${eggButton(c,p.id)}
+    <figcaption>${beijingWalkCredit(photo)}</figcaption></figure>`;
+}
+
+document.addEventListener('click', event => {
+  const button=event.target.closest('[data-walk-photo]');
+  if(!button)return;
+  const id=button.dataset.walkPhoto,photo=beijingWalkPhotos[id],dialog=document.querySelector('#gallery');
+  dialog.querySelector('figure').innerHTML=beijingWalkImage(id)+'<figcaption>'+beijingWalkCredit(photo)+'</figcaption>';
+  dialog.showModal();
+});
+
+function beijingWalksPage(c) {
+  const walks=Object.entries(beijingWalkPhotos).flatMap(([id,photo])=>{
+    const point=c.city.points.find(p=>p.id===id);
+    if(!point)return [];
+    return [`<article class="beijing-walk walk-${id}">
+      <a href="${link(c,'city',id)}">
+        ${beijingWalkImage(id)}
+        <div><small>${h(point.label)}</small><h2>${h(photo.title)} <span aria-hidden="true">↗</span></h2>
+        <p>${h(photo.subtitle)}</p></div>
+      </a>
+    </article>`];
+  });
+  return `<section class="wrap beijing-walks"><header><h1>北京を歩く</h1><p>宮殿の前庭から、北の山へ。</p></header>
+    <div class="beijing-walk-pair">${walks.join('')}</div>
+    <div class="walk-tools"><a href="${link(c,'city','map')}">街の地図と四季へ →</a>${beijingBlogLink()}
+      <details><summary>写真クレジット</summary>${Object.values(beijingWalkPhotos).map(p=>'<p>'+beijingWalkCredit(p)+'</p>').join('')}</details>
+    </div></section>`;
+}
+
+function beijingWalkPage(c,p) {
+  const photo=beijingWalkPhotos[p.id];
+  mark(c,'city/'+p.id);
+  const ingredient=c.experience.gather[p.id];
+  if(ingredient)mark(c,'ingredient/'+ingredient);
+  return `<article class="wrap beijing-walk-detail"><header><small>${h(p.label)}</small><h1>${h(photo.title)}</h1></header>
+    <div class="walk-story">${beijingWalkFigure(c,p)}
+      <div><h2>${h(p.heading)}</h2><p>${h(p.text)}</p><p>${h(p.detail)}</p>${refs(c,p.source)}</div>
+    </div><a href="${link(c,'city','map')}">街の地図を開く →</a></article>`;
 }

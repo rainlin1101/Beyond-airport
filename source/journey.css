@@ -46,3 +46,31 @@
 .travel-folio .seat-view{background:var(--paper);border:0;border-radius:0;padding:clamp(16px,3vw,30px)}
 .travel-folio .seat-tabs button[aria-pressed=true]{background:var(--edition);color:#fff}
 @media(max-width:760px){.folio-opening{grid-template-columns:1fr}.folio-opening .folio-first{padding:15px 20px}.folio-notes dl>div{grid-template-columns:1fr;gap:3px}.travel-folio .folio-film img{height:auto}.travel-folio .folio-spread{padding-block:18px}}
+/* The cardholder and the operator's record occupy distinct sides of the reading. */
+.travel-folio .folio-film {position:relative}
+.travel-folio .folio-film img {width:100%;aspect-ratio:3/2;object-fit:cover}
+.travel-folio .folio-film figcaption {font-size:.72rem;line-height:1.45;padding:6px 10px;color:#45534e;background:#f5f4ee}
+.folio-text,.identity-explorer {max-width:760px;margin:clamp(28px,5vw,60px) auto}
+.folio-text h2,.identity-explorer h2 {font-size:clamp(23px,3vw,36px);line-height:1.45}
+.folio-text p,.lookup-explanation {line-height:1.9}
+.lookup-tabs {display:flex;flex-wrap:wrap;gap:6px;margin:0 0 17px}
+.lookup-tabs button {border:1px solid #92a8a5;border-radius:22px;min-height:42px;background:transparent;color:#24484b;padding:6px 17px;cursor:pointer;font:600 .9rem/1.35 system-ui}
+.lookup-tabs button[aria-pressed=true] {background:#194b50;color:white;border-color:#194b50}
+.identity-lookup {background:#e9efeb;border-top:2px solid #446d6b;display:grid;grid-template-columns:minmax(135px,.72fr) minmax(0,1.35fr);gap:clamp(22px,5vw,68px);align-items:center;padding:clamp(16px,3vw,32px)}
+.lookup-credential {position:relative;isolation:isolate;padding:clamp(16px,2.7vw,28px) 12px;border:1px solid #8ea9aa;color:#183c44;background:linear-gradient(125deg,#e6eef0,#f2eee7 68%,#dbeaea);border-radius:9px;box-shadow:1px 4px 10px #204c4c12}
+.lookup-credential::after {content:'→';position:absolute;left:100%;top:50%;width:clamp(22px,5vw,68px);text-align:center;transform:translateY(-50%);color:#35605e;font-size:1.3rem}
+.lookup-credential span,.lookup-document small {font-size:.8rem;letter-spacing:.04em}
+.lookup-credential b {display:block;margin-top:5px;font-size:clamp(.85rem,2vw,1.1rem)}
+.lookup-document {background:#fffdf6;color:#243d42;padding:clamp(14px,2.4vw,24px);border-left:4px solid #467c78}
+.lookup-document small {color:#4a625f}
+.lookup-document h3 {font:650 clamp(1.1rem,2.2vw,1.5rem)/1.5 serif;margin:2px 0 12px}
+.lookup-document dl,.lookup-document dd {margin:0}
+.lookup-document dl>div {border-top:1px solid #d2dcd7;padding:7px 0;font-size:.86rem;line-height:1.55}
+.lookup-document dt {color:#37605d;font-weight:600}
+.lookup-explanation {margin:8px 0 0;padding:12px 0}
+@media(max-width:540px){
+ .identity-lookup{grid-template-columns:1fr;gap:23px}
+ .lookup-credential {max-width:220px;padding:12px 16px}
+ .lookup-credential::after {content:'↓';left:12px;top:100%;width:auto;transform:none;line-height:23px}
+ .lookup-tabs button{padding:7px 11px;font-size:.86rem}
+}

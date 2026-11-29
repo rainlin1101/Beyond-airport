@@ -23,7 +23,24 @@ function marketDish(id){
  };
  return `<svg viewBox="0 0 160 130" role="img" aria-label="料理を描いたイラスト"><ellipse cx="81" cy="99" rx="61" ry="13" fill="#265246" opacity=".1"/><g stroke="#684f3d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">${shapes[id]||bowl('#dccd9f')}</g></svg>`;
 }
+function beijingSnackPage(c, id) {
+ const {market} = c;
+ const item = market.items.find(snack => snack.id === id) || market.items[0];
+ const choices = market.items.map(snack => `<a href="${marketRoute(c,snack.id)}" ${snack === item ? 'aria-current="page"' : ''}>${h(snack.name)}</a>`).join('');
+ const credit = item.photoUrl ? `<figcaption>${external(item.photoUrl,item.author)} · ${external(item.licenseUrl,item.license)} · トリミング</figcaption>` : '';
+ return `${subnav(c,'table')}<section class="wrap beijing-sweets">
+   <header><h1>${h(market.title)}</h1><nav aria-label="おやつを選ぶ">${choices}</nav></header>
+   <article class="snack-plate">
+    <figure>${img(item.image,item.alt || item.name)}${credit}</figure>
+    <div class="snack-story"><p class="snack-reading">${h(item.reading || '')}</p><h2 lang="zh-CN">${h(item.name)}</h2>
+      <h3>${h(item.heading)}</h3><p>${h(item.text)}</p><p>${h(item.detail)}</p>
+    </div>
+   </article>
+   <a class="beijing-blog-link" href="#/blog/beijing/food">作者の北京ブログへ ↗</a>
+ </section>`;
+}
 function marketPage(c,id){
+ if (c.id === 'beijing' && c.market.items.some(item => item.photoUrl)) return beijingSnackPage(c,id);
  const dishArt=x=>x.image?img(x.image,x.name):marketDish(x.id);const market=c.market,item=market.items.find(x=>x.id===id)||market.items[0];const groups=[...new Set(market.items.map(x=>x.stall))];const recipe=c.table.recipes.find(x=>x.id===item.id);
- return `${subnav(c,'table')}<section class="wrap market-view"><small>${h(c.en)} FOOD MARKET</small><h1>${h(market.title)}</h1><p>${h(market.intro||'朝の一杯から、冬の鍋まで。店先を選んで、お盆の上の一品を手に取ってみましょう。')}</p>${market.scene?img(market.scene.image,market.scene.alt,'market-interior'):''}${c.id==='beijing'&&!id?beijingGuide('food'):''}<nav class="market-aisles" aria-label="食の場面">${groups.map(g=>`<a href="${marketRoute(c,market.items.find(x=>x.stall===g).id)}" ${g===item.stall?'aria-current="page"':''}>${h(g)}</a>`).join('')}</nav><div class="market-counter"><div class="market-tray" aria-label="${h(item.stall)}の品書き">${market.items.filter(x=>x.stall===item.stall).map(x=>`<a href="${marketRoute(c,x.id)}" ${x===item?'aria-current="true"':''}>${dishArt(x)}<b>${h(x.name)}</b></a>`).join('')}</div><article class="market-paper"><div class="market-hero">${dishArt(item)}</div><small>${h(item.stall)}</small><h2>${h(item.name)}</h2><h3>${h(item.heading)}</h3><p>${h(item.text)}</p><details><summary>${h(item.action)}</summary><p>${h(item.detail)}</p></details>${recipe?`<a class="primary" href="${link(c,'table',recipe.id)}">台所で作ってみる</a>`:''}<details class="ref"><summary>この一品の資料</summary>${item.source.map(k=>market.sources[k]).filter(Boolean).map(s=>`<p>${external(s.url,s.title)}　${h(s.checked)}</p>`).join('')}</details></article></div><a href="${link(c,'city',market.cityReturn?.id??'hutong')}">${h(market.cityReturn?.label||'器を置いて、胡同を歩く')}</a></section>`;
+ return `${subnav(c,'table')}<section class="wrap market-view"><small>${h(c.en)} FOOD MARKET</small><h1>${h(market.title)}</h1><p>${h(market.intro||'朝の一杯から、冬の鍋まで。店先を選んで、お盆の上の一品を手に取ってみましょう。')}</p>${market.scene?img(market.scene.image,market.scene.alt,'market-interior'):''}<nav class="market-aisles" aria-label="食の場面">${groups.map(g=>`<a href="${marketRoute(c,market.items.find(x=>x.stall===g).id)}" ${g===item.stall?'aria-current="page"':''}>${h(g)}</a>`).join('')}</nav><div class="market-counter"><div class="market-tray" aria-label="${h(item.stall)}の品書き">${market.items.filter(x=>x.stall===item.stall).map(x=>`<a href="${marketRoute(c,x.id)}" ${x===item?'aria-current="true"':''}>${dishArt(x)}<b>${h(x.name)}</b></a>`).join('')}</div><article class="market-paper"><div class="market-hero">${dishArt(item)}</div><small>${h(item.stall)}</small><h2>${h(item.name)}</h2><h3>${h(item.heading)}</h3><p>${h(item.text)}</p><details><summary>${h(item.action)}</summary><p>${h(item.detail)}</p></details>${recipe?`<a class="primary" href="${link(c,'table',recipe.id)}">台所で作ってみる</a>`:''}<details class="ref"><summary>この一品の資料</summary>${item.source.map(k=>market.sources[k]).filter(Boolean).map(s=>`<p>${external(s.url,s.title)}　${h(s.checked)}</p>`).join('')}</details></article></div><a href="${link(c,'city',market.cityReturn?.id??'hutong')}">${h(market.cityReturn?.label||'器を置いて、胡同を歩く')}</a></section>`;
 }

@@ -74,6 +74,41 @@ function upgradeAirportFeatures(c, original){
   }
  }
 }
+const revision10Snacks = {
+ breakfast:'jumzqg', douzhi:'id517c', madoufu:'189pkxn', chaogan:'khaz99',
+ luzhu:'se1upp', baodu:'1j0svl8', noodle:'cg8jf3', haw:'1gyikf4',
+ roll:'18ckumx', pot:'rkcpdg', sesame:'1u9ehla', garlic:'13wjamq', duck:'mocs0o', jiaozi:'6k8rl8'
+};
+const revision10Columns = {
+ 'boarding-seats':'1s71uu6', 'paperless':'v1922a', 'face-id':'102zxv8'
+};
+function upgradeBeijingReading(c, base) {
+ const oldMarket=c.market;
+ if(!oldMarket || pointSignature(oldMarket)==='1xrtyua') c.market=clone(base.market);
+ else if(Array.isArray(oldMarket.items)){
+  const byId=new Map(oldMarket.items.map(item=>[item.id,item]));
+  const curated=base.market.items.map(item=>{
+   const old=byId.get(item.id);
+   return old && pointSignature(old)!==revision10Snacks[item.id] ? {...clone(item),...old} : clone(item);
+  });
+  const custom=oldMarket.items.filter(item=>!base.market.items.some(row=>row.id===item.id) && pointSignature(item)!==revision10Snacks[item.id]);
+  c.market={...clone(base.market),...oldMarket,items:[...curated,...custom],sources:{...oldMarket.sources,...clone(base.market.sources)}};
+  if(oldMarket.title==='路地の小吃めぐり')c.market.title=base.market.title;
+ }
+ for(const [index, code] of c.airportCodes.entries()){
+  const airport=c.airports[index], latest=base.airports[base.airportCodes.indexOf(code)];
+  if(!airport || !latest)continue;
+  for(const point of airport.points){
+   const updated=latest.points.find(row=>row.id===point.id && row.column);
+   if(!updated)continue;
+   if(!point.column || pointSignature(point.column)===revision10Columns[point.id])point.column=clone(updated.column);
+   else if(updated.column.records && !point.column.records)point.column.records=clone(updated.column.records);
+   if(point.id==='boarding-seats' && (!point.diagram || pointSignature(point.diagram)==='mb7dun'))point.diagram=clone(updated.diagram);
+   if(point.id==='paperless' && pointSignature(point.source||'')==='pvo69a')point.source=updated.source;
+  }
+  for(const source of latest.sources)if(!airport.sources.some(row=>row.id===source.id))airport.sources.push(clone(source));
+ }
+}
 function upgradeCity(c){
  const original=factoryCities.find(x=>x.id===c.id);
  if(!original)return c;
@@ -107,6 +142,7 @@ function upgradeCity(c){
  a.sources=a.sources.filter(s=>s.id!=='boarding-sha');for(const s of b.sources)if(!a.sources.some(t=>t.id===s.id))a.sources.push(clone(s));}c.contentRevision=9;
  }
  if(original.contentRevision>=10&&(c.contentRevision||0)<10){upgradeAirportFeatures(c,original);c.contentRevision=10}
+ if(c.id==='beijing' && original.contentRevision>=11 && (c.contentRevision||0)<11){upgradeBeijingReading(c,original);c.contentRevision=11}
  return c;
 }
 function updateCatalogue(d){

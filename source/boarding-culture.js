@@ -39,27 +39,43 @@ function folioNotes(col) {
   return `<section class="folio-notes"><h2>${h(col.notesTitle)}</h2>
     <dl>${col.notes.map(([label, text]) => `<div><dt>${h(label)}</dt><dd>${h(text)}</dd></div>`).join('')}</dl></section>`;
 }
-function folioPhotograph(photo, caption) {
-  if (!photo) return '';
-  return `<figure><button class="enlarge" data-photo="${h(photo.file)}" aria-label="${h(photo.title)}を拡大">
-    ${img('photos/'+photo.file,photo.title)}<span aria-hidden="true">⤢</span></button>
-    <figcaption>${h(caption)}　${external(photo.url,photo.author)} · ${external(photo.licenseUrl,photo.license)}</figcaption></figure>`;
+function identityRecord(record) {
+  return `<div class="identity-lookup">
+    <div class="lookup-credential"><span>${h(record.credential)}</span><b>${record.credential==='居民身分証'?'乗る人の本人確認':'電子証明書で本人確認'}</b></div>
+    <div class="lookup-document"><small>${h(record.system)}</small><h3>${h(record.document)}</h3>
+      <dl>${record.fields.map(([key,value])=>`<div><dt>${h(key)}</dt><dd>${h(value)}</dd></div>`).join('')}</dl>
+    </div></div><p class="lookup-explanation">${h(record.explain)}</p>`;
 }
+function identityExplorer(col) {
+  if(!col.records?.length) return folioNotes(col);
+  return `<section class="identity-explorer"><h2>${h(col.notesTitle)}</h2>
+    <div class="lookup-tabs" role="group" aria-label="利用する場面">${col.records.map((record,index)=>
+      `<button type="button" data-identity-record="${index}" aria-pressed="${index===0}" aria-controls="identity-record">${h(record.tab)}</button>`).join('')}</div>
+    <div id="identity-record" aria-live="polite">${identityRecord(col.records[0])}</div></section>`;
+}
+document.addEventListener('click',event=>{
+  const button=event.target.closest('[data-identity-record]');
+  if(!button) return;
+  const [, , , code, id]=route(), c=city();
+  const airport=c.airports[c.airportCodes.findIndex(k=>k.toLowerCase()===code)];
+  const record=airport?.points.find(p=>p.id===id)?.column?.records?.[Number(button.dataset.identityRecord)];
+  if(!record) return;
+  const explorer=button.closest('.identity-explorer');
+  explorer.querySelectorAll('[data-identity-record]').forEach(tab=>tab.setAttribute('aria-pressed',String(tab===button)));
+  explorer.querySelector('#identity-record').innerHTML=identityRecord(record);
+});
 function cultureColumnPage(c, a, p) {
   mark(c,'airport/'+c.airports.indexOf(a)+'/'+p.id);
-  const col=p.column, photo=c.photos.find(x=>x.file===col.photo);
+  const col=p.column, isCard=p.id==='paperless';
   const airportCode=c.airportCodes[c.airports.indexOf(a)].toLowerCase();
   return `<article class="wrap travel-folio folio-${h(p.id)}">
     <header><small>空港文化コラム　／　${h(col.title)}</small><h1>${h(col.question)}</h1><span>${h(col.place)}</span></header>
-    <div class="folio-opening"><figure class="folio-film">${columnCover(p)}</figure>
+    <div class="folio-opening"><figure class="folio-film">${columnCover(p)}<figcaption>${isCard?'中国の居民身分証をもとにした説明用の見本':'場面を再構成したイメージ'}</figcaption></figure>
       <div class="folio-first"><p>${h(col.lead)}</p></div></div>
-    ${folioNotes(col)}
-    <section class="folio-spread">${folioPhotograph(photo,col.caption)}
-      <div><h2>${h(col.scene)}</h2><p>${h(col.body)}</p></div></section>
+    ${isCard?identityExplorer(col):folioNotes(col)}
+    <section class="folio-text"><h2>${h(col.scene)}</h2><p>${h(col.body)}</p></section>
     ${p.id==='boarding-seats'?seatComparison(p.diagram,1):''}
-    ${col.lensTitle?`<details class="folio-pocket"><summary>${h(col.lensTitle)}</summary><p>${h(col.lens)}</p></details>`:''}
-    <section class="folio-arrival"><h2>${h(col.lastPlace||'羽田の搭乗口')}</h2><p class="folio-last">${h(col.end)}</p></section>
-    <footer><details><summary>この場面の背景</summary><p>${h(p.detail)}</p></details>
-      ${refs(c,p.source)}<a class="folio-back" href="${link(c,'airport',airportCode)}">← ${h(a.title)}の探索へ</a></footer>
+    ${!isCard&&col.lensTitle?`<details class="folio-pocket"><summary>${h(col.lensTitle)}</summary><p>${h(col.lens)}</p></details>`:''}
+    <footer><a class="folio-back" href="${link(c,'airport',airportCode)}">← ${h(a.title)}の探索へ</a></footer>
   </article>`;
 }
