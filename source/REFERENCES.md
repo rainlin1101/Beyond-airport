@@ -31,6 +31,10 @@
 - JICA｜北京首都空港整備事業（I〜III）事後評価（2002年、契約額・実績・事業範囲）　2026-11-27確認　https://www.jica.go.jp/chinese/overseas/china/activities/__icsFiles/afieldfile/2025/03/17/finance_90.pdf
 - FAA｜地上での除氷と防氷の違い　2026-11-28　https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC120-60B.pdf
 - Olga Ernst｜フランクフルト空港の除氷実写（CC BY-SA 4.0、抜粋・無音化・縮小・表紙抽出）　2026-11-28　https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm
+- ANA｜国際線の搭乗順　2026-11-29　https://www.ana.co.jp/en/jp/guide/boarding/int_info/
+- 上海虹橋国際中央商務区｜虹橋空港の分区搭乗　2026-11-29　https://m.shhqcbd.gov.cn/ywdt/mtjj/814825313673285.html
+- 海南航空｜智選エコノミーの適用条件　2026-11-29　https://www.hnair.com/adnews/zxjjcang/
+- 中国東方航空｜優選座位　2026-11-29　https://global.ceair.com/global/static/SpecialFunction/PreferredSeat/
 
 ### pkx
 
@@ -52,6 +56,11 @@
 - ANA｜北京首都国際空港の施設・動線　2026-11-25　https://www.ana.co.jp/ja/jp/guide/prepare/airport-guide/international/bjs.html
 - Zaha Hadid Architects｜広州オペラハウスと二つの岩のデザイン　2026-11-27　https://www.zha.com/projects/architecture/guangzhou-opera-house
 - Zaha Hadid Architects｜首都空港に隣接する国際展示施設　2026-11-27　https://www.zaha-hadid.com/architecture/capital-international-exhibition-convention-centre/
+- 中国鉄路12306｜身分証で入出場できる条件　2026-11-29　https://www.12306.cn/mormhweb/tlxx/201505/t20150511_16534.html
+- 首都空港集団｜大興空港と中国聯合航空の試行　2026-11-29　https://www.cah.com.cn/content/2026/03-31/7444556928463671296.html
+- 国家インターネット情報弁公室｜国家ネットワーク本人認証公共サービス管理弁法　2026-11-29　https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm
+- 中国民用機場協会｜大興のOne ID実証と場外での登録　2026-11-29　https://www.chinaairports.org.cn/u/cms/www/202112/13095048c1pr.pdf
+- 羽田空港｜Face Expressの登録・対象者　2026-11-29　https://tokyo-haneda.com/site_resource/flight/pdf/how_to_use_face_express.pdf
 
 ### city
 

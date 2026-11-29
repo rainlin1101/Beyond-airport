@@ -36,6 +36,15 @@ function upgradeCity(c){
   mergeShippedTopics(c.city,original.city,baseline.city);
   c.contentRevision=4;
  }
+ if(original.contentRevision>=6 && (c.contentRevision||0)<6){
+  for(const [i,code] of c.airportCodes.entries()){
+   const a=c.airports[i],base=original.airports[original.airportCodes.indexOf(code)];if(!a||!base)continue;
+   for(const p of base.points.filter(p=>p.diagram||p.id===base.featuredFilm))if(!a.points.some(x=>x.id===p.id))a.points.push(clone(p));
+   for(const ref of base.sources)if(!a.sources.some(x=>x.id===ref.id))a.sources.push(clone(ref));
+   if(base.featuredFilm&&!a.featuredFilm)a.featuredFilm=base.featuredFilm;
+  }
+  c.contentRevision=6;
+ }
  return c;
 }
 function updateCatalogue(d){

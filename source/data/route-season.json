@@ -1,0 +1,5142 @@
+{
+  "first": "2026-10-25",
+  "last": "2027-03-27",
+  "checked": "2026-11-29",
+  "official": "https://www.ana.co.jp/en/jp/guide/plan/airinfo/int-routeinfo/",
+  "coordinates": "https://github.com/mborsetti/airportsdata",
+  "flights": [
+    {
+      "number": "NH126",
+      "to": "LAX",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "21:05",
+          "arrival": "14:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "21:05",
+          "arrival": "14:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "21:05",
+          "arrival": "14:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "21:05",
+          "arrival": "14:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "21:05",
+          "arrival": "14:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "21:05",
+          "arrival": "14:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "21:05",
+          "arrival": "14:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "21:05",
+          "arrival": "15:05",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 600
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH126",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_lax/flight_schedule/2026/10"
+      ]
+    },
+    {
+      "number": "NH106",
+      "to": "LAX",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "00:50",
+          "arrival": "17:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "00:50",
+          "arrival": "17:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "00:50",
+          "arrival": "17:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "00:50",
+          "arrival": "17:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "00:50",
+          "arrival": "17:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "00:50",
+          "arrival": "17:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-08",
+          "end": "2027-03-14",
+          "weekday": 6,
+          "departure": "00:50",
+          "arrival": "17:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2026-11-01",
+          "weekday": 6,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2027-03-21",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "00:50",
+          "arrival": "18:50",
+          "day": -1,
+          "terminal": 2,
+          "minutes": 600
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH106",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_lax/flight_schedule/2026/10",
+        "https://info.flightmapper.net/flight/ANA_NH_106"
+      ]
+    },
+    {
+      "number": "NH108",
+      "to": "SFO",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "22:55",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "22:55",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "22:55",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "22:55",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "22:55",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "22:55",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "22:55",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "22:55",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 575
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH108",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_sfo/flight_schedule/2026/10"
+      ]
+    },
+    {
+      "number": "NH118",
+      "to": "SEA",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "21:15",
+          "arrival": "13:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "21:15",
+          "arrival": "13:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "21:15",
+          "arrival": "13:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "21:15",
+          "arrival": "13:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "21:15",
+          "arrival": "13:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "21:15",
+          "arrival": "13:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "21:15",
+          "arrival": "13:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "21:15",
+          "arrival": "14:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 545
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH118",
+      "extraSources": [
+        "https://info.flightmapper.net/flight/ANA_NH_118"
+      ]
+    },
+    {
+      "number": "NH102",
+      "to": "IAD",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "10:40",
+          "arrival": "09:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "10:40",
+          "arrival": "09:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "10:40",
+          "arrival": "09:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "10:40",
+          "arrival": "09:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "10:40",
+          "arrival": "09:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "10:40",
+          "arrival": "09:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "10:40",
+          "arrival": "09:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:40",
+          "arrival": "10:10",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 750
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH102",
+      "extraSources": [
+        "https://info.flightmapper.net/flight/ANA_NH_102"
+      ]
+    },
+    {
+      "number": "NH110",
+      "to": "JFK",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "11:35",
+          "arrival": "10:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "11:35",
+          "arrival": "10:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "11:35",
+          "arrival": "10:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "11:35",
+          "arrival": "10:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "11:35",
+          "arrival": "10:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "11:35",
+          "arrival": "10:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "11:35",
+          "arrival": "10:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "11:35",
+          "arrival": "11:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 775
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH110",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_nyc/flight_schedule/2026/10"
+      ]
+    },
+    {
+      "number": "NH160",
+      "to": "JFK",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "22:55",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "22:55",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "22:55",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "22:55",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "22:55",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "22:55",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "22:55",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "22:55",
+          "arrival": "22:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 780
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH160",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_nyc/flight_schedule/2026/10"
+      ]
+    },
+    {
+      "number": "NH114",
+      "to": "IAH",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "10:45",
+          "arrival": "07:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "10:45",
+          "arrival": "07:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "10:45",
+          "arrival": "07:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "10:45",
+          "arrival": "07:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "10:45",
+          "arrival": "07:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "10:45",
+          "arrival": "07:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "10:45",
+          "arrival": "07:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:45",
+          "arrival": "08:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:45",
+          "arrival": "08:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:45",
+          "arrival": "08:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:45",
+          "arrival": "08:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:45",
+          "arrival": "08:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:45",
+          "arrival": "08:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:45",
+          "arrival": "08:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 730
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "10:50",
+          "arrival": "09:05",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 735
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "10:50",
+          "arrival": "09:05",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 735
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "10:50",
+          "arrival": "09:05",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 735
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "10:50",
+          "arrival": "09:05",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 735
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "10:50",
+          "arrival": "09:05",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 735
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "10:50",
+          "arrival": "09:05",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 735
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "10:50",
+          "arrival": "09:05",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 735
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH114",
+      "extraSources": [
+        "https://info.flightmapper.net/flight/ANA_NH_114"
+      ]
+    },
+    {
+      "number": "NH112",
+      "to": "ORD",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-08",
+          "weekday": 0,
+          "departure": "10:25",
+          "arrival": "07:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-09",
+          "weekday": 1,
+          "departure": "10:25",
+          "arrival": "07:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-10",
+          "weekday": 2,
+          "departure": "10:25",
+          "arrival": "07:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-11",
+          "weekday": 3,
+          "departure": "10:25",
+          "arrival": "07:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-12",
+          "weekday": 4,
+          "departure": "10:25",
+          "arrival": "07:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-13",
+          "weekday": 5,
+          "departure": "10:25",
+          "arrival": "07:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-07",
+          "weekday": 6,
+          "departure": "10:25",
+          "arrival": "07:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2027-03-17",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2027-03-18",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2027-03-19",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "10:25",
+          "arrival": "08:20",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 715
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH112",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_chi/flight_schedule/2026/10"
+      ]
+    },
+    {
+      "number": "NH116",
+      "to": "YVR",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "21:50",
+          "arrival": "14:40",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 530
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "21:50",
+          "arrival": "14:40",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 530
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "21:50",
+          "arrival": "14:40",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 530
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "21:50",
+          "arrival": "14:40",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 530
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "21:50",
+          "arrival": "14:40",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 530
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "21:50",
+          "arrival": "14:40",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 530
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "21:50",
+          "arrival": "14:40",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 530
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH116",
+      "extraSources": []
+    },
+    {
+      "number": "NH186",
+      "to": "HNL",
+      "periods": [
+        {
+          "start": "2027-01-04",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "22:00",
+          "arrival": "09:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 410
+        },
+        {
+          "start": "2027-01-05",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "22:00",
+          "arrival": "09:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 410
+        },
+        {
+          "start": "2027-01-06",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "22:00",
+          "arrival": "09:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 410
+        },
+        {
+          "start": "2027-01-07",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "22:00",
+          "arrival": "09:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 410
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "22:00",
+          "arrival": "09:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 410
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "22:00",
+          "arrival": "09:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 410
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "22:00",
+          "arrival": "09:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 410
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-11-24",
+          "weekday": 1,
+          "departure": "22:00",
+          "arrival": "10:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 420
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-12-31",
+          "weekday": 3,
+          "departure": "22:00",
+          "arrival": "10:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 420
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-12-27",
+          "weekday": 6,
+          "departure": "22:00",
+          "arrival": "10:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 420
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH186",
+      "extraSources": []
+    },
+    {
+      "number": "NH211",
+      "to": "LHR",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:05",
+          "arrival": "15:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:05",
+          "arrival": "15:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:05",
+          "arrival": "15:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:05",
+          "arrival": "15:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:05",
+          "arrival": "15:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:05",
+          "arrival": "15:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:05",
+          "arrival": "15:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH211",
+      "extraSources": []
+    },
+    {
+      "number": "NH215",
+      "to": "CDG",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "09:50",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "09:50",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "09:50",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "09:50",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "09:50",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "09:50",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "09:50",
+          "arrival": "16:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 880
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH215",
+      "extraSources": []
+    },
+    {
+      "number": "NH203",
+      "to": "FRA",
+      "periods": [
+        {
+          "start": "2027-03-27",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "21:30",
+          "arrival": "05:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "22:45",
+          "arrival": "05:30",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "22:45",
+          "arrival": "05:30",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "22:45",
+          "arrival": "05:30",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "22:45",
+          "arrival": "05:30",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "22:45",
+          "arrival": "05:30",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-20",
+          "weekday": 5,
+          "departure": "22:45",
+          "arrival": "05:30",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "22:45",
+          "arrival": "05:30",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 885
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH203",
+      "extraSources": []
+    },
+    {
+      "number": "NH223",
+      "to": "FRA",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:40",
+          "arrival": "17:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:40",
+          "arrival": "17:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:40",
+          "arrival": "17:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:40",
+          "arrival": "17:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:40",
+          "arrival": "17:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:40",
+          "arrival": "17:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:40",
+          "arrival": "17:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 890
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH223",
+      "extraSources": []
+    },
+    {
+      "number": "NH217",
+      "to": "MUC",
+      "periods": [
+        {
+          "start": "2027-03-27",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "22:45",
+          "arrival": "06:50",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 905
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "23:30",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "23:30",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "23:30",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "23:30",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "23:30",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-20",
+          "weekday": 5,
+          "departure": "23:30",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 890
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "23:30",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 890
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH217",
+      "extraSources": []
+    },
+    {
+      "number": "NH205",
+      "to": "VIE",
+      "periods": [
+        {
+          "start": "2027-03-27",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "22:45",
+          "arrival": "06:20",
+          "day": 1,
+          "terminal": 3,
+          "minutes": 875
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "22:55",
+          "arrival": "06:00",
+          "day": 1,
+          "terminal": 3,
+          "minutes": 905
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "22:55",
+          "arrival": "06:00",
+          "day": 1,
+          "terminal": 3,
+          "minutes": 905
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-20",
+          "weekday": 5,
+          "departure": "22:55",
+          "arrival": "06:00",
+          "day": 1,
+          "terminal": 3,
+          "minutes": 905
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH205",
+      "extraSources": []
+    },
+    {
+      "number": "NH207",
+      "to": "MXP",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "21:40",
+          "arrival": "04:50",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 910
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "21:40",
+          "arrival": "04:50",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 910
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-20",
+          "weekday": 5,
+          "departure": "21:40",
+          "arrival": "04:50",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 910
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "21:40",
+          "arrival": "04:50",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 910
+        },
+        {
+          "start": "2027-03-27",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "21:40",
+          "arrival": "05:50",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 910
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH207",
+      "extraSources": [
+        "https://www.ana.co.jp/en/jp/international/theme/newline-euro/"
+      ]
+    },
+    {
+      "number": "NH221",
+      "to": "ARN",
+      "periods": [
+        {
+          "start": "2027-02-02",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "00:30",
+          "arrival": "06:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 830
+        },
+        {
+          "start": "2027-02-04",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "00:30",
+          "arrival": "06:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 830
+        },
+        {
+          "start": "2027-02-07",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "00:30",
+          "arrival": "06:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 830
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-01-26",
+          "weekday": 1,
+          "departure": "00:40",
+          "arrival": "06:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 820
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-01-28",
+          "weekday": 3,
+          "departure": "00:40",
+          "arrival": "06:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 820
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-01-31",
+          "weekday": 6,
+          "departure": "00:40",
+          "arrival": "06:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 820
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "00:40",
+          "arrival": "06:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 820
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH221",
+      "extraSources": [
+        "https://www.ana.co.jp/en/jp/international/theme/newline-euro/"
+      ]
+    },
+    {
+      "number": "NH219",
+      "to": "IST",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "08:55",
+          "arrival": "16:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 830
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "08:55",
+          "arrival": "16:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 830
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "08:55",
+          "arrival": "16:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 830
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH219",
+      "extraSources": []
+    },
+    {
+      "number": "NH889",
+      "to": "SYD",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "08:35",
+          "arrival": "20:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 580
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "08:35",
+          "arrival": "20:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 580
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "08:35",
+          "arrival": "20:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 580
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "08:35",
+          "arrival": "20:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 580
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "08:35",
+          "arrival": "20:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 580
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "08:35",
+          "arrival": "20:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 580
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "08:35",
+          "arrival": "20:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 580
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH889",
+      "extraSources": []
+    },
+    {
+      "number": "NH837",
+      "to": "DEL",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:35",
+          "arrival": "17:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 620
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:35",
+          "arrival": "17:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 620
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:35",
+          "arrival": "17:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 620
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:35",
+          "arrival": "17:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 620
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:35",
+          "arrival": "17:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 620
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:35",
+          "arrival": "17:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 620
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:35",
+          "arrival": "17:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 620
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH837",
+      "extraSources": []
+    },
+    {
+      "number": "NH847",
+      "to": "BKK",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "11:05",
+          "arrival": "16:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 435
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "11:05",
+          "arrival": "16:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 435
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "11:05",
+          "arrival": "16:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 435
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "11:05",
+          "arrival": "16:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 435
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "11:05",
+          "arrival": "16:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 435
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "11:05",
+          "arrival": "16:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 435
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "11:05",
+          "arrival": "16:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 435
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH847",
+      "extraSources": []
+    },
+    {
+      "number": "NH849",
+      "to": "BKK",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "00:05",
+          "arrival": "05:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 425
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "00:05",
+          "arrival": "05:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 425
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "00:05",
+          "arrival": "05:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 425
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "00:05",
+          "arrival": "05:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 425
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "00:05",
+          "arrival": "05:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 425
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "00:05",
+          "arrival": "05:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 425
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "00:05",
+          "arrival": "05:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 425
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH849",
+      "extraSources": []
+    },
+    {
+      "number": "NH891",
+      "to": "SGN",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "17:20",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 395
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "17:20",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 395
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "17:20",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 395
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "17:20",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 395
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "17:20",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 395
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "17:20",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 395
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "17:20",
+          "arrival": "21:55",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 395
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH891",
+      "extraSources": []
+    },
+    {
+      "number": "NH843",
+      "to": "SIN",
+      "periods": [
+        {
+          "start": "2026-11-23",
+          "end": "2026-11-30",
+          "weekday": 0,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2027-01-04",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2027-01-05",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2027-01-06",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2026-11-26",
+          "end": "2026-11-26",
+          "weekday": 3,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2027-01-07",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "00:25",
+          "arrival": "06:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        }
+      ],
+      "uncertain": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19"
+      ],
+      "source": "https://flyteam.jp/flightnumber/NH843",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_sin/flight_schedule/2026/10"
+      ]
+    },
+    {
+      "number": "NH855",
+      "to": "CGK",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:25",
+          "arrival": "16:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 470
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:25",
+          "arrival": "16:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 470
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:25",
+          "arrival": "16:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 470
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:25",
+          "arrival": "16:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 470
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:25",
+          "arrival": "16:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 470
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:25",
+          "arrival": "16:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 470
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:25",
+          "arrival": "16:15",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 470
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH855",
+      "extraSources": []
+    },
+    {
+      "number": "NH871",
+      "to": "CGK",
+      "periods": [
+        {
+          "start": "2027-01-04",
+          "end": "2027-01-25",
+          "weekday": 0,
+          "departure": "00:15",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 465
+        },
+        {
+          "start": "2027-01-05",
+          "end": "2027-01-26",
+          "weekday": 1,
+          "departure": "00:15",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 465
+        },
+        {
+          "start": "2027-01-06",
+          "end": "2027-01-27",
+          "weekday": 2,
+          "departure": "00:15",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 465
+        },
+        {
+          "start": "2027-01-07",
+          "end": "2027-01-28",
+          "weekday": 3,
+          "departure": "00:15",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 465
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-29",
+          "weekday": 4,
+          "departure": "00:15",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 465
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-30",
+          "weekday": 5,
+          "departure": "00:15",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 465
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-31",
+          "weekday": 6,
+          "departure": "00:15",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 465
+        },
+        {
+          "start": "2026-12-07",
+          "end": "2026-12-28",
+          "weekday": 0,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2027-02-01",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2026-12-01",
+          "end": "2026-12-29",
+          "weekday": 1,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2027-02-02",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2026-12-02",
+          "end": "2026-12-30",
+          "weekday": 2,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2027-02-03",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2026-12-03",
+          "end": "2026-12-31",
+          "weekday": 3,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2027-02-04",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2026-12-04",
+          "end": "2026-12-25",
+          "weekday": 4,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2027-02-05",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2026-12-05",
+          "end": "2026-12-26",
+          "weekday": 5,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2026-12-06",
+          "end": "2026-12-27",
+          "weekday": 6,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2027-02-07",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "00:20",
+          "arrival": "06:00",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 460
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-11-30",
+          "weekday": 0,
+          "departure": "00:25",
+          "arrival": "05:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-11-24",
+          "weekday": 1,
+          "departure": "00:25",
+          "arrival": "05:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-11-25",
+          "weekday": 2,
+          "departure": "00:25",
+          "arrival": "05:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-11-26",
+          "weekday": 3,
+          "departure": "00:25",
+          "arrival": "05:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-11-27",
+          "weekday": 4,
+          "departure": "00:25",
+          "arrival": "05:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-11-28",
+          "weekday": 5,
+          "departure": "00:25",
+          "arrival": "05:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2026-11-29",
+          "weekday": 6,
+          "departure": "00:25",
+          "arrival": "05:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 450
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH871",
+      "extraSources": []
+    },
+    {
+      "number": "NH869",
+      "to": "MNL",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "09:35",
+          "arrival": "13:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "09:35",
+          "arrival": "13:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "09:35",
+          "arrival": "13:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "09:35",
+          "arrival": "13:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "09:35",
+          "arrival": "13:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "09:35",
+          "arrival": "13:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "09:35",
+          "arrival": "13:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 300
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH869",
+      "extraSources": []
+    },
+    {
+      "number": "NH961",
+      "to": "PEK",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "08:55",
+          "arrival": "12:15",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH961",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_bjs/flight_schedule/2026/10",
+        "https://info.flightmapper.net/flight/ANA_NH_961"
+      ]
+    },
+    {
+      "number": "NH963",
+      "to": "PEK",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "17:25",
+          "arrival": "20:45",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "17:25",
+          "arrival": "20:45",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "17:25",
+          "arrival": "20:45",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "17:25",
+          "arrival": "20:45",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "17:25",
+          "arrival": "20:45",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "17:25",
+          "arrival": "20:45",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "17:25",
+          "arrival": "20:45",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 260
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH963",
+      "extraSources": []
+    },
+    {
+      "number": "NH949",
+      "to": "TAO",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "09:45",
+          "arrival": "12:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 230
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "09:45",
+          "arrival": "12:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 230
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "09:45",
+          "arrival": "12:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 230
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "09:45",
+          "arrival": "12:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 230
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "09:45",
+          "arrival": "12:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 230
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "09:45",
+          "arrival": "12:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 230
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "09:45",
+          "arrival": "12:35",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 230
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH949",
+      "extraSources": []
+    },
+    {
+      "number": "NH967",
+      "to": "PVG",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "22:40",
+          "arrival": "01:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 215
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "22:40",
+          "arrival": "01:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 215
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "22:40",
+          "arrival": "01:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 215
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "22:40",
+          "arrival": "01:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 215
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "22:40",
+          "arrival": "01:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 215
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "22:40",
+          "arrival": "01:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 215
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "22:40",
+          "arrival": "01:15",
+          "day": 1,
+          "terminal": 2,
+          "minutes": 215
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH967",
+      "extraSources": []
+    },
+    {
+      "number": "NH971",
+      "to": "PVG",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "18:40",
+          "arrival": "21:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 225
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "18:40",
+          "arrival": "21:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 225
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "18:40",
+          "arrival": "21:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 225
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "18:40",
+          "arrival": "21:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 225
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "18:40",
+          "arrival": "21:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 225
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "18:40",
+          "arrival": "21:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 225
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "18:40",
+          "arrival": "21:25",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 225
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH971",
+      "extraSources": []
+    },
+    {
+      "number": "NH969",
+      "to": "SHA",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "10:00",
+          "arrival": "12:25",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 205
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "10:00",
+          "arrival": "12:25",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 205
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "10:00",
+          "arrival": "12:25",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 205
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "10:00",
+          "arrival": "12:25",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 205
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "10:00",
+          "arrival": "12:25",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 205
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "10:00",
+          "arrival": "12:25",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 205
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "10:00",
+          "arrival": "12:25",
+          "day": 0,
+          "terminal": 3,
+          "minutes": 205
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH969",
+      "extraSources": []
+    },
+    {
+      "number": "NH923",
+      "to": "CAN",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "09:20",
+          "arrival": "13:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "09:20",
+          "arrival": "13:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "09:20",
+          "arrival": "13:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "09:20",
+          "arrival": "13:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "09:20",
+          "arrival": "13:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "09:20",
+          "arrival": "13:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "09:20",
+          "arrival": "13:50",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH923",
+      "extraSources": []
+    },
+    {
+      "number": "NH965",
+      "to": "SZX",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2026-11-23",
+          "weekday": 0,
+          "departure": "11:00",
+          "arrival": "15:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 320
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-11-24",
+          "weekday": 1,
+          "departure": "11:00",
+          "arrival": "15:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 320
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-11-18",
+          "weekday": 2,
+          "departure": "11:00",
+          "arrival": "15:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 320
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-11-19",
+          "weekday": 3,
+          "departure": "11:00",
+          "arrival": "15:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 320
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-11-20",
+          "weekday": 4,
+          "departure": "11:00",
+          "arrival": "15:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 320
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-11-21",
+          "weekday": 5,
+          "departure": "11:00",
+          "arrival": "15:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 320
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-11-22",
+          "weekday": 6,
+          "departure": "11:00",
+          "arrival": "15:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 320
+        },
+        {
+          "start": "2026-11-30",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "11:00",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-12-01",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "11:00",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-11-25",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "11:00",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-11-26",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "11:00",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-11-27",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "11:00",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-11-28",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "11:00",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        },
+        {
+          "start": "2026-11-29",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "11:00",
+          "arrival": "15:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 330
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH965",
+      "extraSources": [
+        "https://info.flightmapper.net/flight/ANA_NH_965"
+      ]
+    },
+    {
+      "number": "NH813",
+      "to": "HKG",
+      "periods": [
+        {
+          "start": "2026-11-02",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "01:45",
+          "arrival": "05:45",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 300
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH813",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_hkg/flight_schedule/2026/10"
+      ]
+    },
+    {
+      "number": "NH859",
+      "to": "HKG",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "08:50",
+          "arrival": "12:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 305
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "08:50",
+          "arrival": "12:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 305
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "08:50",
+          "arrival": "12:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 305
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "08:50",
+          "arrival": "12:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 305
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "08:50",
+          "arrival": "12:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 305
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "08:50",
+          "arrival": "12:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 305
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "08:50",
+          "arrival": "12:55",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 305
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH859",
+      "extraSources": []
+    },
+    {
+      "number": "NH861",
+      "to": "GMP",
+      "periods": [
+        {
+          "start": "2026-11-23",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-11-24",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-11-25",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-11-26",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-11-20",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-11-21",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-11-22",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-10-26",
+          "end": "2026-10-26",
+          "weekday": 0,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-27",
+          "weekday": 1,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2026-10-28",
+          "weekday": 2,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2026-10-29",
+          "weekday": 3,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2026-10-30",
+          "weekday": 4,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2026-10-31",
+          "weekday": 5,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2026-10-25",
+          "weekday": 6,
+          "departure": "08:45",
+          "arrival": "11:10",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 145
+        },
+        {
+          "start": "2026-11-02",
+          "end": "2026-11-16",
+          "weekday": 0,
+          "departure": "08:45",
+          "arrival": "11:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 155
+        },
+        {
+          "start": "2026-11-03",
+          "end": "2026-11-17",
+          "weekday": 1,
+          "departure": "08:45",
+          "arrival": "11:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 155
+        },
+        {
+          "start": "2026-11-04",
+          "end": "2026-11-18",
+          "weekday": 2,
+          "departure": "08:45",
+          "arrival": "11:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 155
+        },
+        {
+          "start": "2026-11-05",
+          "end": "2026-11-19",
+          "weekday": 3,
+          "departure": "08:45",
+          "arrival": "11:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 155
+        },
+        {
+          "start": "2026-11-06",
+          "end": "2026-11-13",
+          "weekday": 4,
+          "departure": "08:45",
+          "arrival": "11:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 155
+        },
+        {
+          "start": "2026-11-07",
+          "end": "2026-11-14",
+          "weekday": 5,
+          "departure": "08:45",
+          "arrival": "11:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 155
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2026-11-15",
+          "weekday": 6,
+          "departure": "08:45",
+          "arrival": "11:20",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 155
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH861",
+      "extraSources": [
+        "https://flyteam.jp/city_route/tyo_sel/flight_schedule/2026/10",
+        "https://info.flightmapper.net/flight/ANA_NH_861"
+      ]
+    },
+    {
+      "number": "NH865",
+      "to": "GMP",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "15:55",
+          "arrival": "18:35",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 160
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "15:55",
+          "arrival": "18:35",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 160
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "15:55",
+          "arrival": "18:35",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 160
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "15:55",
+          "arrival": "18:35",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 160
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "15:55",
+          "arrival": "18:35",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 160
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "15:55",
+          "arrival": "18:35",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 160
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "15:55",
+          "arrival": "18:35",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 160
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH865",
+      "extraSources": []
+    },
+    {
+      "number": "NH867",
+      "to": "GMP",
+      "periods": [
+        {
+          "start": "2026-10-26",
+          "end": "2027-03-22",
+          "weekday": 0,
+          "departure": "20:00",
+          "arrival": "22:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 150
+        },
+        {
+          "start": "2026-10-27",
+          "end": "2027-03-23",
+          "weekday": 1,
+          "departure": "20:00",
+          "arrival": "22:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 150
+        },
+        {
+          "start": "2026-10-28",
+          "end": "2027-03-24",
+          "weekday": 2,
+          "departure": "20:00",
+          "arrival": "22:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 150
+        },
+        {
+          "start": "2026-10-29",
+          "end": "2027-03-25",
+          "weekday": 3,
+          "departure": "20:00",
+          "arrival": "22:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 150
+        },
+        {
+          "start": "2026-10-30",
+          "end": "2027-03-26",
+          "weekday": 4,
+          "departure": "20:00",
+          "arrival": "22:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 150
+        },
+        {
+          "start": "2026-10-31",
+          "end": "2027-03-27",
+          "weekday": 5,
+          "departure": "20:00",
+          "arrival": "22:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 150
+        },
+        {
+          "start": "2026-10-25",
+          "end": "2027-03-21",
+          "weekday": 6,
+          "departure": "20:00",
+          "arrival": "22:30",
+          "day": 0,
+          "terminal": 2,
+          "minutes": 150
+        }
+      ],
+      "uncertain": [],
+      "source": "https://flyteam.jp/flightnumber/NH867",
+      "extraSources": []
+    }
+  ]
+}

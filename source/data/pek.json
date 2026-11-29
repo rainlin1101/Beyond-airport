@@ -248,6 +248,40 @@
           }
         ]
       }
+    },
+    {
+      "id": "boarding-seats",
+      "label": "座席と搭乗順",
+      "kind": "客室の座席図",
+      "heading": "前の通路側と、後ろの窓側。先に乗るのは？",
+      "x": 51,
+      "y": 24,
+      "text": "前方を選ぶと、到着後に出口が近いことがあります。そこに優先搭乗も付くかは買った商品次第。図を切り替えると、同じ席でも呼ばれる順番が変わります。",
+      "detail": "東方航空の「優選座位」には前方席などがあります。海南航空の「智選経済艙」では、対象の出発地・予約クラスなどの条件を満たすと、前方席の指定と優先搭乗が組み合わさります。沖止めなどは対象外です。こうした商品を使った経験から、別の便でも前方席が先だと思うことがあるかもしれません。虹橋の例は参加会社の運用、ANAの図は優先資格のない通常の国際線の例です。実際は搭乗券の案内をご確認ください。",
+      "source": "boarding-mu,boarding-hu,boarding-sha,boarding-ana",
+      "diagram": {
+        "kind": "seats",
+        "modes": [
+          {
+            "key": "product",
+            "tab": "前方席",
+            "title": "席の位置と、運賃に付く特典",
+            "note": "★は前方席の例。前方ドアで降りると出口が近く、乗り継ぎを急ぐときに選ぶ人も。優先搭乗は対象商品の特典です。"
+          },
+          {
+            "key": "rear",
+            "tab": "上海・虹橋",
+            "title": "優先搭乗 → 後方 → 前方",
+            "note": "2026年に虹橋で広がった例。先に後方の人が通ると、前方で荷物をしまう人が通路をふさぎにくくなります。"
+          },
+          {
+            "key": "ana",
+            "tab": "ANA国際線",
+            "title": "窓側③ → 中央④ → 通路側⑤",
+            "note": "優先資格がない場合、最後列の窓側はGroup 3。最前列の通路側はGroup 5です。図の数字はグループを表します。"
+          }
+        ]
+      }
     }
   ],
   "timeline": [
@@ -437,12 +471,36 @@
       "title": "Olga Ernst｜フランクフルト空港の除氷実写（CC BY-SA 4.0、抜粋・無音化・縮小・表紙抽出）",
       "url": "https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm",
       "date": "2026-11-28"
+    },
+    {
+      "id": "boarding-ana",
+      "title": "ANA｜国際線の搭乗順",
+      "url": "https://www.ana.co.jp/en/jp/guide/boarding/int_info/",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "boarding-sha",
+      "title": "上海虹橋国際中央商務区｜虹橋空港の分区搭乗",
+      "url": "https://m.shhqcbd.gov.cn/ywdt/mtjj/814825313673285.html",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "boarding-hu",
+      "title": "海南航空｜智選エコノミーの適用条件",
+      "url": "https://www.hnair.com/adnews/zxjjcang/",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "boarding-mu",
+      "title": "中国東方航空｜優選座位",
+      "url": "https://global.ceair.com/global/static/SpecialFunction/PreferredSeat/",
+      "date": "2026-11-29"
     }
   ],
   "highlights": [
     "t2",
     "apm",
-    "gardens"
+    "boarding-seats"
   ],
   "featuredFilm": "deicing"
 }

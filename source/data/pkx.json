@@ -156,6 +156,106 @@
       "text": "ターミナルのすぐ下を走る鉄道と、大きな屋根。その間には地震の揺れに備える仕掛けがあります。設計に組み込まれたのは免震支承1,152基とダンパー112組。上ばかり見ていると気づけない景色です。",
       "detail": "完成後、旅客の目を引くのは高い天井や光の帯。その景色を静かに支える別の設計が、ふだん見えない足元にもあります。",
       "source": "pkx-structure"
+    },
+    {
+      "id": "paperless",
+      "label": "紙のない旅",
+      "kind": "国内線と高速鉄道",
+      "heading": "身分証1枚で、飛行機にも高速鉄道にも？",
+      "x": 25,
+      "y": 78,
+      "text": "高速鉄道の改札と、大興の国内線の搭乗口。同じ身分証をかざせるのは、予約した人と目の前の人を結び付けられるからです。旅程は鉄道・航空会社のシステムにあります。",
+      "detail": "鉄道では、住民身分証で実名購入し、対応する駅で同じ証件を使うと入出場できます。大興では2026年3月29日から、中国聯合航空が国内線の紙の搭乗券の通常印刷を取りやめる試行を開始。チェックイン後、対象の旅客は身分証などで進めます。紙が必要な場合は指定カウンターで受け取れます。国際線は別の手続きです。",
+      "source": "digital-rail,digital-pkx",
+      "diagram": {
+        "kind": "flow",
+        "lanes": [
+          {
+            "title": "高速鉄道",
+            "steps": [
+              [
+                "card",
+                "住民身分証（見本）"
+              ],
+              [
+                "record",
+                "実名の予約と照合"
+              ],
+              [
+                "train",
+                "駅の改札へ"
+              ]
+            ]
+          },
+          {
+            "title": "大興発・中国聯合航空の対象国内線",
+            "steps": [
+              [
+                "card",
+                "本人の身分証"
+              ],
+              [
+                "record",
+                "チェックイン済み"
+              ],
+              [
+                "plane",
+                "保安検査・搭乗へ"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "face-id",
+      "label": "顔認証の入口",
+      "kind": "本人確認",
+      "heading": "同じ「顔パス」。いつ登録した顔だろう？",
+      "x": 44,
+      "y": 85,
+      "text": "顔を向ける動作は同じでも、その前の手続きが違います。中国の一部サービスは既存の本人確認情報を活用。羽田のFace Expressでは、その旅のパスポート・搭乗券と顔を結びます。",
+      "detail": "中国のネットワーク本人認証公共サービスは、法定の身分証情報に基づき、任意で網号・網証を申請して本人確認に使える仕組みです。人口の基礎情報、公共の認証窓口、航空会社の旅程はそれぞれ役割が違います。空港が人口データベースを直接参照するという意味ではありません。大興のOne ID実証では事前のアプリ登録も使われました。羽田は対象便・旅客がその都度選択して登録します。",
+      "source": "digital-id,digital-oneid,digital-hnd",
+      "diagram": {
+        "kind": "flow",
+        "lanes": [
+          {
+            "title": "中国の一部の本人確認サービス",
+            "steps": [
+              [
+                "card",
+                "既存の身分証情報"
+              ],
+              [
+                "face",
+                "同意・必要な照合"
+              ],
+              [
+                "record",
+                "本人確認"
+              ]
+            ]
+          },
+          {
+            "title": "羽田のFace Express",
+            "steps": [
+              [
+                "passport",
+                "旅券・搭乗券"
+              ],
+              [
+                "face",
+                "今回の旅の顔登録"
+              ],
+              [
+                "gate",
+                "対象ゲートへ"
+              ]
+            ]
+          }
+        ]
+      }
     }
   ],
   "timeline": [
@@ -330,11 +430,41 @@
       "title": "Zaha Hadid Architects｜首都空港に隣接する国際展示施設",
       "url": "https://www.zaha-hadid.com/architecture/capital-international-exhibition-convention-centre/",
       "date": "2026-11-27"
+    },
+    {
+      "id": "digital-rail",
+      "title": "中国鉄路12306｜身分証で入出場できる条件",
+      "url": "https://www.12306.cn/mormhweb/tlxx/201505/t20150511_16534.html",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "digital-pkx",
+      "title": "首都空港集団｜大興空港と中国聯合航空の試行",
+      "url": "https://www.cah.com.cn/content/2026/03-31/7444556928463671296.html",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "digital-id",
+      "title": "国家インターネット情報弁公室｜国家ネットワーク本人認証公共サービス管理弁法",
+      "url": "https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "digital-oneid",
+      "title": "中国民用機場協会｜大興のOne ID実証と場外での登録",
+      "url": "https://www.chinaairports.org.cn/u/cms/www/202112/13095048c1pr.pdf",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "digital-hnd",
+      "title": "羽田空港｜Face Expressの登録・対象者",
+      "url": "https://tokyo-haneda.com/site_resource/flight/pdf/how_to_use_face_express.pdf",
+      "date": "2026-11-29"
     }
   ],
   "highlights": [
-    "piers",
-    "floors",
-    "roof"
+    "paperless",
+    "face-id",
+    "piers"
   ]
 }

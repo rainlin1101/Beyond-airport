@@ -10,7 +10,7 @@ function parentNav(c,r){
  if(page==='lobby'&&r[1])return lobby;
  if(page==='arrival'||page==='studio'||page==='sources'||page==='passport')return lobby;
  if(page==='boarding')return [newHref(c,'lobby'),'行き先・便の選択へ'];
- if(page==='flight')return [newHref(c,'boarding',s||c.flights[0]?.number),'搭乗券へ'];
+ if(page==='flight')return [newHref(c,'boarding',s||c.flights[0]?.number)+(d?'/'+encodeURIComponent(d):''),'搭乗券へ'];
  if(page==='overview'||page==='explore'&&s==='overview'){const base=currentAirport(c,code);return [lastLocations.get(base)||base,airport(code)[1]]}
  if(page==='explore'&&s==='carrier'){if(p)return [carrierPageLink(c,d),c.airline.name+'へ'];const base=currentAirport(c,code);return [lastLocations.get(base)||base,airport(code)[1]]}
  if(page==='market'){if(s)return [newHref(c,page),page==='market'?'食の市場へ':'暮らしの場面へ'];return dest}
@@ -39,7 +39,7 @@ function restoreScreen(){
  window.scrollTo(0,st.scroll);
 }
 document.addEventListener('click',e=>{if(e.target.closest('a[data-parent]'))returnRequested=true});
-function airportsLanding(c){return `<section class="wrap"><small>AIRPORT</small><h1>${h(c.name)}の空港を知る。</h1>${c.airports.map(a=>airportFilmLink(c,a)).join('')}<div class="airport-choices">${c.airports.map((a,i)=>{const k=c.airportCodes[i].toLowerCase();return `<a href="${currentAirport(c,k)}">${img(c.experience.art[k],a.title)}<div><small>${h(c.airportCodes[i])}</small><h2>${h(a.title)}</h2><p>${h(a.subtitle)}</p></div></a>`}).join('')}</div></section>`}
+function airportsLanding(c){return `<section class="wrap"><small>AIRPORT</small><h1>${h(c.name)}の空港を知る。</h1><div class="airport-choices">${c.airports.map((a,i)=>{const k=c.airportCodes[i].toLowerCase();return `<a href="${currentAirport(c,k)}">${img(c.experience.art[k],a.title)}<div><small>${h(c.airportCodes[i])}</small><h2>${h(a.title)}</h2><p>${h(a.subtitle)}</p></div></a>`}).join('')}</div></section>`}
 function carrierView(c,k,model){
  if(!c.hierarchy?.airports?.[k]?.carrier||!c.airline)return airportsLanding(c);
  const a=c.airline,ps=c.aircraftPhotos||[],item=ps.find(p=>p.id===model),m=item&&c.fleet?.models.find(x=>x.id===item.id);

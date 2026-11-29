@@ -25,6 +25,7 @@ function discoveryRadial(c,p){
  return `<section class="find-radial" data-discovery="radial"><small>中央から搭乗口へ ／ 形を読み解く模式図</small><svg viewBox="0 0 380 180" role="img" aria-label="中央に集まる五つの搭乗棟と、一つの交通側の軸"><g fill="none" stroke-linecap="round"><path d="M190 154V108" stroke="#697e8d" stroke-width="31"/>${shape}</g><circle cx="190" cy="108" r="21" fill="#fff8df" stroke="#8b9b8d" stroke-width="2"/><text x="190" y="113" text-anchor="middle" font-weight="700" font-size="12" fill="#274755">中央</text><text x="216" y="154" font-size="12" fill="#405b6b">鉄道・道路側</text></svg><div class="find-arms" aria-label="中央からたどる方向">${['左へ','左奥へ','奥へ','右奥へ','右へ'].map((t,i)=>`<button type="button" data-arm-select="${i}" aria-pressed="${i===2}">${t}</button>`).join('')}</div><p aria-live="polite">中央から奥へ。どの指廊を選んでも、出発点は同じ。</p><small>指廊の向きと縮尺を簡略化しています。</small>${eggButton(c,p.id)}</section>`;
 }
 function discoveryVisual(c,p,code){
+ if(p.diagram)return visualJourney(p);
  if(p.discovery?.type==='chronicle'&&p.discovery.frames?.length)return discoveryChronicle(c,p);
  if(c.id!=='beijing'){const file=p.photo||p.discovery?.photo,photo=file&&c.photos.find(q=>q.file===file);return photo?discoveryPhoto(c,p,[file,p.photoCaption||photo.title]):inlineArt(c,p,code)}
  const key=code+'/'+p.id;if(key==='pek/apm')return discoveryTrain(c,p);
