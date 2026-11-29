@@ -16,8 +16,8 @@ function seatComparison(diagram,index){
   const mode=diagram.modes[index];
   const rows=Array.from({length:6},(_,r)=>`<div class="seat-row">${Array.from({length:6},(_,col)=>{
     const pos=Math.min(col,5-col);
-    const group=mode.key==='ana'?3+pos:mode.key==='rear'?(r<3?3:2):(r<2?1:0);
-    return `<i class="seat seat-g${group}">${mode.key==='ana'?group:mode.key==='rear'?(r<3?'③':'②'):(r<2?'★':'')}</i>`;
+    const group=mode.key==='ana'?3+pos:(r<2?1:0);
+    return `<i class="seat seat-g${group}">${mode.key==='ana'?group:(r<2?'★':'')}</i>`;
   }).join('')}</div>`).join('');
   return `<figure class="seat-view"><div class="seat-tabs" aria-label="座席図を切り替える">${diagram.modes.map((m,i)=>`<button data-seat-mode="${i}" aria-pressed="${i===index}">${h(m.tab)}</button>`).join('')}</div><div class="seat-interior"><div class="seat-map" aria-hidden="true"><small>機首 ↑</small>${rows}</div><figcaption><b>${h(mode.title)}</b><p>${h(mode.note)}</p><small>客室は模式図</small></figcaption></div></figure>`;
 }
@@ -28,22 +28,19 @@ document.addEventListener('click',event=>{
   b.closest('.seat-view').outerHTML=seatComparison(p.diagram,index);
   parent.querySelector(`[data-seat-mode="${index}"]`).focus({preventScroll:true});
 });
-function columnCover(p){return img('columns/'+p.id+'.webp',p.column.title+'の場面イラスト')}
+function columnCover(p){return img('columns/'+p.id+'.webp',p.column.alt)}
 function cultureColumnIndex(c){
- const entries=c.airports.flatMap((a,i)=>a.points.filter(p=>p.column).map(p=>({p,code:c.airportCodes[i].toLowerCase()})));
- if(!entries.length)return '';
- return `<section class="culture-index"><h2>空港文化コラム</h2><div class="culture-shelf">${entries.map(({p,code})=>`<a href="${link(c,'airport',code,p.id)}">${columnCover(p)}<span><strong>${h(p.column.title)}</strong><small>${h(p.column.question)}</small></span><b aria-hidden="true">↗</b></a>`).join('')}</div></section>`;
+ const stories=c.airports.flatMap((a,i)=>a.points.filter(p=>p.column).map(p=>({p,code:c.airportCodes[i].toLowerCase()}))).sort((a,b)=>['paperless','face-id','boarding-seats'].indexOf(a.p.id)-['paperless','face-id','boarding-seats'].indexOf(b.p.id));
+ if(!stories.length)return '';
+ return `<section class="folio-index"><h2>空港文化コラム</h2>${stories.map(({p,code})=>`<a href="${link(c,'airport',code,p.id)}">${columnCover(p)}<span><small>${h(p.column.title)}</small><strong>${h(p.column.question)}</strong></span><b aria-hidden="true">↗</b></a>`).join('')}</section>`;
 }
-function chapterPanel(tab){return `<span class="chapter-icon">${journeyIcon(tab[1])}</span><div><h3>${h(tab[2])}</h3><p>${h(tab[3])}</p></div>`}
+function pocketNote(p){
+ if(p.id==='boarding-seats')return seatComparison(p.diagram,1);
+ const identity=p.id==='paperless';
+ return `<details class="folio-pocket"><summary>${identity?'身分証をそっと裏返す':'スマホで申し込んだのは？'}</summary><p>${identity?'カードに乗車券や航空券が書き込まれるわけではありません。照合するのは、カードで確かめた本人と、別に保存された予約・搭乗の記録です。':'中国の公共サービス「網証」は希望して申し込むもの。法定の身分証の情報をもとに本人を確認します。利用できるのは、この仕組みに対応したサービスです。'}</p></details>`;
+}
 function cultureColumnPage(c,a,p){
  mark(c,'airport/'+c.airports.indexOf(a)+'/'+p.id);
- const col=p.column,photo=c.photos.find(x=>x.file===({'paperless':'pkx-hall.webp','face-id':'pkx-atrium.webp','boarding-seats':'pek-concourse.webp'})[p.id]);
- const controls=col.tabs?`<div class="chapter-tabs">${col.tabs.map((tab,i)=>`<button data-column-tab="${i}" aria-pressed="${i===0}">${h(tab[0])}</button>`).join('')}</div><div class="chapter-panel" aria-live="polite">${chapterPanel(col.tabs[0])}</div>`:seatComparison(p.diagram,0);
- return `<article class="wrap culture-story"><header class="culture-intro">${columnCover(p)}<div><small>空港文化コラム　／　${h(col.title)}</small><h1>${h(col.question)}</h1><p>${h(col.lead)}</p></div></header><section class="column-body">${controls}<p class="column-ending">${h(col.closing)}</p><details><summary>もう少し詳しく</summary><p>${h(p.detail)}</p>${photo?`<figure>${img('photos/'+photo.file,photo.title)}<figcaption>${h(photo.title)}　${external(photo.url,'写真の出典')}</figcaption></figure>`:''}</details>${refs(c,p.source)}</section></article>`;
+ const col=p.column,photo=c.photos.find(x=>x.file===col.photo);
+ return `<article class="wrap travel-folio folio-${h(p.id)}"><header><small>空港文化コラム　／　${h(col.title)}</small><h1>${h(col.question)}</h1><span>${h(col.place)}</span></header><figure class="folio-film">${columnCover(p)}</figure><div class="folio-first"><p>${h(col.lead)}</p>${p.id!=='boarding-seats'?pocketNote(p):''}</div><section class="folio-spread">${photo?`<figure>${img('photos/'+photo.file,photo.title)}<figcaption>${h(col.caption)}　${external(photo.url,'撮影資料')}</figcaption></figure>`:''}<div><h2>${h(col.scene)}</h2><p>${h(col.body)}</p></div></section>${p.id==='boarding-seats'?pocketNote(p):''}<p class="folio-last">${h(col.end)}</p><footer><details><summary>この場面の背景</summary><p>${h(p.detail)}</p></details>${refs(c,p.source)}</footer></article>`;
 }
-document.addEventListener('click',event=>{
- const button=event.target.closest('[data-column-tab]');if(!button)return;
- const [,cid,,code,id]=route(),c=cities.find(x=>x.id===cid),p=c?.airports[c.airportCodes.findIndex(k=>k.toLowerCase()===code)]?.points.find(x=>x.id===id);
- const tab=p?.column?.tabs?.[Number(button.dataset.columnTab)];if(!tab)return;
- const section=button.closest('.column-body');section.querySelectorAll('[data-column-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));section.querySelector('.chapter-panel').innerHTML=chapterPanel(tab);
-});

@@ -53,6 +53,11 @@ function upgradeCity(c){
  }
  c.contentRevision=7;
  }
+ if(original.contentRevision>=8 && (c.contentRevision||0)<8){
+ for(const [i,k] of c.airportCodes.entries()){const a=c.airports[i],b=original.airports[original.airportCodes.indexOf(k)];if(!a||!b)continue;
+ for(const p of a.points){const newer=b.points.find(q=>q.id===p.id&&q.column);if(newer){Object.assign(p,{column:clone(newer.column),source:newer.source,diagram:clone(newer.diagram)});if(p.id==='boarding-seats'){p.detail=newer.detail;p.text=newer.text}}}
+ a.sources=a.sources.filter(s=>s.id!=='boarding-sha');for(const s of b.sources)if(!a.sources.some(t=>t.id===s.id))a.sources.push(clone(s));}c.contentRevision=8;
+ }
  return c;
 }
 function updateCatalogue(d){

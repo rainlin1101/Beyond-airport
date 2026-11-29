@@ -32,7 +32,6 @@
 - FAA｜地上での除氷と防氷の違い　2026-11-28　https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC120-60B.pdf
 - Olga Ernst｜フランクフルト空港の除氷実写（CC BY-SA 4.0、抜粋・無音化・縮小・表紙抽出）　2026-11-28　https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm
 - ANA｜国際線の搭乗順　2026-11-29　https://www.ana.co.jp/en/jp/guide/boarding/int_info/
-- 上海虹橋国際中央商務区｜虹橋空港の分区搭乗　2026-11-29　https://m.shhqcbd.gov.cn/ywdt/mtjj/814825313673285.html
 - 海南航空｜智選エコノミーの適用条件　2026-11-29　https://www.hnair.com/adnews/zxjjcang/
 - 中国東方航空｜優選座位　2026-11-29　https://global.ceair.com/global/static/SpecialFunction/PreferredSeat/
 
@@ -61,6 +60,7 @@
 - 国家インターネット情報弁公室｜国家ネットワーク本人認証公共サービス管理弁法　2026-11-29　https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm
 - 中国民用機場協会｜大興のOne ID実証と場外での登録　2026-11-29　https://www.chinaairports.org.cn/u/cms/www/202112/13095048c1pr.pdf
 - 羽田空港｜Face Expressの登録・対象者　2026-11-29　https://tokyo-haneda.com/site_resource/flight/pdf/how_to_use_face_express.pdf
+- 中国司法部・智慧普法｜網証を申請するときの本人確認　2026-11-29　https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202507/t20250717_522753.html
 
 ### city
 
