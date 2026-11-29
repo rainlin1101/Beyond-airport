@@ -28,3 +28,22 @@ document.addEventListener('click',event=>{
   b.closest('.seat-view').outerHTML=seatComparison(p.diagram,index);
   parent.querySelector(`[data-seat-mode="${index}"]`).focus({preventScroll:true});
 });
+function columnCover(p){return img('columns/'+p.id+'.webp',p.column.title+'の場面イラスト')}
+function cultureColumnIndex(c){
+ const entries=c.airports.flatMap((a,i)=>a.points.filter(p=>p.column).map(p=>({p,code:c.airportCodes[i].toLowerCase()})));
+ if(!entries.length)return '';
+ return `<section class="culture-index"><h2>空港文化コラム</h2><div class="culture-shelf">${entries.map(({p,code})=>`<a href="${link(c,'airport',code,p.id)}">${columnCover(p)}<span><strong>${h(p.column.title)}</strong><small>${h(p.column.question)}</small></span><b aria-hidden="true">↗</b></a>`).join('')}</div></section>`;
+}
+function chapterPanel(tab){return `<span class="chapter-icon">${journeyIcon(tab[1])}</span><div><h3>${h(tab[2])}</h3><p>${h(tab[3])}</p></div>`}
+function cultureColumnPage(c,a,p){
+ mark(c,'airport/'+c.airports.indexOf(a)+'/'+p.id);
+ const col=p.column,photo=c.photos.find(x=>x.file===({'paperless':'pkx-hall.webp','face-id':'pkx-atrium.webp','boarding-seats':'pek-concourse.webp'})[p.id]);
+ const controls=col.tabs?`<div class="chapter-tabs">${col.tabs.map((tab,i)=>`<button data-column-tab="${i}" aria-pressed="${i===0}">${h(tab[0])}</button>`).join('')}</div><div class="chapter-panel" aria-live="polite">${chapterPanel(col.tabs[0])}</div>`:seatComparison(p.diagram,0);
+ return `<article class="wrap culture-story"><header class="culture-intro">${columnCover(p)}<div><small>空港文化コラム　／　${h(col.title)}</small><h1>${h(col.question)}</h1><p>${h(col.lead)}</p></div></header><section class="column-body">${controls}<p class="column-ending">${h(col.closing)}</p><details><summary>もう少し詳しく</summary><p>${h(p.detail)}</p>${photo?`<figure>${img('photos/'+photo.file,photo.title)}<figcaption>${h(photo.title)}　${external(photo.url,'写真の出典')}</figcaption></figure>`:''}</details>${refs(c,p.source)}</section></article>`;
+}
+document.addEventListener('click',event=>{
+ const button=event.target.closest('[data-column-tab]');if(!button)return;
+ const [,cid,,code,id]=route(),c=cities.find(x=>x.id===cid),p=c?.airports[c.airportCodes.findIndex(k=>k.toLowerCase()===code)]?.points.find(x=>x.id===id);
+ const tab=p?.column?.tabs?.[Number(button.dataset.columnTab)];if(!tab)return;
+ const section=button.closest('.column-body');section.querySelectorAll('[data-column-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));section.querySelector('.chapter-panel').innerHTML=chapterPanel(tab);
+});

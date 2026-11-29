@@ -29,10 +29,7 @@ function calendarPanel(a){
     <label class="calendar-row">羽田出発日 <input type="date" data-board-date min="${season.first}" max="${season.last}" value="${boardDate}"></label>
     ${rows.map(({f,p})=>`<div class="flight-line"><span><b>${h(f.number)}</b><small>羽田 HND · ${p.terminal?'T'+p.terminal:'ターミナルは当日確認'}</small></span><span><strong>${p.departure} → ${p.arrival}</strong> ${dayTag(p.day)}<small>${a.code}着 ／ ${Math.floor(p.minutes/60)}時間${p.minutes%60}分</small></span>${a.open?`<a data-choose-flight="${f.number}" href="#/boarding/${a.cityId}/${f.number}/${boardDate}">この便を選ぶ</a>`:''}</div>`).join('')||`<p>この日の掲載対象便はありません。${alternatives.length?` <button data-next-date="${alternatives[0]}">${alternatives[0]}の便を見る</button>`:''}</p>`}
     <p class="route-facts">空港間 約${a.km.toLocaleString('ja-JP')} km${rows.length?' ／ 日本との時差 '+offsetLabel(routeOffset(rows[0].p)):''}。出発・到着とも現地時刻。</p>
-    <details><summary>冬ダイヤの運航日・資料</summary><p>${season.first} ～ ${season.last} ／ 確認日 ${season.checked}。ANA自社運航として掲載できる日付を表示。運航予定は変更される場合があります。</p>
-    ${a.code==='BKK'?'<p>11月の一部日程は実運航会社を特定できず、掲載を保留しています（NH843：11月1〜19日、NH851：11月1〜6日）。掲載の有無は欠航を示すものではありません。</p>':''}
-    ${a.services.map(f=>`<p>${h(f.number)}　${[...new Set(f.periods.map(p=>p.weekday))].sort().map(i=>'月火水木金土日'[i]).join('・')}（期間内の設定曜日）　${external(f.source,'便別時刻表')} ${(f.extraSources||[]).map((url,i)=>external(url,'補足資料 '+(i+1))).join(' ')}</p>`).join('')}
-    ${external(season.official,'ANA 国際線運航計画')}　${external('https://www.ana.co.jp/ja/jp/international/theme/haneda-t2/','羽田の出発ターミナル')}　${external(season.coordinates,'距離の計算に使った空港座標')}</details></section>`;
+</section>`;
 }
 document.addEventListener('change',e=>{
   if(!e.target.matches('[data-board-date]'))return;
@@ -44,3 +41,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-next-date]');if(!b)return;
   boardDate=b.dataset.nextDate;document.querySelector('#fids').outerHTML=calendarPanel(selectedAirport());document.querySelector('[data-board-date]').focus({preventScroll:true});
 });
+function lobbySources(){
+ const plans=season.flights.map(f=>`<li>${external(f.source,f.number+' ／ '+f.to)} ${(f.extraSources||[]).map((url,i)=>external(url,'補足 '+(i+1))).join(' ')}</li>`).join('');
+ return `<details class="sourcegroup"><summary>羽田の出発ロビー・国際線ダイヤ</summary><p>ロビーは羽田第3ターミナル3階を題材にした創作図です。${external('https://tokyo-haneda.com/ja/floor/terminal3/3rd_floor.html','羽田空港 フロアガイド')}</p><p>${season.first} ～ ${season.last} ／ 確認日 ${season.checked}。羽田発のANA自社運航国際旅客便を対象とし、共同運航便と他社の運航日は除いています。NH843の11月1〜19日、NH851の11月1〜6日は実運航会社の確認を保留しました。</p>${external(season.official,'ANA 国際線運航計画')}　${external('https://www.ana.co.jp/ja/jp/international/theme/haneda-t2/','出発ターミナル')}　${external(season.coordinates,'距離の計算に使った空港座標')}<ul>${plans}</ul></details>`;
+}

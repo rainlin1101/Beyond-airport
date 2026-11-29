@@ -5,7 +5,7 @@ function home(c){
  <div class="lobby-floor">${img('haneda-lobby.svg','羽田第3ターミナルをモチーフにした出発ロビーの模型。出発案内板、カウンター、窓の向こうの機体を選べます。')}${[['24','34','board','出発案内'],['49','63','counter','カウンター'],['80','44','apron','駐機場']].map(([x,y,id,title])=>`<button data-lobby="${id}" style="left:${x}%;top:${y}%">${title}</button>`).join('')}</div>
  <div class="floor-note" aria-live="polite">青いカウンターの奥に出発案内板。目印に触れるか、下の一覧から行き先を探せます。</div>
  ${directory(selected)}${calendarPanel(selected)}
- <div class="short">${resumeLink()}</div><details class="ref"><summary>ロビーのモデルと出発案内</summary><p>第3ターミナル3階の出発ロビーを題材にした創作図です。各便の使用ターミナルは当日の案内をご確認ください。</p>${external('https://tokyo-haneda.com/ja/floor/terminal3/3rd_floor.html','羽田空港 フロアガイド')} ${external(season.official,'冬の国際線運航計画')}</details></section>`;
+</section>`;
 }
 function boardingPage(c,num){const f=tripFlight(c,num,route()[3]);if(!f)return home(c);return `<section class="wrap ticket-page"><article class="ticket"><header><small>CULTURE FLIGHTS</small><b>電子搭乗券</b></header><div class="ticket-main"><small>羽田から${h(c.name)}へ</small><h1>${h(f.from)} <i>→</i> ${h(f.to)}</h1><p>${h(f.fromName)}　／　${h(f.toName)}</p><p>${h(f.date)}　羽田出発 ${f.terminal?'T'+f.terminal:'ターミナルは当日確認'}</p><div class="ticket-stats"><label>便名<b>${h(f.number)}</b></label><label>出発<b>${h(f.departure)}</b></label><label>到着<b>${h(f.arrival)}</b></label></div><a class="primary" data-depart href="${flightLink(c,f.number)}/${f.date}">出発する</a></div><div class="ticket-stub">文化探索用の模擬搭乗券　／　時刻は各地の現地時間</div></article></section>`}
 function destinationLinks(c){
@@ -17,4 +17,3 @@ function simTime(f,t){const [hr,min]=f.departure.split(':').map(Number);const lo
 
 function extraSources(c){const fleet=c.fleet,rows=[...(c.overview?.sources||[]).map(s=>[s.title,s.url]),...(c.airline?.sources||[]).map(s=>[s[1],s[2]]),...(fleet?.sources||[]),...(fleet?.models||[]).flatMap(m=>[[m.name+'・寸法',m.techSource],[m.name+'・客室',m.cabinSource]]),...Object.values(c.market?.sources||{}).map(s=>[s.title,s.url])];return '<details class="ref"><summary>空港データ・航空会社・機材・食文化の資料</summary>'+rows.map(([t,u])=>'<p>'+external(u,t)+'</p>').join('')+'</details>'}
 
-function resumeLink(){const last=stored(prefix+'last','');return typeof last==='string'&&last.startsWith('#/explore/')?`<a href="${h(last)}">前回の続き</a>`:''}

@@ -45,6 +45,14 @@ function upgradeCity(c){
   }
   c.contentRevision=6;
  }
+ if(original.contentRevision>=7 && (c.contentRevision||0)<7){
+ for(const [i,code] of c.airportCodes.entries()){
+ const a=c.airports[i],base=original.airports[original.airportCodes.indexOf(code)];if(!a||!base)continue;
+ for(const p of a.points){const column=base.points.find(x=>x.id===p.id)?.column;if(column&&!p.column)p.column=clone(column)}
+ if(a.highlights)a.highlights=a.highlights.filter(id=>!a.points.some(p=>p.id===id&&p.column));
+ }
+ c.contentRevision=7;
+ }
  return c;
 }
 function updateCatalogue(d){
