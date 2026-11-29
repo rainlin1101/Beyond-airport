@@ -5,7 +5,7 @@ function airportFilmLink(c, airport) {
   const film = point?.discovery;
   if (!film) return '';
   const code = c.airportCodes[c.airports.indexOf(airport)].toLowerCase();
-  return `<a class="winter-feature" href="${link(c,'airport',code,point.id)}">${img(film.poster,'')}<span><small>${h(airport.title)} ／ 冬のエプロン</small><strong>${h(point.label)}</strong><span>客室の窓から、翼の除氷を見る　→</span></span></a>`;
+  return `<a class="winter-feature" href="${link(c,'airport',code,point.id)}">${img(film.poster,'')}<span><small>${h(airport.title)} ／ 冬のエプロン</small><strong>${h(point.label)}</strong><span>▶　除氷の実写映像を見る　／　30秒</span></span></a>`;
 }
 
 function wingInspection() {

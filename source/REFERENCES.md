@@ -34,6 +34,7 @@
 - ANA｜国際線の搭乗順　2026-11-29　https://www.ana.co.jp/en/jp/guide/boarding/int_info/
 - 海南航空｜智選エコノミーの適用条件　2026-11-29　https://www.hnair.com/adnews/zxjjcang/
 - 中国東方航空｜優選座位　2026-11-29　https://global.ceair.com/global/static/SpecialFunction/PreferredSeat/
+- 中国南方航空｜対象便の優先搭乗サービス　2026-11-29　https://www.csair.com/cn/tourguide/booking/orders/product/yxdjxz/
 
 ### pkx
 
@@ -55,12 +56,14 @@
 - ANA｜北京首都国際空港の施設・動線　2026-11-25　https://www.ana.co.jp/ja/jp/guide/prepare/airport-guide/international/bjs.html
 - Zaha Hadid Architects｜広州オペラハウスと二つの岩のデザイン　2026-11-27　https://www.zha.com/projects/architecture/guangzhou-opera-house
 - Zaha Hadid Architects｜首都空港に隣接する国際展示施設　2026-11-27　https://www.zaha-hadid.com/architecture/capital-international-exhibition-convention-centre/
-- 中国鉄路12306｜身分証で入出場できる条件　2026-11-29　https://www.12306.cn/mormhweb/tlxx/201505/t20150511_16534.html
-- 首都空港集団｜大興空港と中国聯合航空の試行　2026-11-29　https://www.cah.com.cn/content/2026/03-31/7444556928463671296.html
+- 中国鉄路12306｜身分証で入出場できる条件　2026-11-29　https://kyfw.12306.cn/otn/gonggao/enterAndExit.html
+- 北京市人民政府｜大興空港・国内線の紙の搭乗券に関する試行　2026-11-29　https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569281.html
 - 国家インターネット情報弁公室｜国家ネットワーク本人認証公共サービス管理弁法　2026-11-29　https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm
-- 中国民用機場協会｜大興のOne ID実証と場外での登録　2026-11-29　https://www.chinaairports.org.cn/u/cms/www/202112/13095048c1pr.pdf
+- 中国民用航空局中南地区管理局｜大興でのOne ID実証　2026-11-29　https://zn.caac.gov.cn/ZN_XXGK/ZN_HYDT/202008/t20200819_204113.html
 - 羽田空港｜Face Expressの登録・対象者　2026-11-29　https://tokyo-haneda.com/site_resource/flight/pdf/how_to_use_face_express.pdf
 - 中国司法部・智慧普法｜網証を申請するときの本人確認　2026-11-29　https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202507/t20250717_522753.html
+- 北京市公安局｜居民身分証の北京での試行　2026-11-29　https://gaj.beijing.gov.cn/xxfb/jwbd/202410/t20241002_3911265.html
+- デジタル庁｜マイナンバーカードとは　2026-11-29　https://www.digital.go.jp/policies/mynumber/pros-and-safety
 
 ### city
 

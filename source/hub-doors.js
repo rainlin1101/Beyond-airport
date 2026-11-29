@@ -5,4 +5,4 @@ function airportDoors(c,k){
  return `<div class="airport-doors">${facts}${hubs?`<article class="airport-door hub-door"><small>HUB AIRLINE</small><h2>主要ハブ航空会社</h2>${hubs}</article>`:''}</div>`;
 }
 
-function storyChoices(c,a,k){const ids=a.highlights||[];const pts=ids.map(id=>a.points.find(p=>p.id===id)).filter(Boolean);return pts.length?`<div class="story-choices"><b>いま、気になるのは？</b>${pts.map(p=>`<a href="${link(c,'airport',k,p.id)}">${h(p.heading)}</a>`).join('')}</div>`:''}
+function storyChoices(c,a,k){const ids=a.highlights||[];const pts=ids.map(id=>a.points.find(p=>p.id===id)).filter(p=>p&&!p.column&&p.id!==a.featuredFilm);return pts.length?`<div class="story-choices"><b>いま、気になるのは？</b>${pts.map(p=>`<a href="${link(c,'airport',k,p.id)}">${h(p.heading)}</a>`).join('')}</div>`:''}

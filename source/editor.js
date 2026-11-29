@@ -26,6 +26,54 @@ function mergeShippedTopics(section, latest, legacy) {
  section.sources.push(...latest.sources.filter(s=>!known.has(s.id)).map(clone));
  if(!section.highlights&&latest.highlights)section.highlights=clone(latest.highlights);
 }
+function restoreShippedFilm(c, original){
+ for(const [i, code] of c.airportCodes.entries()){
+  const airport=c.airports[i], base=original.airports[original.airportCodes.indexOf(code)];
+  if(!base?.featuredFilm||!airport)continue;
+  const film=base.points.find(p=>p.id===base.featuredFilm);
+  if(!film?.discovery)continue;
+  const point=airport.points.find(p=>p.id===film.id);
+  if(!point)airport.points.push(clone(film));
+  else if(!point.discovery?.file||!point.discovery?.chapters?.length)point.discovery=clone(film.discovery);
+  if(!airport.featuredFilm)airport.featuredFilm=film.id;
+  for(const id of film.source.split(',')){
+   const source=base.sources.find(s=>s.id===id);
+   if(source&&!airport.sources.some(s=>s.id===id))airport.sources.push(clone(source));
+  }
+ }
+}
+// Revision 9 fingerprints let a saved edition adopt published corrections while retaining local edits.
+const revision9Columns={
+ 'boarding-seats':{column:'1q9tvao',diagram:'6lbqbs',detail:'1jblmwo',text:'8fq5yi',source:'17d1ut'},
+ 'paperless':{column:'14tnffd',diagram:'ywxsq0',detail:'s690b9',text:'uzrm1i',source:'l66g8m'},
+ 'face-id':{column:'n16plc',diagram:'1mw49dm',detail:'17e2vlt',text:'1nhdwtp',source:'1k00vot'}
+};
+const revision9ColumnSources={
+ 'boarding-ana':'ktbui6','boarding-hu':'186xe8j','boarding-mu':'1xvenar',
+ 'digital-rail':'1cbjhsc','digital-pkx':'66t60y','digital-id':'srw6d4',
+ 'digital-oneid':'2wftfj','digital-hnd':'1x336iv','digital-enrol':'1fg72te'
+};
+function upgradeAirportFeatures(c, original){
+ restoreShippedFilm(c,original);
+ for(const [i, code] of c.airportCodes.entries()){
+  const airport=c.airports[i], base=original.airports[original.airportCodes.indexOf(code)];
+  if(!airport||!base)continue;
+  for(const latest of base.points.filter(p=>revision9Columns[p.id])){
+   const current=airport.points.find(p=>p.id===latest.id);
+   if(!current){airport.points.push(clone(latest));continue}
+   for(const [key,signature] of Object.entries(revision9Columns[latest.id])){
+    if(latest[key]!==undefined&&(current[key]===undefined||pointSignature(current[key])===signature))current[key]=clone(latest[key]);
+   }
+  }
+  const sources=new Map(base.sources.map(s=>[s.id,s]));
+  airport.sources=airport.sources.filter(s=>!revision9ColumnSources[s.id]||sources.has(s.id)||pointSignature(s)!==revision9ColumnSources[s.id]);
+  for(const latest of base.sources){
+   const j=airport.sources.findIndex(s=>s.id===latest.id);
+   if(j<0)airport.sources.push(clone(latest));
+   else if(pointSignature(airport.sources[j])===revision9ColumnSources[latest.id])airport.sources[j]=clone(latest);
+  }
+ }
+}
 function upgradeCity(c){
  const original=factoryCities.find(x=>x.id===c.id);
  if(!original)return c;
@@ -53,11 +101,12 @@ function upgradeCity(c){
  }
  c.contentRevision=7;
  }
- if(original.contentRevision>=8 && (c.contentRevision||0)<8){
+ if(original.contentRevision>=9 && (c.contentRevision||0)<9){
  for(const [i,k] of c.airportCodes.entries()){const a=c.airports[i],b=original.airports[original.airportCodes.indexOf(k)];if(!a||!b)continue;
  for(const p of a.points){const newer=b.points.find(q=>q.id===p.id&&q.column);if(newer){Object.assign(p,{column:clone(newer.column),source:newer.source,diagram:clone(newer.diagram)});if(p.id==='boarding-seats'){p.detail=newer.detail;p.text=newer.text}}}
- a.sources=a.sources.filter(s=>s.id!=='boarding-sha');for(const s of b.sources)if(!a.sources.some(t=>t.id===s.id))a.sources.push(clone(s));}c.contentRevision=8;
+ a.sources=a.sources.filter(s=>s.id!=='boarding-sha');for(const s of b.sources)if(!a.sources.some(t=>t.id===s.id))a.sources.push(clone(s));}c.contentRevision=9;
  }
+ if(original.contentRevision>=10&&(c.contentRevision||0)<10){upgradeAirportFeatures(c,original);c.contentRevision=10}
  return c;
 }
 function updateCatalogue(d){

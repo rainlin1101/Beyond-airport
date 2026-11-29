@@ -29,18 +29,37 @@ document.addEventListener('click',event=>{
   parent.querySelector(`[data-seat-mode="${index}"]`).focus({preventScroll:true});
 });
 function columnCover(p){return img('columns/'+p.id+'.webp',p.column.alt)}
-function cultureColumnIndex(c){
- const stories=c.airports.flatMap((a,i)=>a.points.filter(p=>p.column).map(p=>({p,code:c.airportCodes[i].toLowerCase()}))).sort((a,b)=>['paperless','face-id','boarding-seats'].indexOf(a.p.id)-['paperless','face-id','boarding-seats'].indexOf(b.p.id));
+function cultureColumnIndex(c,airport){
+ const stories=c.airports.flatMap((a,i)=>a.points.filter(p=>a===airport&&p.column).map(p=>({p,code:c.airportCodes[i].toLowerCase()}))).sort((a,b)=>['paperless','face-id','boarding-seats'].indexOf(a.p.id)-['paperless','face-id','boarding-seats'].indexOf(b.p.id));
  if(!stories.length)return '';
  return `<section class="folio-index"><h2>空港文化コラム</h2>${stories.map(({p,code})=>`<a href="${link(c,'airport',code,p.id)}">${columnCover(p)}<span><small>${h(p.column.title)}</small><strong>${h(p.column.question)}</strong></span><b aria-hidden="true">↗</b></a>`).join('')}</section>`;
 }
-function pocketNote(p){
- if(p.id==='boarding-seats')return seatComparison(p.diagram,1);
- const identity=p.id==='paperless';
- return `<details class="folio-pocket"><summary>${identity?'身分証をそっと裏返す':'スマホで申し込んだのは？'}</summary><p>${identity?'カードに乗車券や航空券が書き込まれるわけではありません。照合するのは、カードで確かめた本人と、別に保存された予約・搭乗の記録です。':'中国の公共サービス「網証」は希望して申し込むもの。法定の身分証の情報をもとに本人を確認します。利用できるのは、この仕組みに対応したサービスです。'}</p></details>`;
+function folioNotes(col) {
+  if (!col.notes?.length) return '';
+  return `<section class="folio-notes"><h2>${h(col.notesTitle)}</h2>
+    <dl>${col.notes.map(([label, text]) => `<div><dt>${h(label)}</dt><dd>${h(text)}</dd></div>`).join('')}</dl></section>`;
 }
-function cultureColumnPage(c,a,p){
- mark(c,'airport/'+c.airports.indexOf(a)+'/'+p.id);
- const col=p.column,photo=c.photos.find(x=>x.file===col.photo);
- return `<article class="wrap travel-folio folio-${h(p.id)}"><header><small>空港文化コラム　／　${h(col.title)}</small><h1>${h(col.question)}</h1><span>${h(col.place)}</span></header><figure class="folio-film">${columnCover(p)}</figure><div class="folio-first"><p>${h(col.lead)}</p>${p.id!=='boarding-seats'?pocketNote(p):''}</div><section class="folio-spread">${photo?`<figure>${img('photos/'+photo.file,photo.title)}<figcaption>${h(col.caption)}　${external(photo.url,'撮影資料')}</figcaption></figure>`:''}<div><h2>${h(col.scene)}</h2><p>${h(col.body)}</p></div></section>${p.id==='boarding-seats'?pocketNote(p):''}<p class="folio-last">${h(col.end)}</p><footer><details><summary>この場面の背景</summary><p>${h(p.detail)}</p></details>${refs(c,p.source)}</footer></article>`;
+function folioPhotograph(photo, caption) {
+  if (!photo) return '';
+  return `<figure><button class="enlarge" data-photo="${h(photo.file)}" aria-label="${h(photo.title)}を拡大">
+    ${img('photos/'+photo.file,photo.title)}<span aria-hidden="true">⤢</span></button>
+    <figcaption>${h(caption)}　${external(photo.url,photo.author)} · ${external(photo.licenseUrl,photo.license)}</figcaption></figure>`;
+}
+function cultureColumnPage(c, a, p) {
+  mark(c,'airport/'+c.airports.indexOf(a)+'/'+p.id);
+  const col=p.column, photo=c.photos.find(x=>x.file===col.photo);
+  const airportCode=c.airportCodes[c.airports.indexOf(a)].toLowerCase();
+  return `<article class="wrap travel-folio folio-${h(p.id)}">
+    <header><small>空港文化コラム　／　${h(col.title)}</small><h1>${h(col.question)}</h1><span>${h(col.place)}</span></header>
+    <div class="folio-opening"><figure class="folio-film">${columnCover(p)}</figure>
+      <div class="folio-first"><p>${h(col.lead)}</p></div></div>
+    ${folioNotes(col)}
+    <section class="folio-spread">${folioPhotograph(photo,col.caption)}
+      <div><h2>${h(col.scene)}</h2><p>${h(col.body)}</p></div></section>
+    ${p.id==='boarding-seats'?seatComparison(p.diagram,1):''}
+    ${col.lensTitle?`<details class="folio-pocket"><summary>${h(col.lensTitle)}</summary><p>${h(col.lens)}</p></details>`:''}
+    <section class="folio-arrival"><h2>${h(col.lastPlace||'羽田の搭乗口')}</h2><p class="folio-last">${h(col.end)}</p></section>
+    <footer><details><summary>この場面の背景</summary><p>${h(p.detail)}</p></details>
+      ${refs(c,p.source)}<a class="folio-back" href="${link(c,'airport',airportCode)}">← ${h(a.title)}の探索へ</a></footer>
+  </article>`;
 }

@@ -15,7 +15,7 @@ function parentNav(c,r){
  if(page==='explore'&&s==='carrier'){if(p)return [carrierPageLink(c,d),c.airline.name+'へ'];const base=currentAirport(c,code);return [lastLocations.get(base)||base,airport(code)[1]]}
  if(page==='market'){if(s)return [newHref(c,page),page==='market'?'食の市場へ':'暮らしの場面へ'];return dest}
  if(page==='explore'){
- if(s==='airport'&&p){const a=c.airports[c.airportCodes.findIndex(k=>k.toLowerCase()===d)];if(a?.points.some(x=>x.id===p&&x.column))return [airportIndex(c),'空港文化コラムの一覧へ'];return airport(d)}
+ if(s==='airport'&&p)return airport(d);
  if(s==='airport'&&d||s==='compare')return [airportIndex(c),'空港を選ぶ'];
  if((s==='city'||s==='table')&&d)return [link(c,s),s==='city'?'街の地図へ':'料理を選ぶ'];
  return dest}
@@ -39,7 +39,7 @@ function restoreScreen(){
  window.scrollTo(0,st.scroll);
 }
 document.addEventListener('click',e=>{if(e.target.closest('a[data-parent]'))returnRequested=true});
-function airportsLanding(c){return `<section class="wrap"><small>AIRPORT</small><h1>${h(c.name)}の空港を知る。</h1><div class="airport-choices">${c.airports.map((a,i)=>{const k=c.airportCodes[i].toLowerCase();return `<a href="${currentAirport(c,k)}">${img(c.experience.art[k],a.title)}<div><small>${h(c.airportCodes[i])}</small><h2>${h(a.title)}</h2><p>${h(a.subtitle)}</p></div></a>`}).join('')}</div>${cultureColumnIndex(c)}</section>`}
+function airportsLanding(c){return `<section class="wrap"><small>AIRPORT</small><h1>${h(c.name)}の空港を知る。</h1><div class="airport-choices">${c.airports.map((a,i)=>{const k=c.airportCodes[i].toLowerCase();return `<a href="${currentAirport(c,k)}">${img(c.experience.art[k],a.title)}<div><small>${h(c.airportCodes[i])}</small><h2>${h(a.title)}</h2><p>${h(a.subtitle)}</p></div></a>`}).join('')}</div></section>`}
 function carrierView(c,k,model){
  if(!c.hierarchy?.airports?.[k]?.carrier||!c.airline)return airportsLanding(c);
  const a=c.airline,ps=c.aircraftPhotos||[],item=ps.find(p=>p.id===model),m=item&&c.fleet?.models.find(x=>x.id===item.id);
