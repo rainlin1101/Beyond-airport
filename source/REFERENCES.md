@@ -67,6 +67,8 @@
 - 中華人民共和国居民身分証法｜登録項目と公民身分番号　2026-11-29　https://www.hechengqu.gov.cn/hechengqu/c115818/202011/2f8f571dd28f48dd9ec0ea71cd073ed1.shtml
 - デジタル庁｜電子証明書とカードに記録される情報　2026-11-29　https://digital-agency-news.digital.go.jp/articles/2025-08-07-2
 - 中国鉄路12306｜実名制の乗車券・本人確認　2026-11-29　https://kyfw.12306.cn/otn/gonggao/realNameTicket.html
+- 中国国家移民管理局｜電子普通旅券のチップに記録する情報　2026-11-29　https://www.nia.gov.cn/n1051057/n1051076/c1051134/content.html
+- 国務院僑務弁公室｜北京首都空港の自動化ゲートでの本人確認　2026-11-29　https://www.gqb.gov.cn/news/2016/0822/40313.shtml
 
 ### city
 
@@ -94,6 +96,10 @@
 - 北京市｜旧製鉄所に残る冷却塔とビッグエア首鋼　2026-11-27　https://english.beijing.gov.cn/specials/beijingmagazine/list/202507/P020250730383852971264.pdf
 - UNESCO Courier｜永定門を再建した人々　2026-11-27　https://courier.unesco.org/en/articles/china-return-yongdingmen-gate
 - ユニバーサル・北京・リゾート｜カンフー・パンダのエリアと食堂　2026-11-27　https://www.universalbeijingresort.com/en/themelands/kungfupanda
+- 北京市政府｜八達嶺長城の地理と役割　2026-11-29　https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260320_4562521.html
+- 故宮博物院｜太和殿の建築と儀礼　2026-11-29　https://www.dpm.org.cn/explore/building/236465.html
+- ユニバーサル・北京・リゾート｜開園と七つのテーマエリア　2026-11-29　https://www.universalbeijingresort.com/en/one_year_warm_up_EN
+- ユニバーサル・北京・リゾート｜各エリアの設計　2026-11-29　https://www.universalbeijingresort.com/en/news/7
 
 ### table
 

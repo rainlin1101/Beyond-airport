@@ -109,6 +109,31 @@ function upgradeBeijingReading(c, base) {
   for(const source of latest.sources)if(!airport.sources.some(row=>row.id===source.id))airport.sources.push(clone(source));
  }
 }
+function upgradeBeijingPlaces(c, original) {
+ const publishedPoints={wall:'10x449m',terrain:'1m7r9yz',shougang:'1ndb1a0',axis:'1klqwwe',
+  hutong:'d6p36w',palace:'1g1ztdo',rings:'1cfbh5r',guomao:'1qffxur',usb:'pwbk40',
+  gate:'1xrm9cr',south:'1wqepyi',chunyun:'emrzo9'};
+ mergeShippedTopics(c.city,original.city,publishedPoints);
+ for(const latest of original.city.points){
+  const saved=c.city.points.find(p=>p.id===latest.id);
+  if(saved && !saved.chapters && latest.chapters)saved.chapters=clone(latest.chapters);
+ }
+ const previousColumns={'face-id':'mgyb4t','boarding-seats':'kp59q7'};
+ for(const [i,code] of c.airportCodes.entries()){
+  const base=original.airports[original.airportCodes.indexOf(code)];
+  if(!base)continue;
+  const airport=c.airports[i];
+  for(const p of airport.points){
+   if(!previousColumns[p.id])continue;
+   const next=base.points.find(q=>q.id===p.id);
+   if(next && (!p.column || pointSignature(p.column)===previousColumns[p.id]))p.column=clone(next.column);
+   if(next && p.id==='face-id' && p.source==='digital-id,digital-oneid,digital-hnd,digital-enrol')p.source=next.source;
+  }
+  for(const source of base.sources)if(!airport.sources.some(s=>s.id===source.id))airport.sources.push(clone(source));
+ }
+ const gift=c.experience.eggs.find(e=>e.id==='courtyard'&&e.place==='hutong');
+ if(gift)gift.place='palace';
+}
 function upgradeCity(c){
  const original=factoryCities.find(x=>x.id===c.id);
  if(!original)return c;
@@ -143,6 +168,7 @@ function upgradeCity(c){
  }
  if(original.contentRevision>=10&&(c.contentRevision||0)<10){upgradeAirportFeatures(c,original);c.contentRevision=10}
  if(c.id==='beijing' && original.contentRevision>=11 && (c.contentRevision||0)<11){upgradeBeijingReading(c,original);c.contentRevision=11}
+ if(c.id==='beijing' && original.contentRevision>=12 && (c.contentRevision||0)<12){upgradeBeijingPlaces(c,original);c.contentRevision=12}
  return c;
 }
 function updateCatalogue(d){

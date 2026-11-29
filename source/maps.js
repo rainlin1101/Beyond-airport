@@ -17,8 +17,11 @@ function pointExplorer(c,data,kind,idx,id){
 function compare(c){const list=c.airports.flatMap(a=>a.compare||[]);return `<div class="wide-section"><small>TWO-CITY LENS</small><h2>東京の空と重ねる</h2>${scaleView(c)}${runwayChart(c)}${list.map((x,i)=>`<details class="pair" ${i===0?'open':''}><summary>${h(x.topic)}</summary><div><p><b>${h(c.name)}</b>${h(x.local||x.destination||x.beijing)}</p><p><b>東京</b>${h(x.tokyo)}</p></div>${refs(c,x.source)}</details>`).join('')}</div>`}
 function airports(c,code,id){let idx=c.airportCodes.findIndex(x=>x.toLowerCase()===code);if(idx<0)idx=0;const a=c.airports[idx],k=c.airportCodes[idx].toLowerCase();const column=a.points.find(p=>p.id===id&&p.column);if(column)return cultureColumnPage(c,a,column);if(id&&id===a.featuredFilm)return airportFilmPage(c,a,a.points.find(p=>p.id===id));return `${subnav(c,'airport')}<section class="wrap"><small>AIRPORT EXPLORER</small><h1>${h(a.title)}</h1><div class="switch">${c.airports.map((x,i)=>`<a class="${idx===i?'on':''}" href="${link(c,'airport',c.airportCodes[i].toLowerCase())}">${h(c.airportCodes[i])}　${h(x.title)}</a>`).join('')}<a href="${link(c,'compare')}">東京と比べる ↗</a></div><p class="lede"><b>${c.flights.some(f=>f.to===c.airportCodes[idx])?'この航路の到着空港':'同じ街のもう一つの空港'}</b>　${h(a.intro)}</p>${!id?airportFilmLink(c,a)+cultureColumnIndex(c,a):''}${airportDoors(c,k)}${!id?storyChoices(c,a,k):''}${pointExplorer(c,{...a,points:a.points.filter(p=>!p.column&&p.id!==a.featuredFilm)},'airport',idx,id)}${transport(c,k)}${photoStrip(c,k)}<div class="wide-section"><small>AIRPORT TIMELINE</small><h2>空港の時間をたどる</h2>${timeline(c,a)}<div class="years">${a.timeline.map(x=>`<details><summary>${h(x.year)}</summary><p>${h(x.text)}</p>${refs(c,x.source)}</details>`).join('')}</div></div></section>`}
 function cityView(c,id,season){
- if(c.id==='beijing'&&!id)return beijingWalksPage(c);
- const walk=c.id==='beijing'&&beijingWalkPhotos[id]&&c.city.points.find(p=>p.id===id);
- if(walk&&season===undefined)return beijingWalkPage(c,walk);
- const cityPoint=id==='map'&&c.id==='beijing'?'':id;
+ if(c.id==='beijing'){
+  const walk=Object.hasOwn(beijingWalkPhotos,id) && c.city.points.find(point=>point.id===id);
+  if(walk)return beijingWalkPage(c,walk);
+  if(id)location.replace(link(c,'city'));
+  return beijingWalksPage(c);
+ }
+ const cityPoint=id;
  const s=c.city.seasons,ix=Math.min(s.length-1,Math.max(0,Number(season)||0));return `${subnav(c,'city')}<section class="wrap"><small>${h(c.en)} CITY ATLAS</small><h1>街のかたちを読む。</h1><p class="lede">${h(c.city.intro)}</p>${pointExplorer(c,c.city,'city',0,cityPoint)}${c.id==='beijing'?'':photoStrip(c,'city')}<div class="wide-section"><small>SEASON WHEEL</small><h2>同じ街の、違う季節</h2><div class="switch">${s.map((x,i)=>`<button data-season="${i}" aria-pressed="${i===ix}">${h(x.label)}</button>`).join('')}</div><div class="season-text">${img(c.experience.seasons[ix],s[ix].label+'の街角イラスト')}<h3>${h(s[ix].label)}</h3><p>${h(s[ix].text)}</p><details><summary>もっと知る</summary><p>${h(s[ix].detail)}</p></details>${refs(c,s[ix].source)}</div></div></section>`}

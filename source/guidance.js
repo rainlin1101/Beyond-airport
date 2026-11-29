@@ -103,6 +103,12 @@ const beijingWalkPhotos = {
     subtitle: '石の窓をのぞくと、山の稜線に沿って城壁が続く。',
     author: 'Marek Śliwecki', original: 'Badaling - Great Wall of China.jpg',
     license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  },
+  usb: {
+    title: '通州の映画の街へ', alt: '春の花壇の後ろに並ぶ金色のUNIVERSALと北京环球度假区の文字',
+    subtitle: '七つのテーマエリアで、映画の場面が街並みになる。',
+    author: 'Owen3droblox', original: 'Beijing universal entrance.jpg',
+    license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
   }
 };
 
@@ -131,9 +137,9 @@ document.addEventListener('click', event => {
 });
 
 function beijingWalksPage(c) {
-  const walks=Object.entries(beijingWalkPhotos).flatMap(([id,photo])=>{
-    const point=c.city.points.find(p=>p.id===id);
-    if(!point)return [];
+  const walks=c.city.points.flatMap(point=>{
+    const id=point.id, photo=beijingWalkPhotos[id];
+    if(!photo)return [];
     return [`<article class="beijing-walk walk-${id}">
       <a href="${link(c,'city',id)}">
         ${beijingWalkImage(id)}
@@ -142,9 +148,9 @@ function beijingWalksPage(c) {
       </a>
     </article>`];
   });
-  return `<section class="wrap beijing-walks"><header><h1>北京を歩く</h1><p>宮殿の前庭から、北の山へ。</p></header>
+  return `<section class="wrap beijing-walks"><header><h1>北京を歩く</h1><p>八達嶺の尾根、紫禁城の前庭、通州の映画の街へ。</p></header>
     <div class="beijing-walk-pair">${walks.join('')}</div>
-    <div class="walk-tools"><a href="${link(c,'city','map')}">街の地図と四季へ →</a>${beijingBlogLink()}
+    <div class="walk-tools">${beijingBlogLink()}
       <details><summary>写真クレジット</summary>${Object.values(beijingWalkPhotos).map(p=>'<p>'+beijingWalkCredit(p)+'</p>').join('')}</details>
     </div></section>`;
 }
@@ -156,6 +162,9 @@ function beijingWalkPage(c,p) {
   if(ingredient)mark(c,'ingredient/'+ingredient);
   return `<article class="wrap beijing-walk-detail"><header><small>${h(p.label)}</small><h1>${h(photo.title)}</h1></header>
     <div class="walk-story">${beijingWalkFigure(c,p)}
-      <div><h2>${h(p.heading)}</h2><p>${h(p.text)}</p><p>${h(p.detail)}</p>${refs(c,p.source)}</div>
-    </div><a href="${link(c,'city','map')}">街の地図を開く →</a></article>`;
+      <div><h2>${h(p.heading)}</h2><p>${h(p.text)}</p></div>
+    </div><div class="walk-reading">${(p.chapters || []).map(([title,body,illustration])=>`<section><h2>${h(title)}</h2>
+      ${illustration?`<figure class="walk-interior">${img(illustration.file,illustration.alt)}<figcaption>${h(illustration.caption)}　${beijingWalkCredit(illustration)}</figcaption></figure>`:''}
+      <p>${h(body)}</p></section>`).join('')}
+    ${refs(c,p.source)}<a class="walk-return" href="${link(c,'city')}">三つの街歩きへ戻る</a></div></article>`;
 }
