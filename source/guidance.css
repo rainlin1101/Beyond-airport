@@ -49,26 +49,24 @@
 .walk-tools a,.walk-tools summary {font-size:.85rem}
 .walk-tools details {margin-left:auto}
 .walk-tools details p,.walk-photo figcaption {font-size:.72rem;line-height:1.8}
-.walk-photo {margin:16px 0}
-.walk-photo button {display:block;width:100%;padding:0;background:transparent;border:0;cursor:zoom-in}
-.walk-photo button img {display:block;width:100%;height:clamp(190px,26vw,380px);object-fit:cover}
-@media(max-width:660px){
- .beijing-walk-pair{grid-template-columns:1fr;gap:22px}.beijing-walks header{display:block}.beijing-walks header p{margin-top:.35em}
- .beijing-walk img{height:auto;max-height:360px;aspect-ratio:3/2}.walk-tools details{margin-left:0}
-}
-.beijing-walk-detail header small {color:#8b4930}
-.beijing-walk-detail h1,.walk-story h2 {font-family:"Yu Mincho","Hiragino Mincho ProN",serif}
-.beijing-walk-detail h1 {margin:.2em 0 .45em}
-.walk-story {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:center;margin-bottom:18px}
-.walk-story h2 {font-size:clamp(1.2rem,2.1vw,1.8rem);line-height:1.6}
-.walk-story .walk-photo {margin:0}
-.walk-story .walk-photo img {height:auto;max-height:65vh;object-fit:contain;background:#ede8dd}
-.walk-story p {font-size:1rem;line-height:1.9}
-@media(max-width:700px){.walk-story{display:block}.walk-story .walk-photo img{max-height:55vh}}
-.walk-reading {max-width:780px;margin:clamp(24px,4vw,60px) auto 16px}
-.walk-reading section {padding:20px 0;border-top:1px solid #d2c8b9}
-.walk-reading h2 {font:600 clamp(1.25rem,2vw,1.65rem)/1.6 "Yu Mincho","Hiragino Mincho ProN",serif;margin:0 0 8px}
-.walk-reading p {margin:0;line-height:2;color:#403d36}
-.walk-return {display:inline-block;margin-top:24px;padding:10px 0}
-.walk-usb img {object-position:50% 55%}
-.walk-interior{margin:1.2rem 0}.walk-interior img{display:block;width:100%;height:auto}.walk-interior figcaption{font-size:.8rem;line-height:1.6;margin-top:.45rem}
+.beijing-walk-detail{--essay-line:#cfc6b7;--essay-ink:#39342f}
+.beijing-walk-detail header{max-width:50rem;margin:clamp(1rem,4vw,3.5rem) auto;text-align:center}
+.beijing-walk-detail header small{color:#844831}
+.beijing-walk-detail h1,.essay-prose h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;text-wrap:balance}
+.beijing-walk-detail h1{font-size:clamp(1.85rem,4.3vw,3.8rem);line-height:1.4;margin:.25em 0}
+.beijing-walk-detail header p,.essay-prose p{line-height:1.95;color:var(--essay-ink)}
+.photo-essay{max-width:1080px;margin:0 auto}
+.essay-scene{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,3.5rem);padding:clamp(1.6rem,4.5vw,3.8rem) 0;border-top:1px solid var(--essay-line)}
+.essay-scene:first-child{padding-top:0;border:0}
+.essay-scene:nth-child(even) .essay-frame{grid-column:2;grid-row:1}
+.essay-scene:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+.essay-frame{margin:0}.essay-frame button{display:block;border:0;padding:0;background:none;cursor:zoom-in;width:100%}
+.essay-frame img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}
+.essay-frame figcaption{margin-top:.5rem;font-size:.82rem;line-height:1.6;color:#655b51}
+.essay-prose h2{line-height:1.55;font-size:clamp(1.3rem,2.4vw,2rem);margin:0 0 .55rem}
+.essay-prose p{margin:.4rem 0}
+.essay-end{position:relative;max-width:60rem;margin:2rem auto 0;border-top:1px solid var(--essay-line);padding-top:1rem}
+.essay-end details{font-size:.86rem}.essay-end li{margin:.4rem 0}.essay-end .secret{position:static}
+.walk-return{display:inline-block;margin:1rem 0;padding:.5rem 0}
+@media(max-width:700px){.beijing-walk-pair{grid-template-columns:1fr;gap:1.5rem}.beijing-walks header{display:block}.essay-scene,.essay-scene:nth-child(even){display:flex;flex-direction:column;align-items:stretch;gap:1rem}.beijing-walk-detail header{text-align:left}.essay-frame img{max-height:65vh}.walk-tools details{margin-left:0}}
+.essay-prose .official-scene{margin-top:1rem;font-size:.88rem}.essay-end p,.walk-tools details{overflow-wrap:anywhere}

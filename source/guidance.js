@@ -91,80 +91,59 @@ function beijingBlog(section) {
     </nav>${beijingGuide(food?'food':'city')}</section>`;
 }
 
-const beijingWalkPhotos = {
-  palace: {
-    title: '太和殿の前庭へ', alt: '石の欄干の上に立つ、赤い壁と黄色い屋根の太和殿',
-    subtitle: '前庭を横切り、石段の上に重なる屋根を見上げる。',
-    author: 'xiquinhosilva', original: 'Hall of Supreme Harmony (54449453903).jpg',
-    license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/'
-  },
-  wall: {
-    title: '尾根の向こうへ', alt: '八達嶺長城の石造りの開口部から、その先の尾根を望む',
-    subtitle: '石の窓をのぞくと、山の稜線に沿って城壁が続く。',
-    author: 'Marek Śliwecki', original: 'Badaling - Great Wall of China.jpg',
-    license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
-  },
-  usb: {
-    title: '通州の映画の街へ', alt: '春の花壇の後ろに並ぶ金色のUNIVERSALと北京环球度假区の文字',
-    subtitle: '七つのテーマエリアで、映画の場面が街並みになる。',
-    author: 'Owen3droblox', original: 'Beijing universal entrance.jpg',
-    license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
-  }
-};
 
-function beijingWalkImage(id) {
-  return img('guide/walk-'+id+'.webp',beijingWalkPhotos[id].alt);
+const beijingGalleries = payload.beijingGalleries;
+
+function walkPhotoCredit(photo) {
+  const author = photo.originalTitle
+    ? h(photo.author)+' · '+external(photo.originalUrl,photo.originalTitle)
+    : external(photo.originalUrl,photo.author);
+  const license = external(photo.licenseUrl,photo.license) || h(photo.license);
+  return [author,license,photo.changes || '縮小・WebP変換・一覧ではトリミング'].filter(Boolean).join(' · ');
 }
-
-function beijingWalkCredit(photo) {
-  const original = 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(photo.original.replace(/ /g,'_'));
-  return `${external(original,photo.author)} · ${external(photo.licenseUrl,photo.license)} · 縮小・WebP変換・表示時トリミング`;
-}
-
-function beijingWalkFigure(c,p) {
-  const photo = beijingWalkPhotos[p.id];
-  return `<figure class="walk-photo"><button type="button" data-walk-photo="${p.id}" aria-label="写真を拡大">
-    ${beijingWalkImage(p.id)}</button>${eggButton(c,p.id)}
-    <figcaption>${beijingWalkCredit(photo)}</figcaption></figure>`;
-}
-
-document.addEventListener('click', event => {
-  const button=event.target.closest('[data-walk-photo]');
-  if(!button)return;
-  const id=button.dataset.walkPhoto,photo=beijingWalkPhotos[id],dialog=document.querySelector('#gallery');
-  dialog.querySelector('figure').innerHTML=beijingWalkImage(id)+'<figcaption>'+beijingWalkCredit(photo)+'</figcaption>';
-  dialog.showModal();
-});
 
 function beijingWalksPage(c) {
-  const walks=c.city.points.flatMap(point=>{
-    const id=point.id, photo=beijingWalkPhotos[id];
-    if(!photo)return [];
-    return [`<article class="beijing-walk walk-${id}">
-      <a href="${link(c,'city',id)}">
-        ${beijingWalkImage(id)}
-        <div><small>${h(point.label)}</small><h2>${h(photo.title)} <span aria-hidden="true">↗</span></h2>
-        <p>${h(photo.subtitle)}</p></div>
-      </a>
-    </article>`];
-  });
-  return `<section class="wrap beijing-walks"><header><h1>北京を歩く</h1><p>八達嶺の尾根、紫禁城の前庭、通州の映画の街へ。</p></header>
-    <div class="beijing-walk-pair">${walks.join('')}</div>
-    <div class="walk-tools">${beijingBlogLink()}
-      <details><summary>写真クレジット</summary>${Object.values(beijingWalkPhotos).map(p=>'<p>'+beijingWalkCredit(p)+'</p>').join('')}</details>
+  const walks = c.city.points.filter(p=>beijingGalleries[p.id]);
+  return `<section class="wrap beijing-walks"><header><h1>北京を歩く</h1></header>
+    <div class="beijing-walk-pair">${walks.map(p=>{
+      const gallery=beijingGalleries[p.id],cover=gallery.photos[0];
+      return `<article class="beijing-walk walk-${p.id}"><a href="${link(c,'city',p.id)}">
+        ${img(cover.file,cover.alt)}<div><small>${h(p.label)}</small><h2>${h(gallery.title)} <span aria-hidden="true">↗</span></h2></div>
+        </a></article>`;
+    }).join('')}</div><div class="walk-tools">${beijingBlogLink()}
+    <details><summary>写真クレジット</summary>${walks.map(p=>`<p>${h(p.label)}　${walkPhotoCredit(beijingGalleries[p.id].photos[0])}</p>`).join('')}</details>
     </div></section>`;
 }
 
+function walkPhotoFrame(id,photo,index) {
+  return `<figure class="essay-frame"><button type="button" data-walk-photo="${h(id)}" data-photo-index="${index}" aria-label="${h(photo.caption)}の写真を拡大">
+    ${img(photo.file,photo.alt)}</button><figcaption>${h(photo.caption)}</figcaption></figure>`;
+}
+
+document.addEventListener('click',event=>{
+  const choice=event.target.closest('[data-walk-photo]');
+  if(!choice)return;
+  const photo=beijingGalleries[choice.dataset.walkPhoto]?.photos[Number(choice.dataset.photoIndex)];
+  if(!photo)return;
+  const dialog=document.getElementById('gallery');
+  dialog.querySelector('figure').innerHTML=img(photo.file,photo.alt)+`<figcaption>${h(photo.caption)}<br>${walkPhotoCredit(photo)}</figcaption>`;
+  dialog.showModal();
+});
+
 function beijingWalkPage(c,p) {
-  const photo=beijingWalkPhotos[p.id];
+  const gallery=beijingGalleries[p.id];
   mark(c,'city/'+p.id);
   const ingredient=c.experience.gather[p.id];
   if(ingredient)mark(c,'ingredient/'+ingredient);
-  return `<article class="wrap beijing-walk-detail"><header><small>${h(p.label)}</small><h1>${h(photo.title)}</h1></header>
-    <div class="walk-story">${beijingWalkFigure(c,p)}
-      <div><h2>${h(p.heading)}</h2><p>${h(p.text)}</p></div>
-    </div><div class="walk-reading">${(p.chapters || []).map(([title,body,illustration])=>`<section><h2>${h(title)}</h2>
-      ${illustration?`<figure class="walk-interior">${img(illustration.file,illustration.alt)}<figcaption>${h(illustration.caption)}　${beijingWalkCredit(illustration)}</figcaption></figure>`:''}
-      <p>${h(body)}</p></section>`).join('')}
-    ${refs(c,p.source)}<a class="walk-return" href="${link(c,'city')}">三つの街歩きへ戻る</a></div></article>`;
+  return `<article class="wrap beijing-walk-detail"><header><small>${h(p.label)}</small>
+    <h1>${h(gallery.title)}</h1><p>${h(gallery.intro)}</p></header>
+    <div class="photo-essay">${gallery.photos.map((photo,index)=>`<section class="essay-scene">
+      ${walkPhotoFrame(p.id,photo,index)}<div class="essay-prose"><h2>${h(photo.heading)}</h2>
+        ${(Array.isArray(photo.text)?photo.text:photo.text.split('\n')).filter(Boolean).map(line=>`<p>${h(line)}</p>`).join('')}
+        ${photo.official?`<p class="official-scene">${external(photo.official,'北京リゾートの公式写真を見る')}</p>`:''}
+      </div></section>`).join('')}</div>
+    <div class="essay-end">${eggButton(c,p.id)}
+    <details><summary>取材資料・写真クレジット</summary><ul>${gallery.sources.map(s=>`<li>${external(s.url,s.title)}</li>`).join('')}</ul>
+    ${gallery.photos.map(photo=>`<p>${h(photo.caption)}　${walkPhotoCredit(photo)}</p>`).join('')}</details>
+    <a class="walk-return" href="${link(c,'city')}">三つの街歩きへ戻る</a></div></article>`;
 }
