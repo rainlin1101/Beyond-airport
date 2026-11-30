@@ -141,7 +141,7 @@ function beijingWalkPage(c,p) {
       ${walkPhotoFrame(p.id,photo,index)}<div class="essay-prose"><h2>${h(photo.heading)}</h2>
         ${(Array.isArray(photo.text)?photo.text:photo.text.split('\n')).filter(Boolean).map(line=>`<p>${h(line)}</p>`).join('')}
         ${photo.official?`<p class="official-scene">${external(photo.official,'北京リゾートの公式写真を見る')}</p>`:''}
-      </div></section>`).join('')}</div>
+      </div></section>${index===0?cityAnatomy(p):''}`).join('')}</div>
     <div class="essay-end">${eggButton(c,p.id)}
     <details><summary>取材資料・写真クレジット</summary><ul>${gallery.sources.map(s=>`<li>${external(s.url,s.title)}</li>`).join('')}</ul>
     ${gallery.photos.map(photo=>`<p>${h(photo.caption)}　${walkPhotoCredit(photo)}</p>`).join('')}</details>

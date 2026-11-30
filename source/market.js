@@ -36,6 +36,7 @@ function beijingSnackPage(c, id) {
       <h3>${h(item.heading)}</h3><p>${h(item.text)}</p><p>${h(item.detail)}</p>
     </div>
    </article>
+   ${snackAnatomy(item.id)}
    <a class="beijing-blog-link" href="#/blog/beijing/food">作者の北京ブログへ ↗</a>
  </section>`;
 }

@@ -65,6 +65,8 @@ document.addEventListener('click',event=>{
   explorer.querySelector('#identity-record').innerHTML=identityRecord(record);
 });
 function cultureColumnPage(c, a, p) {
+  if(c.id==='beijing' && p.id==='boarding-seats')return boardingSeatFeature(c,a,p);
+  if(c.id==='beijing' && ['paperless','face-id'].includes(p.id))return identityFeature(c,a,p);
   mark(c,'airport/'+c.airports.indexOf(a)+'/'+p.id);
   const col=p.column, isCard=p.id==='paperless';
   const airportCode=c.airportCodes[c.airports.indexOf(a)].toLowerCase();

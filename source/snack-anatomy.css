@@ -1,0 +1,10 @@
+.snack-anatomy{margin:clamp(24px,5vw,68px) 0 24px;padding-top:16px;border-top:2px solid #8d5531}
+.snack-anatomy h3,.snack-magnified h4{font:600 clamp(1.3rem,2.4vw,2.3rem)/1.55 "Yu Mincho",serif;margin:0 0 .75rem}
+.snack-specimen{display:grid;grid-template-columns:minmax(220px,1fr) minmax(200px,.86fr);gap:clamp(1rem,5vw,5rem);align-items:center}
+.snack-specimen figure{margin:0}.snack-specimen figcaption,.snack-magnified small{font-size:.8rem;color:#704a36}
+.snack-figure{position:relative;background:#fff6e7}.snack-figure img{display:block;width:100%;height:auto}
+.snack-figure button{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);border:1px solid #6e4532;background:#fff8edeb;color:#432d20;padding:.32rem .65rem;border-radius:2px;box-shadow:0 1px 7px #39261930;font-size:.85rem;min-height:32px}
+.snack-figure button[aria-pressed=true]{background:#7a3827;color:white}
+.snack-loupe{border:2px solid #bdad94;border-radius:50%;width:clamp(84px,10vw,140px);aspect-ratio:1;background-size:350%;margin-bottom:1rem}
+.snack-magnified p{line-height:1.95}
+@media(max-width:700px){.snack-specimen{display:block}.snack-magnified{display:grid;grid-template-columns:68px 1fr;gap:.75rem;align-items:start;margin-top:16px}.snack-loupe{width:65px}.snack-magnified h4{font-size:1.15rem}.snack-magnified p{margin:.25rem 0}.snack-figure button{min-height:40px}}
